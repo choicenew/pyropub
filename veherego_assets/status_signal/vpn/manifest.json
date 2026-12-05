@@ -3,13 +3,23 @@
   "category": "utility",
   "manifest_name": "VehereGo VPN Tunnel Status Signal Manifest",
   "max_stage": 1,
-  "ongoing_stages": [1],
-  "supported_locales": ["zh-Hans", "zh-Hant", "en", "ru", "pt"],
+  "ongoing_stages": [
+    1
+  ],
+  "supported_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ru",
+    "pt"
+  ],
   "locales": {
     "zh-Hans": "status_signal_vpn_zh-Hans.json",
     "zh-Hant": "status_signal_vpn_zh-Hant.json",
     "en": "status_signal_vpn_en.json",
     "ru": "status_signal_vpn_ru.json",
     "pt": "status_signal_vpn_pt.json"
-  }
+  },
+  "type": "status_signal",
+  "version": 1
 }

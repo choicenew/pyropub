@@ -3,7 +3,12 @@
   "domain": "express",
   "locale": "ru",
   "max_stage": 4,
-  "ongoing_stages": [0, 1, 2, 3],
+  "ongoing_stages": [
+    0,
+    1,
+    2,
+    3
+  ],
   "package_hints": [
     "cdek",
     "pochta",
@@ -49,5 +54,6 @@
     "2": "У курьера",
     "3": "В пункте выдачи",
     "4": "Вручен"
-  }
+  },
+  "version": 1
 }

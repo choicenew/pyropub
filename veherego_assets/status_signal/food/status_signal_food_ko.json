@@ -3,7 +3,12 @@
   "domain": "food",
   "locale": "ko",
   "max_stage": 4,
-  "ongoing_stages": [0, 1, 2, 3],
+  "ongoing_stages": [
+    0,
+    1,
+    2,
+    3
+  ],
   "package_hints": [
     "kfc",
     "ubereats",
@@ -55,5 +60,6 @@
     "2": "배달 시작",
     "3": "도착 예정",
     "4": "주문 완료"
-  }
+  },
+  "version": 1
 }

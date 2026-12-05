@@ -6,7 +6,16 @@
   "jsonpackage": "com.veherego.rules",
   "description": "VehereGo built-in default recognition rules (language-neutral base)",
   "validation": {
-    "distraction_words": ["coupon", "discount", "promo", "voucher", "sale", "price", "off", "deal"]
+    "distraction_words": [
+      "coupon",
+      "discount",
+      "promo",
+      "voucher",
+      "sale",
+      "price",
+      "off",
+      "deal"
+    ]
   },
   "brands": {
     "drink": [],
@@ -41,5 +50,6 @@
         }
       ]
     }
-  }
+  },
+  "version": 1
 }

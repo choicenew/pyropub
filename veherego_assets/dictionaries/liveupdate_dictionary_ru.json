@@ -1,5 +1,5 @@
 {
-  "type": "live_update",
+  "type": "smart_dictionary",
   "locale": "ru",
   "smart_rules": [
     {
@@ -371,14 +371,6 @@
   ],
   "order_context_hints": [
     "заказ",
-    "достав"
-  ],
-  "entity_token_patterns": [
-    "(?:заказ|поездк[аы])\\s*(?:#|№|id|no\\.?|номер)\\s*([a-zA-Z0-9-]{2,16})",
-    "(?:заказ|поездк[аы])\\s+([a-zA-Z0-9-]*\\d[a-zA-Z0-9-]{1,15})"
-  ],
-  "order_context_hints": [
-    "заказ",
     "номер заказа",
     "выдаче",
     "постамат",
@@ -428,5 +420,6 @@
         "1": "VPN"
       }
     }
-  }
+  },
+  "version": 1
 }

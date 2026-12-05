@@ -3,16 +3,84 @@
   "domain": "food",
   "locale": "zh-Hans",
   "brands": [
-    { "name": "麦当劳", "aliases": ["MCDONALDS"], "category": "餐食", "package_name": "com.mcdonalds.gma.cn", "scoring_overrides": { "length_gte_4_with_letter_multiplier": 20, "length_5_digit_multiplier": 5 } },
-    { "name": "肯德基", "aliases": ["KFC", "kfc"], "category": "餐食", "package_name": "com.yek.android.kfc.activitys", "scoring_overrides": { "length_gte_4_with_letter_multiplier": 20, "length_5_digit_multiplier": 5 } },
-    { "name": "汉堡王", "category": "餐食" },
-    { "name": "塔斯汀", "category": "餐食" },
-    { "name": "老乡鸡", "category": "餐食" },
-    { "name": "华莱士", "category": "餐食" }
+    {
+      "name": "麦当劳",
+      "aliases": [
+        "MCDONALDS"
+      ],
+      "category": "餐食",
+      "package_name": "com.mcdonalds.gma.cn",
+      "scoring_overrides": {
+        "length_gte_4_with_letter_multiplier": 20,
+        "length_5_digit_multiplier": 5
+      }
+    },
+    {
+      "name": "肯德基",
+      "aliases": [
+        "KFC",
+        "kfc"
+      ],
+      "category": "餐食",
+      "package_name": "com.yek.android.kfc.activitys",
+      "scoring_overrides": {
+        "length_gte_4_with_letter_multiplier": 20,
+        "length_5_digit_multiplier": 5
+      }
+    },
+    {
+      "name": "汉堡王",
+      "category": "餐食"
+    },
+    {
+      "name": "塔斯汀",
+      "category": "餐食"
+    },
+    {
+      "name": "老乡鸡",
+      "category": "餐食"
+    },
+    {
+      "name": "华莱士",
+      "category": "餐食"
+    }
   ],
   "code_extraction": {
-    "trigger_keywords": ["取餐", "取餐号为", "取餐码为", "幸运取餐码", "幸运码", "幸运号", "取茶", "验证码", "券码", "订单", "准备完毕", "领取", "取单", "取货"],
-    "hint_keywords": ["取单码", "取单号", "取餐号", "取餐码", "取茶号", "取茶码", "取货码", "券码", "订单号", "待取餐", "当前订单", "幸运码", "幸运取餐码", "餐点", "就餐", "打包", "堂食"],
+    "trigger_keywords": [
+      "取餐",
+      "取餐号为",
+      "取餐码为",
+      "幸运取餐码",
+      "幸运码",
+      "幸运号",
+      "取茶",
+      "验证码",
+      "券码",
+      "订单",
+      "准备完毕",
+      "领取",
+      "取单",
+      "取货"
+    ],
+    "hint_keywords": [
+      "取单码",
+      "取单号",
+      "取餐号",
+      "取餐码",
+      "取茶号",
+      "取茶码",
+      "取货码",
+      "券码",
+      "订单号",
+      "待取餐",
+      "当前订单",
+      "幸运码",
+      "幸运取餐码",
+      "餐点",
+      "就餐",
+      "打包",
+      "堂食"
+    ],
     "slogan_pattern": {
       "id": "slogan_code",
       "regex": "([A-Z][A-Z0-9]{2,9}[.．][\\u4e00-\\u9fa5A-Za-z0-9]{2,24})",
@@ -32,7 +100,20 @@
       "forward_regex": "(?:制作中|取单码|取单号|取餐号|取餐码|幸运取餐码|幸运码|幸运号|取茶号|取货码|券码|订单号|取茶码)[\\s·•:：_-]*(?:#)?([A-Z0-9]{3,10})",
       "reverse_regex": "(?:#)?([A-Z0-9]{3,10})[\\s·•:：_-]*(?:制作中|取单码|取单号|取餐号|取餐码|幸运取餐码|幸运码|幸运号|取茶号|取货码|券码|订单号|取茶码)"
     },
-    "queue_keywords": ["叫号", "取号", "过号", "排队", "迎宾台", "到店就餐", "还需等待", "桌安排", "预约号码", "卡座", "排号", "取餐号"],
+    "queue_keywords": [
+      "叫号",
+      "取号",
+      "过号",
+      "排队",
+      "迎宾台",
+      "到店就餐",
+      "还需等待",
+      "桌安排",
+      "预约号码",
+      "卡座",
+      "排号",
+      "取餐号"
+    ],
     "queue_patterns": [
       {
         "id": "queue_desk_code",
@@ -52,8 +133,28 @@
     ]
   },
   "validation": {
-    "reject_time_keywords": ["时间", "日期", "预计获得", "积分"],
-    "distraction_words": ["ml", "g", "元", "¥", "购", "券", "赢", "送", "补贴", "减", "满", "起", "合计", "实付"]
+    "reject_time_keywords": [
+      "时间",
+      "日期",
+      "预计获得",
+      "积分"
+    ],
+    "distraction_words": [
+      "ml",
+      "g",
+      "元",
+      "¥",
+      "购",
+      "券",
+      "赢",
+      "送",
+      "补贴",
+      "减",
+      "满",
+      "起",
+      "合计",
+      "实付"
+    ]
   },
   "scoring": {
     "brand_overrides": {
@@ -66,5 +167,6 @@
         "length_5_digit_multiplier": 5
       }
     }
-  }
+  },
+  "version": 1
 }

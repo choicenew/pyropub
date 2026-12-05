@@ -3,19 +3,81 @@
   "domain": "food",
   "locale": "zh-Hant",
   "brands": [
-    { "name": "麥當勞", "aliases": ["MCDONALDS"], "category": "餐食" },
-    { "name": "肯德基", "aliases": ["KFC", "kfc"], "category": "餐食" },
-    { "name": "摩斯漢堡", "aliases": ["MOS"], "category": "餐食" },
-    { "name": "漢堡王", "aliases": ["BURGER KING"], "category": "餐食" },
-    { "name": "頂呱呱", "category": "餐食" },
-    { "name": "八方雲集", "category": "餐食" },
-    { "name": "三商巧福", "category": "餐食" },
-    { "name": "爭鮮", "category": "餐食" },
-    { "name": "梁社漢排骨", "category": "餐食" }
+    {
+      "name": "麥當勞",
+      "aliases": [
+        "MCDONALDS"
+      ],
+      "category": "餐食"
+    },
+    {
+      "name": "肯德基",
+      "aliases": [
+        "KFC",
+        "kfc"
+      ],
+      "category": "餐食"
+    },
+    {
+      "name": "摩斯漢堡",
+      "aliases": [
+        "MOS"
+      ],
+      "category": "餐食"
+    },
+    {
+      "name": "漢堡王",
+      "aliases": [
+        "BURGER KING"
+      ],
+      "category": "餐食"
+    },
+    {
+      "name": "頂呱呱",
+      "category": "餐食"
+    },
+    {
+      "name": "八方雲集",
+      "category": "餐食"
+    },
+    {
+      "name": "三商巧福",
+      "category": "餐食"
+    },
+    {
+      "name": "爭鮮",
+      "category": "餐食"
+    },
+    {
+      "name": "梁社漢排骨",
+      "category": "餐食"
+    }
   ],
   "code_extraction": {
-    "trigger_keywords": ["取餐", "取餐號", "取餐碼", "叫號", "驗證碼", "取茶", "訂單", "領取", "取單"],
-    "hint_keywords": ["取單碼", "取單號", "取餐號", "取餐碼", "取茶號", "取茶碼", "取貨碼", "訂單編號", "待取餐", "外帶", "內用"],
+    "trigger_keywords": [
+      "取餐",
+      "取餐號",
+      "取餐碼",
+      "叫號",
+      "驗證碼",
+      "取茶",
+      "訂單",
+      "領取",
+      "取單"
+    ],
+    "hint_keywords": [
+      "取單碼",
+      "取單號",
+      "取餐號",
+      "取餐碼",
+      "取茶號",
+      "取茶碼",
+      "取貨碼",
+      "訂單編號",
+      "待取餐",
+      "外帶",
+      "內用"
+    ],
     "hash_code_pattern": {
       "id": "hash_code",
       "regex": "#([0-9]{3,10})",
@@ -28,7 +90,18 @@
       "forward_regex": "(?:製作中|取單碼|取單號|取餐號|取餐码|取茶號|取貨碼|訂單編號|取茶碼)[\\s·•:：_-]*(?:#)?([A-Z0-9]{3,10})",
       "reverse_regex": "(?:#)?([A-Z0-9]{3,10})[\\s·•:：_-]*(?:製作中|取單碼|取單號|取餐號|取餐碼|取茶號|取貨碼|訂單編號|取茶碼)"
     },
-    "queue_keywords": ["叫號", "取號", "候位", "排隊", "請至櫃檯", "用餐人數", "桌號", "桌安排", "預約號碼", "排號"],
+    "queue_keywords": [
+      "叫號",
+      "取號",
+      "候位",
+      "排隊",
+      "請至櫃檯",
+      "用餐人數",
+      "桌號",
+      "桌安排",
+      "預約號碼",
+      "排號"
+    ],
     "queue_patterns": [
       {
         "id": "queue_desk_code",
@@ -44,8 +117,28 @@
   },
   "validation": {
     "food_code": {
-      "reject_time_keywords": ["時間", "日期", "預計獲得", "點數", "積分"],
-      "distraction_words": ["ml", "g", "元", "$", "NT$", "購", "券", "折", "滿", "送", "合計", "實付"]
+      "reject_time_keywords": [
+        "時間",
+        "日期",
+        "預計獲得",
+        "點數",
+        "積分"
+      ],
+      "distraction_words": [
+        "ml",
+        "g",
+        "元",
+        "$",
+        "NT$",
+        "購",
+        "券",
+        "折",
+        "滿",
+        "送",
+        "合計",
+        "實付"
+      ]
     }
-  }
+  },
+  "version": 1
 }

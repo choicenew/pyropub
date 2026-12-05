@@ -3,7 +3,11 @@
   "domain": "navigation",
   "locale": "zh-Hans",
   "max_stage": 4,
-  "ongoing_stages": [1, 2, 3],
+  "ongoing_stages": [
+    1,
+    2,
+    3
+  ],
   "package_hints": [
     "ru.dublgis.dgismobile",
     "dublgis",
@@ -74,5 +78,6 @@
     "2": "导航中",
     "3": "即将到达",
     "4": "已到达"
-  }
+  },
+  "version": 1
 }

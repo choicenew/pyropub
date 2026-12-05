@@ -3,7 +3,12 @@
   "domain": "express",
   "locale": "en",
   "max_stage": 4,
-  "ongoing_stages": [0, 1, 2, 3],
+  "ongoing_stages": [
+    0,
+    1,
+    2,
+    3
+  ],
   "package_hints": [
     "ups",
     "fedex",
@@ -59,5 +64,6 @@
     "2": "Out for delivery",
     "3": "Ready for pickup",
     "4": "Delivered"
-  }
+  },
+  "version": 1
 }

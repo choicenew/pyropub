@@ -3,7 +3,12 @@
   "domain": "food",
   "locale": "ru",
   "max_stage": 4,
-  "ongoing_stages": [0, 1, 2, 3],
+  "ongoing_stages": [
+    0,
+    1,
+    2,
+    3
+  ],
   "package_hints": [
     "kfc",
     "ubereats",
@@ -55,5 +60,6 @@
     "2": "Готов",
     "3": "В пути",
     "4": "Доставлен"
-  }
+  },
+  "version": 1
 }

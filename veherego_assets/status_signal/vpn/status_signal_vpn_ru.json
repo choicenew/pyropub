@@ -3,7 +3,9 @@
   "domain": "vpn",
   "locale": "ru",
   "max_stage": 1,
-  "ongoing_stages": [1],
+  "ongoing_stages": [
+    1
+  ],
   "package_hints": [
     "vpn",
     "wireguard",
@@ -34,9 +36,37 @@
   ],
   "vpn_speed_pattern": "(?<!\\d)\\d{1,4}(?:[.,]\\d{1,2})?\\s*(?:[kmgт]?i?[bб])\\s*(?:(?:/\\s*[sс])|(?:/\\s*sec)|ps)\\b",
   "vpn_context_pattern": "(туннел|прокси)",
-  "vpn_download_markers": ["↓", "dl", "downlink", "download", "down", "rx", "recv", "receive", "incoming", "inbound", "ingress", "вход", "прием"],
-  "vpn_upload_markers": ["↑", "ul", "uplink", "upload", "up", "tx", "send", "outgoing", "outbound", "egress", "исход", "отправ"],
+  "vpn_download_markers": [
+    "↓",
+    "dl",
+    "downlink",
+    "download",
+    "down",
+    "rx",
+    "recv",
+    "receive",
+    "incoming",
+    "inbound",
+    "ingress",
+    "вход",
+    "прием"
+  ],
+  "vpn_upload_markers": [
+    "↑",
+    "ul",
+    "uplink",
+    "upload",
+    "up",
+    "tx",
+    "send",
+    "outgoing",
+    "outbound",
+    "egress",
+    "исход",
+    "отправ"
+  ],
   "status_labels": {
     "1": "VPN"
-  }
+  },
+  "version": 1
 }

@@ -3,7 +3,12 @@
   "domain": "express",
   "locale": "ko",
   "max_stage": 4,
-  "ongoing_stages": [0, 1, 2, 3],
+  "ongoing_stages": [
+    0,
+    1,
+    2,
+    3
+  ],
   "package_hints": [
     "cjlogistics",
     "post",
@@ -48,5 +53,6 @@
     "2": "배송 출발",
     "3": "도착/보관",
     "4": "배송 완료"
-  }
+  },
+  "version": 1
 }

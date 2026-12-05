@@ -3,7 +3,12 @@
   "domain": "taxi",
   "locale": "ko",
   "max_stage": 4,
-  "ongoing_stages": [0, 1, 2, 3],
+  "ongoing_stages": [
+    0,
+    1,
+    2,
+    3
+  ],
   "package_hints": [
     "taxi",
     "uber",
@@ -53,5 +58,6 @@
     "2": "접근 중",
     "3": "이동 중",
     "4": "도착"
-  }
+  },
+  "version": 1
 }

@@ -3,7 +3,12 @@
   "domain": "taxi",
   "locale": "ja",
   "max_stage": 4,
-  "ongoing_stages": [0, 1, 2, 3],
+  "ongoing_stages": [
+    0,
+    1,
+    2,
+    3
+  ],
   "package_hints": [
     "go.taxi",
     "uber",
@@ -49,5 +54,6 @@
     "2": "到着済み",
     "3": "乗車中",
     "4": "降車完了"
-  }
+  },
+  "version": 1
 }

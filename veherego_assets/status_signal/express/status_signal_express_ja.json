@@ -3,7 +3,12 @@
   "domain": "express",
   "locale": "ja",
   "max_stage": 4,
-  "ongoing_stages": [0, 1, 2, 3],
+  "ongoing_stages": [
+    0,
+    1,
+    2,
+    3
+  ],
   "package_hints": [
     "yamato",
     "sagawa",
@@ -56,5 +61,6 @@
     "2": "配達中",
     "3": "受取可能",
     "4": "配達完了"
-  }
+  },
+  "version": 1
 }

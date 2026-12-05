@@ -3,7 +3,12 @@
   "domain": "food",
   "locale": "zh-Hans",
   "max_stage": 4,
-  "ongoing_stages": [0, 1, 2, 3],
+  "ongoing_stages": [
+    0,
+    1,
+    2,
+    3
+  ],
   "package_hints": [
     "kfc",
     "ubereats",
@@ -85,5 +90,6 @@
     "2": "待取餐",
     "3": "配送中",
     "4": "已送达"
-  }
+  },
+  "version": 1
 }

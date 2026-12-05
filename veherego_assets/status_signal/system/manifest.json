@@ -2,7 +2,16 @@
   "id": "system",
   "category": "system_utility",
   "manifest_name": "VehereGo System Signals Lexicon Manifest (OTP, Weather, Devices, Progress)",
-  "supported_locales": ["zh-Hans", "zh-Hant", "en", "ja", "ko", "ru", "pt", "pt-BR"],
+  "supported_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko",
+    "ru",
+    "pt",
+    "pt-BR"
+  ],
   "locales": {
     "zh-Hans": "status_signal_system_zh-Hans.json",
     "zh-Hant": "status_signal_system_zh-Hant.json",
@@ -12,5 +21,7 @@
     "ru": "status_signal_system_ru.json",
     "pt": "status_signal_system_pt.json",
     "pt-BR": "status_signal_system_pt-BR.json"
-  }
+  },
+  "type": "status_signal",
+  "version": 1
 }

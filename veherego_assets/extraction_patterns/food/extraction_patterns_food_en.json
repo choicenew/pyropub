@@ -3,16 +3,65 @@
   "domain": "food",
   "locale": "en",
   "brands": [
-    { "name": "McDonalds", "aliases": ["MCDONALDS", "MCD"], "category": "food" },
-    { "name": "KFC", "aliases": ["kfc"], "category": "food" },
-    { "name": "Burger King", "aliases": ["BK"], "category": "food" },
-    { "name": "Pizza Hut", "aliases": ["PIZZAHUT"], "category": "food" },
-    { "name": "Subway", "category": "food" },
-    { "name": "Dominos", "aliases": ["DOMINOS"], "category": "food" }
+    {
+      "name": "McDonalds",
+      "aliases": [
+        "MCDONALDS",
+        "MCD"
+      ],
+      "category": "food"
+    },
+    {
+      "name": "KFC",
+      "aliases": [
+        "kfc"
+      ],
+      "category": "food"
+    },
+    {
+      "name": "Burger King",
+      "aliases": [
+        "BK"
+      ],
+      "category": "food"
+    },
+    {
+      "name": "Pizza Hut",
+      "aliases": [
+        "PIZZAHUT"
+      ],
+      "category": "food"
+    },
+    {
+      "name": "Subway",
+      "category": "food"
+    },
+    {
+      "name": "Dominos",
+      "aliases": [
+        "DOMINOS"
+      ],
+      "category": "food"
+    }
   ],
   "code_extraction": {
-    "trigger_keywords": ["order ready", "your order", "order number", "collection number", "queue number", "ticket number"],
-    "hint_keywords": ["order", "ready", "pick up", "collect", "table", "takeout", "dine-in"],
+    "trigger_keywords": [
+      "order ready",
+      "your order",
+      "order number",
+      "collection number",
+      "queue number",
+      "ticket number"
+    ],
+    "hint_keywords": [
+      "order",
+      "ready",
+      "pick up",
+      "collect",
+      "table",
+      "takeout",
+      "dine-in"
+    ],
     "hash_code_pattern": {
       "id": "hash_code",
       "regex": "#([0-9]{3,10})",
@@ -25,7 +74,12 @@
       "forward_regex": "(?:order\\s*#?|ticket\\s*#?|pickup\\s*code\\s*#?)[\\s·•:：_-]*([A-Z0-9]{3,10})",
       "reverse_regex": "([A-Z0-9]{3,10})[\\s·•:：_-]*(?:order|ticket|pickup)"
     },
-    "queue_keywords": ["now serving", "table for", "queue number", "calling ticket"],
+    "queue_keywords": [
+      "now serving",
+      "table for",
+      "queue number",
+      "calling ticket"
+    ],
     "queue_patterns": [
       {
         "id": "queue_plain_code",
@@ -35,10 +89,44 @@
     ]
   },
   "validation": {
-    "distraction_words": ["ml", "g", "$", "USD", "EUR", "GBP", "total", "paid", "off", "discount", "coupon", "promo", "voucher"],
+    "distraction_words": [
+      "ml",
+      "g",
+      "$",
+      "USD",
+      "EUR",
+      "GBP",
+      "total",
+      "paid",
+      "off",
+      "discount",
+      "coupon",
+      "promo",
+      "voucher"
+    ],
     "food_code": {
-      "reject_time_keywords": ["time", "date", "points", "reward"],
-      "distraction_words": ["ml", "g", "$", "USD", "EUR", "GBP", "total", "paid", "off", "discount", "coupon", "promo", "voucher"]
+      "reject_time_keywords": [
+        "time",
+        "date",
+        "points",
+        "reward"
+      ],
+      "distraction_words": [
+        "ml",
+        "g",
+        "$",
+        "USD",
+        "EUR",
+        "GBP",
+        "total",
+        "paid",
+        "off",
+        "discount",
+        "coupon",
+        "promo",
+        "voucher"
+      ]
     }
-  }
+  },
+  "version": 1
 }

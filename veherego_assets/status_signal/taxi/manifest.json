@@ -3,8 +3,22 @@
   "category": "mobility",
   "manifest_name": "VehereGo Ride Hailing Taxi Status Signal Manifest",
   "max_stage": 4,
-  "ongoing_stages": [0, 1, 2, 3],
-  "supported_locales": ["zh-Hans", "zh-Hant", "en", "ja", "ko", "ru", "pt", "pt-BR"],
+  "ongoing_stages": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "supported_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko",
+    "ru",
+    "pt",
+    "pt-BR"
+  ],
   "locales": {
     "zh-Hans": "status_signal_taxi_zh-Hans.json",
     "zh-Hant": "status_signal_taxi_zh-Hant.json",
@@ -14,5 +28,7 @@
     "ru": "status_signal_taxi_ru.json",
     "pt": "status_signal_taxi_pt.json",
     "pt-BR": "status_signal_taxi_pt-BR.json"
-  }
+  },
+  "type": "status_signal",
+  "version": 1
 }

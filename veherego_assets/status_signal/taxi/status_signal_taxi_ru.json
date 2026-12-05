@@ -3,7 +3,12 @@
   "domain": "taxi",
   "locale": "ru",
   "max_stage": 4,
-  "ongoing_stages": [0, 1, 2, 3],
+  "ongoing_stages": [
+    0,
+    1,
+    2,
+    3
+  ],
   "package_hints": [
     "taxi",
     "uber",
@@ -48,5 +53,6 @@
     "2": "Подъезжает",
     "3": "В пути",
     "4": "Завершено"
-  }
+  },
+  "version": 1
 }

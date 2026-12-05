@@ -3,7 +3,12 @@
   "domain": "taxi",
   "locale": "pt-BR",
   "max_stage": 4,
-  "ongoing_stages": [0, 1, 2, 3],
+  "ongoing_stages": [
+    0,
+    1,
+    2,
+    3
+  ],
   "package_hints": [
     "uber",
     "99",
@@ -64,5 +69,6 @@
     "2": "Chegando",
     "3": "Em viagem",
     "4": "Concluída"
-  }
+  },
+  "version": 1
 }

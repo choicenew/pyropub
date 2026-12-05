@@ -76,11 +76,48 @@
     }
   ],
   "scoring_rules": {
-    "structure_keywords": ["栋", "店", "柜", "驿站", "号楼", "代收点", "服务站", "自提点", "生活超市", "Locker", "Packstation", "Hub", "Access Point", "Station"],
+    "structure_keywords": [
+      "栋",
+      "店",
+      "柜",
+      "驿站",
+      "号楼",
+      "代收点",
+      "服务站",
+      "自提点",
+      "生活超市",
+      "Locker",
+      "Packstation",
+      "Hub",
+      "Access Point",
+      "Station"
+    ],
     "structure_bonus": 3,
-    "suffix_keywords": ["店", "柜", "驿站", "代收点", "服务站", "自提点", "Locker", "Hub"],
+    "suffix_keywords": [
+      "店",
+      "柜",
+      "驿站",
+      "代收点",
+      "服务站",
+      "自提点",
+      "Locker",
+      "Hub"
+    ],
     "suffix_bonus": 2,
-    "carrier_keywords": ["圆通", "中通", "丰巢", "兔喜", "菜鸟", "顺丰", "京东", "韵达", "申通", "极兔", "妈妈驿站", "多多驿站"],
+    "carrier_keywords": [
+      "圆通",
+      "中通",
+      "丰巢",
+      "兔喜",
+      "菜鸟",
+      "顺丰",
+      "京东",
+      "韵达",
+      "申通",
+      "极兔",
+      "妈妈驿站",
+      "多多驿站"
+    ],
     "carrier_bonus": 1,
     "max_length_threshold": 24,
     "length_penalty": -3,
@@ -89,5 +126,7 @@
       "exception": "达州",
       "penalty": -4
     }
-  }
+  },
+  "type": "extraction_patterns",
+  "version": 1
 }

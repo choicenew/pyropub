@@ -3,7 +3,12 @@
   "domain": "taxi",
   "locale": "zh-Hans",
   "max_stage": 4,
-  "ongoing_stages": [0, 1, 2, 3],
+  "ongoing_stages": [
+    0,
+    1,
+    2,
+    3
+  ],
   "package_hints": [
     "taxi",
     "uber",
@@ -72,5 +77,6 @@
     "2": "即将到达",
     "3": "行程中",
     "4": "已到达"
-  }
+  },
+  "version": 1
 }

@@ -1,10 +1,9 @@
 {
-  "type": "brand",
+  "type": "service_brands",
   "category": "food",
   "brand_aliases": {
     "juewei": {
       "slug": "juewei",
-      "title": "绝味鸭脖",
       "short_name": "绝味鸭脖",
       "badge_text": "绝",
       "category": "food",
@@ -25,11 +24,11 @@
         "code_patterns": [],
         "require_qr_code": false
       },
-      "custom_metadata": {}
+      "custom_metadata": {},
+      "name": "绝味鸭脖"
     },
     "zhouheiya": {
       "slug": "zhouheiya",
-      "title": "周黑鸭",
       "short_name": "周黑鸭",
       "badge_text": "周",
       "category": "food",
@@ -49,11 +48,11 @@
         "code_patterns": [],
         "require_qr_code": false
       },
-      "custom_metadata": {}
+      "custom_metadata": {},
+      "name": "周黑鸭"
     },
     "baoshifu": {
       "slug": "baoshifu",
-      "title": "鲍师傅糕点",
       "short_name": "鲍师傅",
       "badge_text": "鲍",
       "category": "food",
@@ -75,11 +74,11 @@
         "code_patterns": [],
         "require_qr_code": false
       },
-      "custom_metadata": {}
+      "custom_metadata": {},
+      "name": "鲍师傅糕点"
     },
     "yangguofu": {
       "slug": "yangguofu",
-      "title": "杨国福麻辣烫",
       "short_name": "杨国福",
       "badge_text": "杨",
       "category": "food",
@@ -100,11 +99,11 @@
         "code_patterns": [],
         "require_qr_code": false
       },
-      "custom_metadata": {}
+      "custom_metadata": {},
+      "name": "杨国福麻辣烫"
     },
     "zhangliang": {
       "slug": "zhangliang",
-      "title": "张亮麻辣烫",
       "short_name": "张亮麻辣烫",
       "badge_text": "张",
       "category": "food",
@@ -125,11 +124,11 @@
         "code_patterns": [],
         "require_qr_code": false
       },
-      "custom_metadata": {}
+      "custom_metadata": {},
+      "name": "张亮麻辣烫"
     },
     "ziyan": {
       "slug": "ziyan",
-      "title": "紫燕百味鸡",
       "short_name": "紫燕百味鸡",
       "badge_text": "紫",
       "category": "food",
@@ -151,11 +150,11 @@
         "code_patterns": [],
         "require_qr_code": false
       },
-      "custom_metadata": {}
+      "custom_metadata": {},
+      "name": "紫燕百味鸡"
     },
     "zhengxin": {
       "slug": "zhengxin",
-      "title": "正新鸡排",
       "short_name": "正新鸡排",
       "badge_text": "正",
       "category": "food",
@@ -176,11 +175,11 @@
         "code_patterns": [],
         "require_qr_code": false
       },
-      "custom_metadata": {}
+      "custom_metadata": {},
+      "name": "正新鸡排"
     },
     "jiujiuya": {
       "slug": "jiujiuya",
-      "title": "久久丫",
       "short_name": "久久丫",
       "badge_text": "丫",
       "category": "food",
@@ -201,11 +200,11 @@
         "code_patterns": [],
         "require_qr_code": false
       },
-      "custom_metadata": {}
+      "custom_metadata": {},
+      "name": "久久丫"
     },
     "huangshanghuang": {
       "slug": "huangshanghuang",
-      "title": "煌上煌",
       "short_name": "煌上煌",
       "badge_text": "煌",
       "category": "food",
@@ -226,11 +225,11 @@
         "code_patterns": [],
         "require_qr_code": false
       },
-      "custom_metadata": {}
+      "custom_metadata": {},
+      "name": "煌上煌"
     },
     "yaojiwang": {
       "slug": "yaojiwang",
-      "title": "窑鸡王",
       "short_name": "窑鸡王",
       "badge_text": "窑",
       "category": "food",
@@ -251,11 +250,11 @@
         "code_patterns": [],
         "require_qr_code": false
       },
-      "custom_metadata": {}
+      "custom_metadata": {},
+      "name": "窑鸡王"
     },
     "kuafu": {
       "slug": "kuafu",
-      "title": "夸父炸串",
       "short_name": "夸父炸串",
       "badge_text": "夸",
       "category": "food",
@@ -276,11 +275,11 @@
         "code_patterns": [],
         "require_qr_code": false
       },
-      "custom_metadata": {}
+      "custom_metadata": {},
+      "name": "夸父炸串"
     },
     "xijie": {
       "slug": "xijie",
-      "title": "喜姐炸串",
       "short_name": "喜姐炸串",
       "badge_text": "喜",
       "category": "food",
@@ -301,11 +300,11 @@
         "code_patterns": [],
         "require_qr_code": false
       },
-      "custom_metadata": {}
+      "custom_metadata": {},
+      "name": "喜姐炸串"
     },
     "liaoji": {
       "slug": "liaoji",
-      "title": "廖记棒棒鸡",
       "short_name": "廖记棒棒鸡",
       "badge_text": "廖",
       "category": "food",
@@ -326,7 +325,9 @@
         "code_patterns": [],
         "require_qr_code": false
       },
-      "custom_metadata": {}
+      "custom_metadata": {},
+      "name": "廖记棒棒鸡"
     }
-  }
+  },
+  "version": 1
 }

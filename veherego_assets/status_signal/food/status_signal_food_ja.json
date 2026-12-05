@@ -3,7 +3,12 @@
   "domain": "food",
   "locale": "ja",
   "max_stage": 4,
-  "ongoing_stages": [0, 1, 2, 3],
+  "ongoing_stages": [
+    0,
+    1,
+    2,
+    3
+  ],
   "package_hints": [
     "demaecan",
     "ubereats",
@@ -57,5 +62,6 @@
     "2": "準備完了",
     "3": "配達中",
     "4": "配達完了"
-  }
+  },
+  "version": 1
 }

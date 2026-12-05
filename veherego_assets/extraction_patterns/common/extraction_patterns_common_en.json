@@ -4,15 +4,43 @@
   "locale": "en",
   "homepage_detection": {
     "threshold": 3,
-    "keywords": ["my account", "home", "membership", "loyalty", "my orders", "order history", "sign in"]
+    "keywords": [
+      "my account",
+      "home",
+      "membership",
+      "loyalty",
+      "my orders",
+      "order history",
+      "sign in"
+    ]
   },
   "text_cleaning": {
     "corrections": [],
-    "char_removals": ["|"],
+    "char_removals": [
+      "|"
+    ],
     "trailing_punctuation": "[,.!?;:|\\s]+$"
   },
   "validation": {
-    "distraction_words": ["coupon", "discount", "promo", "voucher", "sale", "price", "off", "deal"],
-    "reject_time_keywords": ["time", "date", "speed", "KB/s", "mb/s", "AM", "PM"]
-  }
+    "distraction_words": [
+      "coupon",
+      "discount",
+      "promo",
+      "voucher",
+      "sale",
+      "price",
+      "off",
+      "deal"
+    ],
+    "reject_time_keywords": [
+      "time",
+      "date",
+      "speed",
+      "KB/s",
+      "mb/s",
+      "AM",
+      "PM"
+    ]
+  },
+  "version": 1
 }

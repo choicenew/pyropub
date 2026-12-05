@@ -1,5 +1,6 @@
 {
-  "type": "migrated",
+  "type": "service_brands",
   "notice": "All travel OTA, train 12306 and ride-hailing services have migrated to assets/service_provider/travel/ and assets/service_provider/taxi/",
-  "target": "assets/service_provider/travel/providers_travel.json"
+  "target": "assets/service_provider/travel/providers_travel.json",
+  "version": 1
 }

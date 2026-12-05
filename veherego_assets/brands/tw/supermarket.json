@@ -1,0 +1,1606 @@
+{
+  "type": "brand_catalog",
+  "version": 6,
+  "source": "nsi_auto_generated",
+  "country": "tw",
+  "category": "supermarket",
+  "total_brands": 114,
+  "brand_aliases": {
+    "_q20687906": {
+      "slug": "_q20687906",
+      "name": "墊腳石圖書文化廣場",
+      "name_en": "Stepping Stone Bookstore",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "steppingstonebookstore-06f630",
+        "wikidata": "Q20687906"
+      }
+    },
+    "_q703227": {
+      "slug": "_q703227",
+      "name": "紀伊國屋書店",
+      "name_en": "Books Kinokuniya",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "bookskinokuniya-2bac32",
+        "wikidata": "Q703227"
+      }
+    },
+    "_q5193457": {
+      "slug": "_q5193457",
+      "name": "TSUTAYA",
+      "name_en": "TSUTAYA",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/tsutaya-06f630.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "tsutaya-06f630",
+        "wikidata": "Q5193457"
+      }
+    },
+    "_q391988": {
+      "slug": "_q391988",
+      "name": "誠品書店",
+      "name_en": "Eslite Bookstore",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/eslitebookstore-b7aa5f.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "eslitebookstore-b7aa5f",
+        "wikidata": "Q391988"
+      }
+    },
+    "_q130214130": {
+      "slug": "_q130214130",
+      "name": "諾貝爾圖書城",
+      "name_en": "Nobel Bookstore",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/nobelbookstore-06f630.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "nobelbookstore-06f630",
+        "wikidata": "Q130214130"
+      }
+    },
+    "_q15911680": {
+      "slug": "_q15911680",
+      "name": "金石堂書店",
+      "name_en": "Kingstone Bookstore",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "kingstonebookstore-06f630",
+        "wikidata": "Q15911680"
+      }
+    },
+    "ctysuper_q5124105": {
+      "slug": "ctysuper_q5124105",
+      "name": "C!ty'super",
+      "name_en": "C!ty'super",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/ctysuper-04b79e.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "ctysuper-04b79e",
+        "wikidata": "Q5124105"
+      }
+    },
+    "_q11350624": {
+      "slug": "_q11350624",
+      "name": "ロピア",
+      "name_en": "Lopia",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "lopia-2268ad",
+        "wikidata": "Q11350624"
+      }
+    },
+    "_q7262792": {
+      "slug": "_q7262792",
+      "name": "全聯福利中心",
+      "name_en": "Pxmart",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/pxmart-14223e.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "pxmart-14223e",
+        "wikidata": "Q7262792"
+      }
+    },
+    "_q135550746": {
+      "slug": "_q135550746",
+      "name": "大全聯",
+      "name_en": "Mega Pxmart",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/megapxmart-14223e.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "megapxmart-14223e",
+        "wikidata": "Q135550746"
+      }
+    },
+    "_q4648764": {
+      "slug": "_q4648764",
+      "name": "愛買",
+      "name_en": "A.mart",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/amart-14223e.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "amart-14223e",
+        "wikidata": "Q4648764"
+      }
+    },
+    "_q10915548": {
+      "slug": "_q10915548",
+      "name": "楓康超市",
+      "name_en": "Funcom Supermarket",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/funcomsupermarket-14223e.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "funcomsupermarket-14223e",
+        "wikidata": "Q10915548"
+      }
+    },
+    "_q140398878": {
+      "slug": "_q140398878",
+      "name": "樂家康",
+      "name_en": "Uni-Prosperity",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/uniprosperity-14223e.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "uniprosperity-14223e",
+        "wikidata": "Q140398878"
+      }
+    },
+    "_q136774386": {
+      "slug": "_q136774386",
+      "name": "萬家福",
+      "name_en": "Prosperity Plaza",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/prosperityplaza-14223e.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "prosperityplaza-14223e",
+        "wikidata": "Q136774386"
+      }
+    },
+    "_q15914017": {
+      "slug": "_q15914017",
+      "name": "美廉社",
+      "name_en": "Simple Mart",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/simplemart-14223e.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "simplemart-14223e",
+        "wikidata": "Q15914017"
+      }
+    },
+    "_q126368246": {
+      "slug": "_q126368246",
+      "name": "里仁",
+      "name_en": "Leezen",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/leezen-14223e.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "leezen-14223e",
+        "wikidata": "Q126368246"
+      }
+    },
+    "_q132360529": {
+      "slug": "_q132360529",
+      "name": "詩威特",
+      "name_en": "Switer",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/switer-502b93.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "switer-502b93",
+        "wikidata": "Q132360529"
+      }
+    },
+    "_q534944": {
+      "slug": "_q534944",
+      "name": "三陽機車",
+      "name_en": "SYM Motors",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/symmotors-f6c934.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "symmotors-f6c934",
+        "wikidata": "Q534944"
+      }
+    },
+    "_q696338": {
+      "slug": "_q696338",
+      "name": "光陽機車",
+      "name_en": "Kymco Motor",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/kymcomotor-f6c934.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "kymcomotor-f6c934",
+        "wikidata": "Q696338"
+      }
+    },
+    "_q30573935": {
+      "slug": "_q30573935",
+      "name": "台灣山葉機車",
+      "name_en": "Yamaha Motor",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "yamahamotor-f6c934",
+        "wikidata": "Q30573935"
+      }
+    },
+    "gogoro_q19880591": {
+      "slug": "gogoro_q19880591",
+      "name": "Gogoro",
+      "name_en": "Gogoro",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/gogoro-32933d.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "gogoro-32933d",
+        "wikidata": "Q19880591"
+      }
+    },
+    "101_q131300608": {
+      "slug": "101_q131300608",
+      "name": "101文具天堂",
+      "name_en": "101 Stationery Paradise",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/101stationeryparadise-1884c5.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "101stationeryparadise-1884c5",
+        "wikidata": "Q131300608"
+      }
+    },
+    "_q10878649": {
+      "slug": "_q10878649",
+      "name": "九乘九文具專家",
+      "name_en": "9x9 Stationery!",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/9x9stationery-1884c5.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "9x9stationery-1884c5",
+        "wikidata": "Q10878649"
+      }
+    },
+    "_q131300591": {
+      "slug": "_q131300591",
+      "name": "金玉堂",
+      "name_en": "Jin Yuh Tarng Stationery",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/jinyuhtarngstationery-1884c5.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "jinyuhtarngstationery-1884c5",
+        "wikidata": "Q131300591"
+      }
+    },
+    "_q15927734": {
+      "slug": "_q15927734",
+      "name": "寶雅",
+      "name_en": "POYA",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/poya-ff929b.svg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "poya-ff929b",
+        "wikidata": "Q15927734"
+      }
+    },
+    "_q7974785": {
+      "slug": "_q7974785",
+      "name": "屈臣氏",
+      "name_en": "Watsons",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/watsons-96d573.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "watsons-96d573",
+        "wikidata": "Q7974785"
+      }
+    },
+    "_q11063876": {
+      "slug": "_q11063876",
+      "name": "康是美",
+      "name_en": "COSMED",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/cosmed-ff929b.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "cosmed-ff929b",
+        "wikidata": "Q11063876"
+      }
+    },
+    "_q131688453": {
+      "slug": "_q131688453",
+      "name": "日藥本舖",
+      "name_en": "jp medical",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/jpmedical-ff929b.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "jpmedical-ff929b",
+        "wikidata": "Q131688453"
+      }
+    },
+    "dondondonki_q1185381": {
+      "slug": "dondondonki_q1185381",
+      "name": "Don Don Donki",
+      "name_en": "Don Don Donki",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/dondondonki-717fd7.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "dondondonki-717fd7",
+        "wikidata": "Q1185381"
+      }
+    },
+    "_q28415164": {
+      "slug": "_q28415164",
+      "name": "光南大批發",
+      "name_en": "Kuang Nan Fashion Shop",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/kuangnanfashionshop-501f06.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "kuangnanfashionshop-501f06",
+        "wikidata": "Q28415164"
+      }
+    },
+    "_q859212": {
+      "slug": "_q859212",
+      "name": "台隆手創館",
+      "name_en": "Hands",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "hands-501f06",
+        "wikidata": "Q859212"
+      }
+    },
+    "_q12590862": {
+      "slug": "_q12590862",
+      "name": "大創百貨",
+      "name_en": "Daiso",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/daiso-501f06.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "daiso-501f06",
+        "wikidata": "Q12590862"
+      }
+    },
+    "_q42308684": {
+      "slug": "_q42308684",
+      "name": "小北百貨",
+      "name_en": "Showba",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/showba-501f06.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "showba-501f06",
+        "wikidata": "Q42308684"
+      }
+    },
+    "_q708789": {
+      "slug": "_q708789",
+      "name": "無印良品",
+      "name_en": "Muji",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/muji-501f06.svg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "muji-501f06",
+        "wikidata": "Q708789"
+      }
+    },
+    "casetify_q64209733": {
+      "slug": "casetify_q64209733",
+      "name": "Casetify",
+      "name_en": "Casetify",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/casetify-c25a6d.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "casetify-c25a6d",
+        "wikidata": "Q64209733"
+      }
+    },
+    "_q715583": {
+      "slug": "_q715583",
+      "name": "好市多",
+      "name_en": "Costco",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "costco-1d0072",
+        "wikidata": "Q715583"
+      }
+    },
+    "johnsonfitnesswellness_q120785852": {
+      "slug": "johnsonfitnesswellness_q120785852",
+      "name": "Johnson Fitness & Wellness",
+      "name_en": "Johnson Fitness & Wellness",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/johnsonfitnessandwellness-f410ff.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "johnsonfitnessandwellness-f410ff",
+        "wikidata": "Q120785852"
+      }
+    },
+    "rapha_q131446199": {
+      "slug": "rapha_q131446199",
+      "name": "Rapha",
+      "name_en": "Rapha",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "rapha-e13309",
+        "wikidata": "Q131446199"
+      }
+    },
+    "_q509349": {
+      "slug": "_q509349",
+      "name": "迪卡儂",
+      "name_en": "Decathlon",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/decathlon-ba0397.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "decathlon-ba0397",
+        "wikidata": "Q509349"
+      }
+    },
+    "_q132360408": {
+      "slug": "_q132360408",
+      "name": "城市綠洲",
+      "name_en": "Metro Oasis",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/metrooasis-887a29.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "metrooasis-887a29",
+        "wikidata": "Q132360408"
+      }
+    },
+    "_q132360419": {
+      "slug": "_q132360419",
+      "name": "歐都納",
+      "name_en": "Atunas",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/atunas-887a29.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "atunas-887a29",
+        "wikidata": "Q132360419"
+      }
+    },
+    "_q717531": {
+      "slug": "_q717531",
+      "name": "中華電信",
+      "name_en": "Chunghwa Telecom",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/chunghwatelecom-4f600a.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "chunghwatelecom-4f600a",
+        "wikidata": "Q717531"
+      }
+    },
+    "_q5943259": {
+      "slug": "_q5943259",
+      "name": "台灣大哥大",
+      "name_en": "Taiwan Mobile",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/taiwanmobile-8aaeb3.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "taiwanmobile-8aaeb3",
+        "wikidata": "Q5943259"
+      }
+    },
+    "_q5434486": {
+      "slug": "_q5434486",
+      "name": "遠傳電信",
+      "name_en": "FarEasTone",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/fareastone-4f600a.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "fareastone-4f600a",
+        "wikidata": "Q5434486"
+      }
+    },
+    "ok_q10851968": {
+      "slug": "ok_q10851968",
+      "name": "OK超商",
+      "name_en": "OK mart",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/okmart-aa89a7.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "okmart-aa89a7",
+        "wikidata": "Q10851968"
+      }
+    },
+    "_q10891564": {
+      "slug": "_q10891564",
+      "name": "全家便利商店",
+      "name_en": "FamilyMart",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/familymart-aa89a7.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "familymart-aa89a7",
+        "wikidata": "Q10891564"
+      }
+    },
+    "_q11326216": {
+      "slug": "_q11326216",
+      "name": "萊爾富",
+      "name_en": "Hi-Life",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/hilife-aa89a7.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "hilife-aa89a7",
+        "wikidata": "Q11326216"
+      }
+    },
+    "_q109676747": {
+      "slug": "_q109676747",
+      "name": "蝦皮店到店",
+      "name_en": "SPX Express",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "spxexpress-aa89a7",
+        "wikidata": "Q109676747"
+      }
+    },
+    "chateaudax_q100249791": {
+      "slug": "chateaudax_q100249791",
+      "name": "Chateau d'Ax",
+      "name_en": "Chateau d'Ax",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/chateaudax-dd1a0d.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "chateaudax-dd1a0d",
+        "wikidata": "Q100249791"
+      }
+    },
+    "ikea_q54078": {
+      "slug": "ikea_q54078",
+      "name": "IKEA",
+      "name_en": "IKEA",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/ikea-ac4ccb.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "ikea-ac4ccb",
+        "wikidata": "Q54078"
+      }
+    },
+    "_q10801453": {
+      "slug": "_q10801453",
+      "name": "宜得利家居",
+      "name_en": "Nitori Home",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/nitorihome-8e7878.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "nitorihome-8e7878",
+        "wikidata": "Q10801453"
+      }
+    },
+    "_q116214921": {
+      "slug": "_q116214921",
+      "name": "東森寵物雲",
+      "name_en": "Eti Pets",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/etipets-945fbc.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "etipets-945fbc",
+        "wikidata": "Q116214921"
+      }
+    },
+    "_q120801864": {
+      "slug": "_q120801864",
+      "name": "魚中魚",
+      "name_en": "Pets Mall Fish",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/petsmallfish-945fbc.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "petsmallfish-945fbc",
+        "wikidata": "Q120801864"
+      }
+    },
+    "_q126368557": {
+      "slug": "_q126368557",
+      "name": "歐特耐養護中心",
+      "name_en": "Ottoline",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "ottoline-2dd56c",
+        "wikidata": "Q126368557"
+      }
+    },
+    "jins_q11308974": {
+      "slug": "jins_q11308974",
+      "name": "JINS",
+      "name_en": "JINS",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/jins-b2cb2d.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "jins-b2cb2d",
+        "wikidata": "Q11308974"
+      }
+    },
+    "owndays_q11293025": {
+      "slug": "owndays_q11293025",
+      "name": "OWNDAYS",
+      "name_en": "OWNDAYS",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/owndays-b2cb2d.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "owndays-b2cb2d",
+        "wikidata": "Q11293025"
+      }
+    },
+    "_q132360433": {
+      "slug": "_q132360433",
+      "name": "大倉酷眼鏡",
+      "name_en": "dcool",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/dcool-b2cb2d.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "dcool-b2cb2d",
+        "wikidata": "Q132360433"
+      }
+    },
+    "_q62391741": {
+      "slug": "_q62391741",
+      "name": "寶島眼鏡",
+      "name_en": "Eye Smart",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/eyesmart-b2cb2d.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "eyesmart-b2cb2d",
+        "wikidata": "Q62391741"
+      }
+    },
+    "_q18652598": {
+      "slug": "_q18652598",
+      "name": "小林眼鏡",
+      "name_en": "Kobayashi Optical",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "kobayashioptical-b2cb2d",
+        "wikidata": "Q18652598"
+      }
+    },
+    "_q132360432": {
+      "slug": "_q132360432",
+      "name": "年青人眼鏡",
+      "name_en": "Younman",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/younman-b2cb2d.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "younman-b2cb2d",
+        "wikidata": "Q132360432"
+      }
+    },
+    "meganeichiba_q11343506": {
+      "slug": "meganeichiba_q11343506",
+      "name": "眼鏡市場",
+      "name_en": "Megane Ichiba",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/meganeichiba-b2cb2d.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "meganeichiba-b2cb2d",
+        "wikidata": "Q11343506"
+      }
+    },
+    "dasweltauto_q133262739": {
+      "slug": "dasweltauto_q133262739",
+      "name": "Das WeltAuto",
+      "name_en": "Das WeltAuto",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/dasweltauto-b4610e.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "dasweltauto-b4610e",
+        "wikidata": "Q133262739"
+      }
+    },
+    "hot_q131300559": {
+      "slug": "hot_q131300559",
+      "name": "HOT大聯盟",
+      "name_en": "HOTCAR",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/hotcar-775dfd.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "hotcar-775dfd",
+        "wikidata": "Q131300559"
+      }
+    },
+    "koenigsegg_q35594": {
+      "slug": "koenigsegg_q35594",
+      "name": "Koenigsegg",
+      "name_en": "Koenigsegg",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/koenigsegg-45c2de.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "koenigsegg-45c2de",
+        "wikidata": "Q35594"
+      }
+    },
+    "luxgen_q711545": {
+      "slug": "luxgen_q711545",
+      "name": "Luxgen",
+      "name_en": "Luxgen",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/luxgen-775dfd.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "luxgen-775dfd",
+        "wikidata": "Q711545"
+      }
+    },
+    "_q478214": {
+      "slug": "_q478214",
+      "name": "特斯拉",
+      "name_en": "Tesla",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/tesla-048197.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "tesla-048197",
+        "wikidata": "Q478214"
+      }
+    },
+    "_q53268": {
+      "slug": "_q53268",
+      "name": "豐田",
+      "name_en": "Toyota",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/toyota-9d23cf.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "toyota-9d23cf",
+        "wikidata": "Q53268"
+      }
+    },
+    "lanew_q6464133": {
+      "slug": "lanew_q6464133",
+      "name": "La New",
+      "name_en": "La New",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/lanew-0da3e0.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "lanew-0da3e0",
+        "wikidata": "Q6464133"
+      }
+    },
+    "_q122469454": {
+      "slug": "_q122469454",
+      "name": "阿瘦皮鞋",
+      "name_en": "A.S.O",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/aso-0da3e0.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "aso-0da3e0",
+        "wikidata": "Q122469454"
+      }
+    },
+    "_q132359984": {
+      "slug": "_q132359984",
+      "name": "鞋全家福",
+      "name_en": "familyshoes",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/familyshoes-0da3e0.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "familyshoes-0da3e0",
+        "wikidata": "Q132359984"
+      }
+    },
+    "tyreplus_q110959120": {
+      "slug": "tyreplus_q110959120",
+      "name": "Tyreplus",
+      "name_en": "Tyreplus",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/tyreplus-99cc81.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "tyreplus-99cc81",
+        "wikidata": "Q110959120"
+      }
+    },
+    "justcuts_q116784479": {
+      "slug": "justcuts_q116784479",
+      "name": "Just Cuts",
+      "name_en": "Just Cuts",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/justcuts-f77181.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "justcuts-f77181",
+        "wikidata": "Q116784479"
+      }
+    },
+    "paul_q3370417": {
+      "slug": "paul_q3370417",
+      "name": "Paul",
+      "name_en": "Paul",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/paul-652955.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "paul-652955",
+        "wikidata": "Q3370417"
+      }
+    },
+    "semeur_q108366557": {
+      "slug": "semeur_q108366557",
+      "name": "Semeur聖娜",
+      "name_en": "Semeur",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/semeur-ea5ee6.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "semeur-ea5ee6",
+        "wikidata": "Q108366557"
+      }
+    },
+    "_q57269686": {
+      "slug": "_q57269686",
+      "name": "一之軒",
+      "name_en": "Ijysheng",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "ijysheng-ea5ee6",
+        "wikidata": "Q57269686"
+      }
+    },
+    "_q3138937": {
+      "slug": "_q3138937",
+      "name": "山崎麵包",
+      "name_en": "Yamazaki Baking",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/yamazakibaking-ea5ee6.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "yamazakibaking-ea5ee6",
+        "wikidata": "Q3138937"
+      }
+    },
+    "_q108366505": {
+      "slug": "_q108366505",
+      "name": "樂田麵包屋",
+      "name_en": "GAKUDEN",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/gakuden-ea5ee6.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "gakuden-ea5ee6",
+        "wikidata": "Q108366505"
+      }
+    },
+    "_q111128271": {
+      "slug": "_q111128271",
+      "name": "福利麵包",
+      "name_en": "Florida Bakery",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "floridabakery-ea5ee6",
+        "wikidata": "Q111128271"
+      }
+    },
+    "_q126364999": {
+      "slug": "_q126364999",
+      "name": "順成蛋糕",
+      "name_en": "Shun Chen Bakery",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/shunchenbakery-ea5ee6.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "shunchenbakery-ea5ee6",
+        "wikidata": "Q126364999"
+      }
+    },
+    "_q108366217": {
+      "slug": "_q108366217",
+      "name": "馬可先生",
+      "name_en": "Mr. Mark",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/mrmark-ea5ee6.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "mrmark-ea5ee6",
+        "wikidata": "Q108366217"
+      }
+    },
+    "_q10891540": {
+      "slug": "_q10891540",
+      "name": "全國電子",
+      "name_en": "E-life Mall",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/elifemall-745265.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "elifemall-745265",
+        "wikidata": "Q10891540"
+      }
+    },
+    "3c_q108365710": {
+      "slug": "3c_q108365710",
+      "name": "大同3C",
+      "name_en": "Tatung 3C",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/tatung3c-745265.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "tatung3c-745265",
+        "wikidata": "Q108365710"
+      }
+    },
+    "3c_q11569285": {
+      "slug": "3c_q11569285",
+      "name": "燦坤3C",
+      "name_en": "Tsannkuen 3C",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/tsannkuen3c-745265.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "tsannkuen3c-745265",
+        "wikidata": "Q11569285"
+      }
+    },
+    "3c_q108365505": {
+      "slug": "3c_q108365505",
+      "name": "順發3C",
+      "name_en": "SUNFAR",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/sunfar-745265.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "sunfar-745265",
+        "wikidata": "Q108365505"
+      }
+    },
+    "_q126898686": {
+      "slug": "_q126898686",
+      "name": "可樂旅遊",
+      "name_en": "Cola Tour",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/colatour-6e2961.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "colatour-6e2961",
+        "wikidata": "Q126898686"
+      }
+    },
+    "_q68541676": {
+      "slug": "_q68541676",
+      "name": "易遊網",
+      "name_en": "ezTravel",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "eztravel-6e2961",
+        "wikidata": "Q68541676"
+      }
+    },
+    "_q11103143": {
+      "slug": "_q11103143",
+      "name": "東南旅行社",
+      "name_en": "South East Travel",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/southeasttravel-6e2961.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "southeasttravel-6e2961",
+        "wikidata": "Q11103143"
+      }
+    },
+    "_q10565787": {
+      "slug": "_q10565787",
+      "name": "雄獅旅遊",
+      "name_en": "Lion Travel",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/liontravel-6e2961.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "liontravel-6e2961",
+        "wikidata": "Q10565787"
+      }
+    },
+    "6ixty8ight_q131463201": {
+      "slug": "6ixty8ight_q131463201",
+      "name": "6IXTY8IGHT",
+      "name_en": "6IXTY8IGHT",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/6ixty8ight-7905dc.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "6ixty8ight-7905dc",
+        "wikidata": "Q131463201"
+      }
+    },
+    "agnsb_q282967": {
+      "slug": "agnsb_q282967",
+      "name": "Agnès B.",
+      "name_en": "Agnès B.",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/agnesb-bcfdbd.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "agnesb-bcfdbd",
+        "wikidata": "Q282967"
+      }
+    },
+    "aliceolivia_q4725705": {
+      "slug": "aliceolivia_q4725705",
+      "name": "Alice + Olivia",
+      "name_en": "Alice + Olivia",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "aliceolivia-b99316",
+        "wikidata": "Q4725705"
+      }
+    },
+    "beams_q4876226": {
+      "slug": "beams_q4876226",
+      "name": "Beams",
+      "name_en": "Beams",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/beams-3dc647.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "beams-3dc647",
+        "wikidata": "Q4876226"
+      }
+    },
+    "emon_q132360486": {
+      "slug": "emon_q132360486",
+      "name": "emon依夢",
+      "name_en": "emon",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/emon-9293e1.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "emon-9293e1",
+        "wikidata": "Q132360486"
+      }
+    },
+    "gu_q5512642": {
+      "slug": "gu_q5512642",
+      "name": "GU",
+      "name_en": "GU",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/gu-ff89be.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "gu-ff89be",
+        "wikidata": "Q5512642"
+      }
+    },
+    "maje_q3280458": {
+      "slug": "maje_q3280458",
+      "name": "Maje",
+      "name_en": "Maje",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/maje-ab7b56.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "maje-ab7b56",
+        "wikidata": "Q3280458"
+      }
+    },
+    "net_q28409085": {
+      "slug": "net_q28409085",
+      "name": "NET",
+      "name_en": "NET",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/net-9293e1.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "net-9293e1",
+        "wikidata": "Q28409085"
+      }
+    },
+    "patagonia_q1660552": {
+      "slug": "patagonia_q1660552",
+      "name": "Patagonia",
+      "name_en": "Patagonia",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/patagonia-5dc190.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "patagonia-5dc190",
+        "wikidata": "Q1660552"
+      }
+    },
+    "_q132360513": {
+      "slug": "_q132360513",
+      "name": "伊蕾名店",
+      "name_en": "ILEYED",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/ileyed-9293e1.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "ileyed-9293e1",
+        "wikidata": "Q132360513"
+      }
+    },
+    "chterais_q11307696": {
+      "slug": "chterais_q11307696",
+      "name": "Châteraisé",
+      "name_en": "Châteraisé",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/chateraise-c520ad.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "chateraise-c520ad",
+        "wikidata": "Q11307696"
+      }
+    },
+    "2ndstreet_q11314186": {
+      "slug": "2ndstreet_q11314186",
+      "name": "2nd STREET",
+      "name_en": "2nd STREET",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/2ndstreet-167281.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "2ndstreet-167281",
+        "wikidata": "Q11314186"
+      }
+    },
+    "popmart_q97180096": {
+      "slug": "popmart_q97180096",
+      "name": "Pop Mart",
+      "name_en": "Pop Mart",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/popmart-32846c.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "popmart-32846c",
+        "wikidata": "Q97180096"
+      }
+    },
+    "_q131521392": {
+      "slug": "_q131521392",
+      "name": "玩具反斗城",
+      "name_en": "Toys R Us",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/toysrus-2dd0fd.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "toysrus-2dd0fd",
+        "wikidata": "Q131521392"
+      }
+    },
+    "_q130525426": {
+      "slug": "_q130525426",
+      "name": "衣博士",
+      "name_en": "Dr. Washing",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/drwashing-92267a.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "drwashing-92267a",
+        "wikidata": "Q130525426"
+      }
+    },
+    "jewelcafe_q130525475": {
+      "slug": "jewelcafe_q130525475",
+      "name": "Jewel Cafe",
+      "name_en": "Jewel Cafe",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "jewelcafe-b115a4",
+        "wikidata": "Q130525475"
+      }
+    },
+    "_q130525509": {
+      "slug": "_q130525509",
+      "name": "三井貴金屬",
+      "name_en": "三井貴金屬",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/9074c9-a7992b.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "9074c9-a7992b",
+        "wikidata": "Q130525509"
+      }
+    },
+    "_q126459819": {
+      "slug": "_q126459819",
+      "name": "今生金飾",
+      "name_en": "GoldenLife",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/goldenlife-a7992b.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "goldenlife-a7992b",
+        "wikidata": "Q126459819"
+      }
+    },
+    "_q48880993": {
+      "slug": "_q48880993",
+      "name": "周大福",
+      "name_en": "Chow Tai Fook",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/chowtaifook-4629af.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "chowtaifook-4629af",
+        "wikidata": "Q48880993"
+      }
+    },
+    "_q126457805": {
+      "slug": "_q126457805",
+      "name": "點睛品",
+      "name_en": "Emphasis",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/emphasis-a7992b.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "emphasis-a7992b",
+        "wikidata": "Q126457805"
+      }
+    },
+    "ticketmaster_q2609162": {
+      "slug": "ticketmaster_q2609162",
+      "name": "Ticketmaster",
+      "name_en": "Ticketmaster",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/ticketmaster-9f0b74.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "ticketmaster-9f0b74",
+        "wikidata": "Q2609162"
+      }
+    },
+    "_q10915473": {
+      "slug": "_q10915473",
+      "name": "台灣彩券",
+      "name_en": "Taiwan Lottery",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "taiwanlottery-e831bc",
+        "wikidata": "Q10915473"
+      }
+    },
+    "_q4207246": {
+      "slug": "_q4207246",
+      "name": "余仁生",
+      "name_en": "Eu Yan Sang",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/euyansang-5606dd.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "euyansang-5606dd",
+        "wikidata": "Q4207246"
+      }
+    },
+    "laline_q55649188": {
+      "slug": "laline_q55649188",
+      "name": "Laline",
+      "name_en": "Laline",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/laline-255338.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "laline-255338",
+        "wikidata": "Q55649188"
+      }
+    },
+    "merlenormancosmetics_q104844059": {
+      "slug": "merlenormancosmetics_q104844059",
+      "name": "Merle Norman",
+      "name_en": "Merle Norman",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/merlenorman-f96c07.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "merlenorman-f96c07",
+        "wikidata": "Q104844059"
+      }
+    },
+    "_q1477321": {
+      "slug": "_q1477321",
+      "name": "葉露芝",
+      "name_en": "Yves Rocher",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/yvesrocher-4d255f.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "yvesrocher-4d255f",
+        "wikidata": "Q1477321"
+      }
+    }
+  }
+}

@@ -1,0 +1,1956 @@
+{
+  "type": "brand_catalog",
+  "version": 6,
+  "source": "nsi_auto_generated",
+  "country": "ie",
+  "category": "supermarket",
+  "total_brands": 139,
+  "brand_aliases": {
+    "eason_q3046482": {
+      "slug": "eason_q3046482",
+      "name": "Eason",
+      "name_en": "Eason",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/eason-202425.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "eason-202425",
+        "wikidata": "Q3046482"
+      }
+    },
+    "theworks_q7775853": {
+      "slug": "theworks_q7775853",
+      "name": "The Works",
+      "name_en": "The Works",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/theworks-b448ba.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "theworks-b448ba",
+        "wikidata": "Q7775853"
+      }
+    },
+    "waterstones_q151779": {
+      "slug": "waterstones_q151779",
+      "name": "Waterstones",
+      "name_en": "Waterstones",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/waterstones-3a34ca.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "waterstones-3a34ca",
+        "wikidata": "Q151779"
+      }
+    },
+    "dreams_q5306688": {
+      "slug": "dreams_q5306688",
+      "name": "Dreams",
+      "name_en": "Dreams",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/dreams-8fcb64.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "dreams-8fcb64",
+        "wikidata": "Q5306688"
+      }
+    },
+    "aldialdisdgroup_q41171672": {
+      "slug": "aldialdisdgroup_q41171672",
+      "name": "Aldi",
+      "name_en": "Aldi",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/aldi-4b76bf.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "aldi-4b76bf",
+        "wikidata": "Q41171672"
+      }
+    },
+    "centra_q747678": {
+      "slug": "centra_q747678",
+      "name": "Centra",
+      "name_en": "Centra",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/centra-0b7623.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "centra-0b7623",
+        "wikidata": "Q747678"
+      }
+    },
+    "costcutter_q5175072": {
+      "slug": "costcutter_q5175072",
+      "name": "Costcutter",
+      "name_en": "Costcutter",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/costcutter-31620e.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "costcutter-31620e",
+        "wikidata": "Q5175072"
+      }
+    },
+    "dunnesstores_q1266203": {
+      "slug": "dunnesstores_q1266203",
+      "name": "Dunnes Stores",
+      "name_en": "Dunnes Stores",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/dunnesstores-7a9c59.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "dunnesstores-7a9c59",
+        "wikidata": "Q1266203"
+      }
+    },
+    "londisireland_q21015800": {
+      "slug": "londisireland_q21015800",
+      "name": "Londis",
+      "name_en": "Londis",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/londis-cb4625.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "londis-cb4625",
+        "wikidata": "Q21015800"
+      }
+    },
+    "msfoodhall_q714491": {
+      "slug": "msfoodhall_q714491",
+      "name": "M&S Foodhall",
+      "name_en": "M&S Foodhall",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/mandsfoodhall-b7087f.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "mandsfoodhall-b7087f",
+        "wikidata": "Q714491"
+      }
+    },
+    "supervaluirelanduk_q7642081": {
+      "slug": "supervaluirelanduk_q7642081",
+      "name": "SuperValu",
+      "name_en": "SuperValu",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "supervalu-b7087f",
+        "wikidata": "Q7642081"
+      }
+    },
+    "tescoextra_q25172225": {
+      "slug": "tescoextra_q25172225",
+      "name": "Tesco Extra",
+      "name_en": "Tesco Extra",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "tescoextra-66affc",
+        "wikidata": "Q25172225"
+      }
+    },
+    "tescometro_q57551648": {
+      "slug": "tescometro_q57551648",
+      "name": "Tesco Metro",
+      "name_en": "Tesco Metro",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "tescometro-23ec32",
+        "wikidata": "Q57551648"
+      }
+    },
+    "tanningshop_q123101132": {
+      "slug": "tanningshop_q123101132",
+      "name": "Tanning Shop",
+      "name_en": "Tanning Shop",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/tanningshop-2786f9.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "tanningshop-2786f9",
+        "wikidata": "Q123101132"
+      }
+    },
+    "thrapieclinic_q123034602": {
+      "slug": "thrapieclinic_q123034602",
+      "name": "Thérapie Clinic",
+      "name_en": "Thérapie Clinic",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/therapieclinic-a549e8.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "therapieclinic-a549e8",
+        "wikidata": "Q123034602"
+      }
+    },
+    "goldendiscs_q5579324": {
+      "slug": "goldendiscs_q5579324",
+      "name": "Golden Discs",
+      "name_en": "Golden Discs",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/goldendiscs-bbd6e8.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "goldendiscs-bbd6e8",
+        "wikidata": "Q5579324"
+      }
+    },
+    "eurocarparts_q23782692": {
+      "slug": "eurocarparts_q23782692",
+      "name": "Euro Car Parts",
+      "name_en": "Euro Car Parts",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/eurocarparts-078f70.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "eurocarparts-078f70",
+        "wikidata": "Q23782692"
+      }
+    },
+    "gsfcarparts_q80963064": {
+      "slug": "gsfcarparts_q80963064",
+      "name": "GSF Car Parts",
+      "name_en": "GSF Car Parts",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "gsfcarparts-078f70",
+        "wikidata": "Q80963064"
+      }
+    },
+    "halfords_q3398786": {
+      "slug": "halfords_q3398786",
+      "name": "Halfords",
+      "name_en": "Halfords",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/halfords-078f70.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "halfords-078f70",
+        "wikidata": "Q3398786"
+      }
+    },
+    "hsshire_q5636000": {
+      "slug": "hsshire_q5636000",
+      "name": "HSS Hire",
+      "name_en": "HSS Hire",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/hsshire-a3cdb3.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "hsshire-a3cdb3",
+        "wikidata": "Q5636000"
+      }
+    },
+    "loxam_q3264407": {
+      "slug": "loxam_q3264407",
+      "name": "Loxam",
+      "name_en": "Loxam",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/loxam-a4cd21.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "loxam-a4cd21",
+        "wikidata": "Q3264407"
+      }
+    },
+    "smiggle_q7544536": {
+      "slug": "smiggle_q7544536",
+      "name": "Smiggle",
+      "name_en": "Smiggle",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/smiggle-471bdb.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "smiggle-471bdb",
+        "wikidata": "Q7544536"
+      }
+    },
+    "sunbeltrentals_q102396721": {
+      "slug": "sunbeltrentals_q102396721",
+      "name": "Sunbelt Rentals",
+      "name_en": "Sunbelt Rentals",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/sunbeltrentals-a70a22.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "sunbeltrentals-a70a22",
+        "wikidata": "Q102396721"
+      }
+    },
+    "boots_q6123139": {
+      "slug": "boots_q6123139",
+      "name": "Boots",
+      "name_en": "Boots",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/boots-b67e62.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "boots-b67e62",
+        "wikidata": "Q6123139"
+      }
+    },
+    "normal_q19562429": {
+      "slug": "normal_q19562429",
+      "name": "Normal",
+      "name_en": "Normal",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/normal-9970e8.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "normal-9970e8",
+        "wikidata": "Q19562429"
+      }
+    },
+    "superdrug_q7643261": {
+      "slug": "superdrug_q7643261",
+      "name": "Superdrug",
+      "name_en": "Superdrug",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/superdrug-b67e62.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "superdrug-b67e62",
+        "wikidata": "Q7643261"
+      }
+    },
+    "dealz_q16942585": {
+      "slug": "dealz_q16942585",
+      "name": "Dealz",
+      "name_en": "Dealz",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/dealz-01f38b.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "dealz-01f38b",
+        "wikidata": "Q16942585"
+      }
+    },
+    "eurogiant_q113197596": {
+      "slug": "eurogiant_q113197596",
+      "name": "EuroGiant",
+      "name_en": "EuroGiant",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/eurogiant-d3831c.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "eurogiant-d3831c",
+        "wikidata": "Q113197596"
+      }
+    },
+    "flyingtigercopenhagen_q2786319": {
+      "slug": "flyingtigercopenhagen_q2786319",
+      "name": "Flying Tiger Copenhagen",
+      "name_en": "Flying Tiger Copenhagen",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/flyingtigercopenhagen-55ef00.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "flyingtigercopenhagen-55ef00",
+        "wikidata": "Q2786319"
+      }
+    },
+    "mrprice_q113197454": {
+      "slug": "mrprice_q113197454",
+      "name": "Mr. Price",
+      "name_en": "Mr. Price",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/mrprice-d3831c.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "mrprice-d3831c",
+        "wikidata": "Q113197454"
+      }
+    },
+    "carpetright_q5045782": {
+      "slug": "carpetright_q5045782",
+      "name": "Carpetright",
+      "name_en": "Carpetright",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/carpetright-68566f.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "carpetright-68566f",
+        "wikidata": "Q5045782"
+      }
+    },
+    "debenhams_q1181484": {
+      "slug": "debenhams_q1181484",
+      "name": "Debenhams",
+      "name_en": "Debenhams",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/debenhams-a29e63.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "debenhams-a29e63",
+        "wikidata": "Q1181484"
+      }
+    },
+    "harveynorman_q4040441": {
+      "slug": "harveynorman_q4040441",
+      "name": "Harvey Norman",
+      "name_en": "Harvey Norman",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/harveynorman-b73e73.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "harveynorman-b73e73",
+        "wikidata": "Q4040441"
+      }
+    },
+    "marksspencer_q714491": {
+      "slug": "marksspencer_q714491",
+      "name": "Marks & Spencer",
+      "name_en": "Marks & Spencer",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/marksandspencer-3de0e9.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "marksandspencer-3de0e9",
+        "wikidata": "Q714491"
+      }
+    },
+    "muji_q708789": {
+      "slug": "muji_q708789",
+      "name": "Muji",
+      "name_en": "Muji",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/muji-5ebe4b.svg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "muji-5ebe4b",
+        "wikidata": "Q708789"
+      }
+    },
+    "tkmaxx_q23823668": {
+      "slug": "tkmaxx_q23823668",
+      "name": "TK Maxx",
+      "name_en": "TK Maxx",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/tkmaxx-d02268.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "tkmaxx-d02268",
+        "wikidata": "Q23823668"
+      }
+    },
+    "barnardos_q2884670": {
+      "slug": "barnardos_q2884670",
+      "name": "Barnardo's",
+      "name_en": "Barnardo's",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/barnardos-f84d6b.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "barnardos-f84d6b",
+        "wikidata": "Q2884670"
+      }
+    },
+    "oxfam_q267941": {
+      "slug": "oxfam_q267941",
+      "name": "Oxfam",
+      "name_en": "Oxfam",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/oxfam-70fc14.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "oxfam-70fc14",
+        "wikidata": "Q267941"
+      }
+    },
+    "rnlishop_q2166873": {
+      "slug": "rnlishop_q2166873",
+      "name": "RNLI Shop",
+      "name_en": "RNLI Shop",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/rnlishop-f84d6b.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "rnlishop-f84d6b",
+        "wikidata": "Q2166873"
+      }
+    },
+    "samaritans_q7408851": {
+      "slug": "samaritans_q7408851",
+      "name": "Samaritans",
+      "name_en": "Samaritans",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/samaritans-f84d6b.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "samaritans-f84d6b",
+        "wikidata": "Q7408851"
+      }
+    },
+    "sueryder_q7634271": {
+      "slug": "sueryder_q7634271",
+      "name": "Sue Ryder",
+      "name_en": "Sue Ryder",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/sueryder-f84d6b.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "sueryder-f84d6b",
+        "wikidata": "Q7634271"
+      }
+    },
+    "vincents": {
+      "slug": "vincents",
+      "name": "Vincent's",
+      "name_en": "Vincent's",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "vincents-bbdeed",
+        "wikidata": ""
+      }
+    },
+    "americangolf_q62657494": {
+      "slug": "americangolf_q62657494",
+      "name": "American Golf",
+      "name_en": "American Golf",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/americangolf-03b7aa.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "americangolf-03b7aa",
+        "wikidata": "Q62657494"
+      }
+    },
+    "hoka_q16908664": {
+      "slug": "hoka_q16908664",
+      "name": "Hoka",
+      "name_en": "Hoka",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "hoka-9f13b9",
+        "wikidata": "Q16908664"
+      }
+    },
+    "intersportelverys_q5368026": {
+      "slug": "intersportelverys_q5368026",
+      "name": "Intersport Elverys",
+      "name_en": "Intersport Elverys",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/intersportelverys-6fd3c0.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "intersportelverys-6fd3c0",
+        "wikidata": "Q5368026"
+      }
+    },
+    "lifestylesports_q6545495": {
+      "slug": "lifestylesports_q6545495",
+      "name": "Life Style Sports",
+      "name_en": "Life Style Sports",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/lifestylesports-6fd3c0.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "lifestylesports-6fd3c0",
+        "wikidata": "Q6545495"
+      }
+    },
+    "runnersneed_q110549513": {
+      "slug": "runnersneed_q110549513",
+      "name": "Runners Need",
+      "name_en": "Runners Need",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/runnersneed-03b7aa.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "runnersneed-03b7aa",
+        "wikidata": "Q110549513"
+      }
+    },
+    "mountainwarehouse_q6925414": {
+      "slug": "mountainwarehouse_q6925414",
+      "name": "Mountain Warehouse",
+      "name_en": "Mountain Warehouse",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/mountainwarehouse-19caf6.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "mountainwarehouse-19caf6",
+        "wikidata": "Q6925414"
+      }
+    },
+    "tog24_q131273719": {
+      "slug": "tog24_q131273719",
+      "name": "TOG24",
+      "name_en": "TOG24",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/tog24-911a4c.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "tog24-911a4c",
+        "wikidata": "Q131273719"
+      }
+    },
+    "trespass_q17035733": {
+      "slug": "trespass_q17035733",
+      "name": "Trespass",
+      "name_en": "Trespass",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/trespass-0f1422.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "trespass-0f1422",
+        "wikidata": "Q17035733"
+      }
+    },
+    "baroneracing_q113045943": {
+      "slug": "baroneracing_q113045943",
+      "name": "Bar One Racing",
+      "name_en": "Bar One Racing",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "baroneracing-15bf4d",
+        "wikidata": "Q113045943"
+      }
+    },
+    "boylesports_q56760280": {
+      "slug": "boylesports_q56760280",
+      "name": "BoyleSports",
+      "name_en": "BoyleSports",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "boylesports-afd1fc",
+        "wikidata": "Q56760280"
+      }
+    },
+    "ladbrokes_q1799875": {
+      "slug": "ladbrokes_q1799875",
+      "name": "Ladbrokes",
+      "name_en": "Ladbrokes",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "ladbrokes-afd1fc",
+        "wikidata": "Q1799875"
+      }
+    },
+    "paddypower_q3888718": {
+      "slug": "paddypower_q3888718",
+      "name": "Paddy Power",
+      "name_en": "Paddy Power",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/paddypower-afd1fc.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "paddypower-afd1fc",
+        "wikidata": "Q3888718"
+      }
+    },
+    "rexel_q962489": {
+      "slug": "rexel_q962489",
+      "name": "Rexel",
+      "name_en": "Rexel",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/rexel-091354.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "rexel-091354",
+        "wikidata": "Q962489"
+      }
+    },
+    "applegreen_q7178908": {
+      "slug": "applegreen_q7178908",
+      "name": "Applegreen",
+      "name_en": "Applegreen",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/applegreen-cc2a33.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "applegreen-cc2a33",
+        "wikidata": "Q7178908"
+      }
+    },
+    "daytoday_q121435331": {
+      "slug": "daytoday_q121435331",
+      "name": "Day-Today",
+      "name_en": "Day-Today",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/daytoday-31620e.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "daytoday-31620e",
+        "wikidata": "Q121435331"
+      }
+    },
+    "daybreak_q112901144": {
+      "slug": "daybreak_q112901144",
+      "name": "Daybreak",
+      "name_en": "Daybreak",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/daybreak-cb4625.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "daybreak-cb4625",
+        "wikidata": "Q112901144"
+      }
+    },
+    "gala_q5517749": {
+      "slug": "gala_q5517749",
+      "name": "Gala",
+      "name_en": "Gala",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/gala-cb4625.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "gala-cb4625",
+        "wikidata": "Q5517749"
+      }
+    },
+    "ikeaswedishfoodmarket_q54078": {
+      "slug": "ikeaswedishfoodmarket_q54078",
+      "name": "IKEA Swedish Food Market",
+      "name_en": "IKEA Swedish Food Market",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/ikeaswedishfoodmarket-e66215.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "ikeaswedishfoodmarket-e66215",
+        "wikidata": "Q54078"
+      }
+    },
+    "maceireland_q75236910": {
+      "slug": "maceireland_q75236910",
+      "name": "Mace",
+      "name_en": "Mace",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/mace-cb4625.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "mace-cb4625",
+        "wikidata": "Q75236910"
+      }
+    },
+    "maxol_q3302837": {
+      "slug": "maxol_q3302837",
+      "name": "Maxol",
+      "name_en": "Maxol",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/maxol-0b7623.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "maxol-0b7623",
+        "wikidata": "Q3302837"
+      }
+    },
+    "xl_q4836838": {
+      "slug": "xl_q4836838",
+      "name": "XL",
+      "name_en": "XL",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "xl-cb4625",
+        "wikidata": "Q4836838"
+      }
+    },
+    "designersofas_q131695219": {
+      "slug": "designersofas_q131695219",
+      "name": "Designer Sofas",
+      "name_en": "Designer Sofas",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/designersofas-94fffd.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "designersofas-94fffd",
+        "wikidata": "Q131695219"
+      }
+    },
+    "dfs_q5204927": {
+      "slug": "dfs_q5204927",
+      "name": "DFS",
+      "name_en": "DFS",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/dfs-94fffd.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "dfs-94fffd",
+        "wikidata": "Q5204927"
+      }
+    },
+    "ezlivingfurniture_q113472646": {
+      "slug": "ezlivingfurniture_q113472646",
+      "name": "EZ Living Furniture",
+      "name_en": "EZ Living Furniture",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/ezlivingfurniture-53f64f.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "ezlivingfurniture-53f64f",
+        "wikidata": "Q113472646"
+      }
+    },
+    "ikea_q54078": {
+      "slug": "ikea_q54078",
+      "name": "IKEA",
+      "name_en": "IKEA",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/ikea-ac4ccb.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "ikea-ac4ccb",
+        "wikidata": "Q54078"
+      }
+    },
+    "annsummers_q579524": {
+      "slug": "annsummers_q579524",
+      "name": "Ann Summers",
+      "name_en": "Ann Summers",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "annsummers-d8134e",
+        "wikidata": "Q579524"
+      }
+    },
+    "equivalenza_q104649798": {
+      "slug": "equivalenza_q104649798",
+      "name": "Equivalenza",
+      "name_en": "Equivalenza",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/equivalenza-59ad61.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "equivalenza-59ad61",
+        "wikidata": "Q104649798"
+      }
+    },
+    "bssgroup_q4836629": {
+      "slug": "bssgroup_q4836629",
+      "name": "BSS Group",
+      "name_en": "BSS Group",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/bssgroup-81bc6e.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "bssgroup-81bc6e",
+        "wikidata": "Q4836629"
+      }
+    },
+    "homestoremore_q113471802": {
+      "slug": "homestoremore_q113471802",
+      "name": "Home Store + More",
+      "name_en": "Home Store + More",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/homestoremore-b52391.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "homestoremore-b52391",
+        "wikidata": "Q113471802"
+      }
+    },
+    "therange_q7759409": {
+      "slug": "therange_q7759409",
+      "name": "The Range",
+      "name_en": "The Range",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/therange-81bc6e.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "therange-81bc6e",
+        "wikidata": "Q7759409"
+      }
+    },
+    "maxizoo_q108403242": {
+      "slug": "maxizoo_q108403242",
+      "name": "Maxi Zoo",
+      "name_en": "Maxi Zoo",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "maxizoo-3e2920",
+        "wikidata": "Q108403242"
+      }
+    },
+    "petmania_q113281278": {
+      "slug": "petmania_q113281278",
+      "name": "Petmania",
+      "name_en": "Petmania",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/petmania-7c67e0.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "petmania-7c67e0",
+        "wikidata": "Q113281278"
+      }
+    },
+    "petstop_q113197342": {
+      "slug": "petstop_q113197342",
+      "name": "Petstop",
+      "name_en": "Petstop",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/petstop-7c67e0.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "petstop-7c67e0",
+        "wikidata": "Q113197342"
+      }
+    },
+    "petworld_q118139531": {
+      "slug": "petworld_q118139531",
+      "name": "Petworld",
+      "name_en": "Petworld",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/petworld-7c67e0.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "petworld-7c67e0",
+        "wikidata": "Q118139531"
+      }
+    },
+    "kwikfit_q958053": {
+      "slug": "kwikfit_q958053",
+      "name": "Kwik Fit",
+      "name_en": "Kwik Fit",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/kwikfit-b75a4b.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "kwikfit-b75a4b",
+        "wikidata": "Q958053"
+      }
+    },
+    "acetate_q110516413": {
+      "slug": "acetate_q110516413",
+      "name": "Ace & Tate",
+      "name_en": "Ace & Tate",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/aceandtate-b2ee21.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "aceandtate-b2ee21",
+        "wikidata": "Q110516413"
+      }
+    },
+    "rayban_q653941": {
+      "slug": "rayban_q653941",
+      "name": "Ray-Ban",
+      "name_en": "Ray-Ban",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/rayban-58de3f.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "rayban-58de3f",
+        "wikidata": "Q653941"
+      }
+    },
+    "torgaoptical_q140698453": {
+      "slug": "torgaoptical_q140698453",
+      "name": "Torga Optical",
+      "name_en": "Torga Optical",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/torgaoptical-7d9017.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "torgaoptical-7d9017",
+        "wikidata": "Q140698453"
+      }
+    },
+    "kurtgeiger_q17063744": {
+      "slug": "kurtgeiger_q17063744",
+      "name": "Kurt Geiger",
+      "name_en": "Kurt Geiger",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/kurtgeiger-c0bfcb.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "kurtgeiger-c0bfcb",
+        "wikidata": "Q17063744"
+      }
+    },
+    "office_q7079121": {
+      "slug": "office_q7079121",
+      "name": "Office",
+      "name_en": "Office",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/office-3ba4eb.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "office-3ba4eb",
+        "wikidata": "Q7079121"
+      }
+    },
+    "schuh_q7432952": {
+      "slug": "schuh_q7432952",
+      "name": "Schuh",
+      "name_en": "Schuh",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/schuh-a4f363.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "schuh-a4f363",
+        "wikidata": "Q7432952"
+      }
+    },
+    "shoezone_q7500016": {
+      "slug": "shoezone_q7500016",
+      "name": "Shoe Zone",
+      "name_en": "Shoe Zone",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/shoezone-c06ee3.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "shoezone-c06ee3",
+        "wikidata": "Q7500016"
+      }
+    },
+    "3storeireland_q19840921": {
+      "slug": "3storeireland_q19840921",
+      "name": "3 Store",
+      "name_en": "3 Store",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/3store-dbafb9.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "3store-dbafb9",
+        "wikidata": "Q19840921"
+      }
+    },
+    "eir_q3049473": {
+      "slug": "eir_q3049473",
+      "name": "Eir",
+      "name_en": "Eir",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "eir-dbafb9",
+        "wikidata": "Q3049473"
+      }
+    },
+    "o2_q1759255": {
+      "slug": "o2_q1759255",
+      "name": "O2",
+      "name_en": "O2",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/o2-d2c5a6.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "o2-d2c5a6",
+        "wikidata": "Q1759255"
+      }
+    },
+    "vodafone_q122141": {
+      "slug": "vodafone_q122141",
+      "name": "Vodafone",
+      "name_en": "Vodafone",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/vodafone-187d7d.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "vodafone-187d7d",
+        "wikidata": "Q122141"
+      }
+    },
+    "iceland_q721810": {
+      "slug": "iceland_q721810",
+      "name": "Iceland",
+      "name_en": "Iceland",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/iceland-0c2cb7.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "iceland-0c2cb7",
+        "wikidata": "Q721810"
+      }
+    },
+    "timpson_q7807658": {
+      "slug": "timpson_q7807658",
+      "name": "Timpson",
+      "name_en": "Timpson",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "timpson-5c571a",
+        "wikidata": "Q7807658"
+      }
+    },
+    "mulberry_q3866987": {
+      "slug": "mulberry_q3866987",
+      "name": "Mulberry",
+      "name_en": "Mulberry",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/mulberry-e1f087.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "mulberry-e1f087",
+        "wikidata": "Q3866987"
+      }
+    },
+    "coach_q727697": {
+      "slug": "coach_q727697",
+      "name": "Coach",
+      "name_en": "Coach",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/coach-dc35d7.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "coach-dc35d7",
+        "wikidata": "Q727697"
+      }
+    },
+    "cex_q5055676": {
+      "slug": "cex_q5055676",
+      "name": "CeX",
+      "name_en": "CeX",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/cex-75e32e.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "cex-75e32e",
+        "wikidata": "Q5055676"
+      }
+    },
+    "currys_q3246464": {
+      "slug": "currys_q3246464",
+      "name": "Currys",
+      "name_en": "Currys",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/currys-5f4e0b.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "currys-5f4e0b",
+        "wikidata": "Q3246464"
+      }
+    },
+    "didelectrical_q113471741": {
+      "slug": "didelectrical_q113471741",
+      "name": "DID Electrical",
+      "name_en": "DID Electrical",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/didelectrical-4873ea.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "didelectrical-4873ea",
+        "wikidata": "Q113471741"
+      }
+    },
+    "inmotion_q109648041": {
+      "slug": "inmotion_q109648041",
+      "name": "InMotion",
+      "name_en": "InMotion",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/inmotion-2d3e16.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "inmotion-2d3e16",
+        "wikidata": "Q109648041"
+      }
+    },
+    "abercrombiefitch_q319344": {
+      "slug": "abercrombiefitch_q319344",
+      "name": "Abercrombie & Fitch",
+      "name_en": "Abercrombie & Fitch",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/abercrombieandfitch-c53b2f.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "abercrombieandfitch-c53b2f",
+        "wikidata": "Q319344"
+      }
+    },
+    "allsaints_q4728473": {
+      "slug": "allsaints_q4728473",
+      "name": "AllSaints",
+      "name_en": "AllSaints",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/allsaints-200d98.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "allsaints-200d98",
+        "wikidata": "Q4728473"
+      }
+    },
+    "badrhino_q84161924": {
+      "slug": "badrhino_q84161924",
+      "name": "BadRhino",
+      "name_en": "BadRhino",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/badrhino-94f7c8.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "badrhino-94f7c8",
+        "wikidata": "Q84161924"
+      }
+    },
+    "dorothyperkins_q5298588": {
+      "slug": "dorothyperkins_q5298588",
+      "name": "Dorothy Perkins",
+      "name_en": "Dorothy Perkins",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/dorothyperkins-907b92.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "dorothyperkins-907b92",
+        "wikidata": "Q5298588"
+      }
+    },
+    "fatface_q5437186": {
+      "slug": "fatface_q5437186",
+      "name": "Fat Face",
+      "name_en": "Fat Face",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/fatface-5e4c8e.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "fatface-5e4c8e",
+        "wikidata": "Q5437186"
+      }
+    },
+    "jackwills_q6115814": {
+      "slug": "jackwills_q6115814",
+      "name": "Jack Wills",
+      "name_en": "Jack Wills",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/jackwills-75e7ba.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "jackwills-75e7ba",
+        "wikidata": "Q6115814"
+      }
+    },
+    "jdsports_q6108019": {
+      "slug": "jdsports_q6108019",
+      "name": "JD Sports",
+      "name_en": "JD Sports",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/jdsports-5e715a.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "jdsports-5e715a",
+        "wikidata": "Q6108019"
+      }
+    },
+    "joules_q25351738": {
+      "slug": "joules_q25351738",
+      "name": "Joules",
+      "name_en": "Joules",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/joules-5e4c8e.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "joules-5e4c8e",
+        "wikidata": "Q25351738"
+      }
+    },
+    "katespadenewyork_q6375797": {
+      "slug": "katespadenewyork_q6375797",
+      "name": "Kate Spade New York",
+      "name_en": "Kate Spade New York",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/katespadenewyork-3fff8f.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "katespadenewyork-3fff8f",
+        "wikidata": "Q6375797"
+      }
+    },
+    "louiscopelandandsons_q118139742": {
+      "slug": "louiscopelandandsons_q118139742",
+      "name": "Louis Copeland and Sons",
+      "name_en": "Louis Copeland and Sons",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/louiscopelandandsons-b30dbb.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "louiscopelandandsons-b30dbb",
+        "wikidata": "Q118139742"
+      }
+    },
+    "lululemon_q6702957": {
+      "slug": "lululemon_q6702957",
+      "name": "Lululemon",
+      "name_en": "Lululemon",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/lululemon-4bc474.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "lululemon-4bc474",
+        "wikidata": "Q6702957"
+      }
+    },
+    "monsoon_q65007501": {
+      "slug": "monsoon_q65007501",
+      "name": "Monsoon",
+      "name_en": "Monsoon",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/monsoon-5e4c8e.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "monsoon-5e4c8e",
+        "wikidata": "Q65007501"
+      }
+    },
+    "newlook_q12063852": {
+      "slug": "newlook_q12063852",
+      "name": "New Look",
+      "name_en": "New Look",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "newlook-f337da",
+        "wikidata": "Q12063852"
+      }
+    },
+    "oasis_q64532852": {
+      "slug": "oasis_q64532852",
+      "name": "Oasis",
+      "name_en": "Oasis",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/oasis-cefcc8.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "oasis-cefcc8",
+        "wikidata": "Q64532852"
+      }
+    },
+    "patagonia_q1660552": {
+      "slug": "patagonia_q1660552",
+      "name": "Patagonia",
+      "name_en": "Patagonia",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/patagonia-5dc190.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "patagonia-5dc190",
+        "wikidata": "Q1660552"
+      }
+    },
+    "penneys_q137023": {
+      "slug": "penneys_q137023",
+      "name": "Penneys",
+      "name_en": "Penneys",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/penneys-b30dbb.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "penneys-b30dbb",
+        "wikidata": "Q137023"
+      }
+    },
+    "pepco_q24908166": {
+      "slug": "pepco_q24908166",
+      "name": "Pep&Co",
+      "name_en": "Pep&Co",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/pepandco-94f7c8.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "pepandco-94f7c8",
+        "wikidata": "Q24908166"
+      }
+    },
+    "quiz_q29995941": {
+      "slug": "quiz_q29995941",
+      "name": "Quiz",
+      "name_en": "Quiz",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "quiz-94f7c8",
+        "wikidata": "Q29995941"
+      }
+    },
+    "riverisland_q2670328": {
+      "slug": "riverisland_q2670328",
+      "name": "River Island",
+      "name_en": "River Island",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/riverisland-a754e7.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "riverisland-a754e7",
+        "wikidata": "Q2670328"
+      }
+    },
+    "sweatybetty_q7654224": {
+      "slug": "sweatybetty_q7654224",
+      "name": "Sweaty Betty",
+      "name_en": "Sweaty Betty",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/sweatybetty-81ce8b.svg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "sweatybetty-81ce8b",
+        "wikidata": "Q7654224"
+      }
+    },
+    "usc_q7866331": {
+      "slug": "usc_q7866331",
+      "name": "USC",
+      "name_en": "USC",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/usc-94f7c8.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "usc-94f7c8",
+        "wikidata": "Q7866331"
+      }
+    },
+    "wallis_q7963123": {
+      "slug": "wallis_q7963123",
+      "name": "Wallis",
+      "name_en": "Wallis",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/wallis-94f7c8.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "wallis-94f7c8",
+        "wikidata": "Q7963123"
+      }
+    },
+    "yoursclothing_q84163322": {
+      "slug": "yoursclothing_q84163322",
+      "name": "Yours Clothing",
+      "name_en": "Yours Clothing",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/yoursclothing-811b8c.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "yoursclothing-811b8c",
+        "wikidata": "Q84163322"
+      }
+    },
+    "argos_q4789707": {
+      "slug": "argos_q4789707",
+      "name": "Argos",
+      "name_en": "Argos",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "argos-3930ea",
+        "wikidata": "Q4789707"
+      }
+    },
+    "harrycorry_q5668069": {
+      "slug": "harrycorry_q5668069",
+      "name": "Harry Corry",
+      "name_en": "Harry Corry",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/harrycorry-567cc8.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "harrycorry-567cc8",
+        "wikidata": "Q5668069"
+      }
+    },
+    "homesense_q16844433": {
+      "slug": "homesense_q16844433",
+      "name": "HomeSense",
+      "name_en": "HomeSense",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/homesense-d842e9.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "homesense-d842e9",
+        "wikidata": "Q16844433"
+      }
+    },
+    "cardfactory_q5038192": {
+      "slug": "cardfactory_q5038192",
+      "name": "Card Factory",
+      "name_en": "Card Factory",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/cardfactory-d8c200.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "cardfactory-d8c200",
+        "wikidata": "Q5038192"
+      }
+    },
+    "smyths_q7546779": {
+      "slug": "smyths_q7546779",
+      "name": "Smyths",
+      "name_en": "Smyths",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "smyths-abf82e",
+        "wikidata": "Q7546779"
+      }
+    },
+    "toymaster_q7830615": {
+      "slug": "toymaster_q7830615",
+      "name": "Toymaster",
+      "name_en": "Toymaster",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/toymaster-3a8f1c.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "toymaster-3a8f1c",
+        "wikidata": "Q7830615"
+      }
+    },
+    "homebase_q9293447": {
+      "slug": "homebase_q9293447",
+      "name": "Homebase",
+      "name_en": "Homebase",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/homebase-0c42e1.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "homebase-0c42e1",
+        "wikidata": "Q9293447"
+      }
+    },
+    "woodies_q25344847": {
+      "slug": "woodies_q25344847",
+      "name": "Woodie's",
+      "name_en": "Woodie's",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/woodies-4f5e7a.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "woodies-4f5e7a",
+        "wikidata": "Q25344847"
+      }
+    },
+    "sallybeauty_q7405065": {
+      "slug": "sallybeauty_q7405065",
+      "name": "Sally Beauty",
+      "name_en": "Sally Beauty",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/sallybeauty-2abc62.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "sallybeauty-2abc62",
+        "wikidata": "Q7405065"
+      }
+    },
+    "evergreenhealthfoods_q118139610": {
+      "slug": "evergreenhealthfoods_q118139610",
+      "name": "Evergreen Healthfoods",
+      "name_en": "Evergreen Healthfoods",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/evergreenhealthfoods-a6966d.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "evergreenhealthfoods-a6966d",
+        "wikidata": "Q118139610"
+      }
+    },
+    "hollandbarrett_q5880870": {
+      "slug": "hollandbarrett_q5880870",
+      "name": "Holland & Barrett",
+      "name_en": "Holland & Barrett",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/hollandandbarrett-802102.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "hollandandbarrett-802102",
+        "wikidata": "Q5880870"
+      }
+    },
+    "carryout_q116645699": {
+      "slug": "carryout_q116645699",
+      "name": "Carry Out",
+      "name_en": "Carry Out",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "carryout-986e1f",
+        "wikidata": "Q116645699"
+      }
+    },
+    "cavavin_q36017956": {
+      "slug": "cavavin_q36017956",
+      "name": "Cavavin",
+      "name_en": "Cavavin",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "cavavin-fb34ab",
+        "wikidata": "Q36017956"
+      }
+    },
+    "obrienswine_q113151266": {
+      "slug": "obrienswine_q113151266",
+      "name": "O'Briens",
+      "name_en": "O'Briens",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "obriens-986e1f",
+        "wikidata": "Q113151266"
+      }
+    },
+    "fastfix_q108411186": {
+      "slug": "fastfix_q108411186",
+      "name": "Fast-Fix",
+      "name_en": "Fast-Fix",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/fastfix-025704.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "fastfix-025704",
+        "wikidata": "Q108411186"
+      }
+    },
+    "ticketmaster_q2609162": {
+      "slug": "ticketmaster_q2609162",
+      "name": "Ticketmaster",
+      "name_en": "Ticketmaster",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/ticketmaster-9f0b74.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "ticketmaster-9f0b74",
+        "wikidata": "Q2609162"
+      }
+    },
+    "warhammer_q136613133": {
+      "slug": "warhammer_q136613133",
+      "name": "Warhammer",
+      "name_en": "Warhammer",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/warhammer-f1fbcb.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "warhammer-f1fbcb",
+        "wikidata": "Q136613133"
+      }
+    },
+    "hiddenhearing_q107301478": {
+      "slug": "hiddenhearing_q107301478",
+      "name": "Hidden Hearing",
+      "name_en": "Hidden Hearing",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "hiddenhearing-edbe38",
+        "wikidata": "Q107301478"
+      }
+    },
+    "bareminerals_q66740659": {
+      "slug": "bareminerals_q66740659",
+      "name": "bareMinerals",
+      "name_en": "bareMinerals",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/bareminerals-fdc7bb.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "bareminerals-fdc7bb",
+        "wikidata": "Q66740659"
+      }
+    },
+    "ziaja_q9390905": {
+      "slug": "ziaja_q9390905",
+      "name": "Ziaja",
+      "name_en": "Ziaja",
+      "category": "supermarket",
+      "sub_category": "general",
+      "color": "#16A34A",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/ziaja-a2d805.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "ziaja-a2d805",
+        "wikidata": "Q9390905"
+      }
+    }
+  }
+}

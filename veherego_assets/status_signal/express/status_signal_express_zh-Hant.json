@@ -3,7 +3,12 @@
   "domain": "express",
   "locale": "zh-Hant",
   "max_stage": 4,
-  "ongoing_stages": [0, 1, 2, 3],
+  "ongoing_stages": [
+    0,
+    1,
+    2,
+    3
+  ],
   "package_hints": [
     "cainiao",
     "sfexpress",
@@ -56,5 +61,6 @@
     "2": "派送中",
     "3": "待取件",
     "4": "已簽收"
-  }
+  },
+  "version": 1
 }

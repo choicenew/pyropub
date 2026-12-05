@@ -2,10 +2,16 @@
   "id": "drink",
   "category": "beverage",
   "manifest_name": "VehereGo Coffee & Tea Drink Code Extraction Patterns Manifest",
-  "supported_locales": ["zh-Hans", "zh-Hant", "en"],
+  "supported_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en"
+  ],
   "locales": {
     "zh-Hans": "extraction_patterns_drink_zh-Hans.json",
     "zh-Hant": "extraction_patterns_drink_zh-Hant.json",
     "en": "extraction_patterns_drink_en.json"
-  }
+  },
+  "type": "extraction_patterns",
+  "version": 1
 }

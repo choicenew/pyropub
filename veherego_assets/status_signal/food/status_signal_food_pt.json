@@ -3,7 +3,12 @@
   "domain": "food",
   "locale": "pt",
   "max_stage": 4,
-  "ongoing_stages": [0, 1, 2, 3],
+  "ongoing_stages": [
+    0,
+    1,
+    2,
+    3
+  ],
   "package_hints": [
     "ifood",
     "rappi",
@@ -56,5 +61,6 @@
     "2": "Pronto",
     "3": "A caminho",
     "4": "Entregue"
-  }
+  },
+  "version": 1
 }

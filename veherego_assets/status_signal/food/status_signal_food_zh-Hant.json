@@ -3,7 +3,12 @@
   "domain": "food",
   "locale": "zh-Hant",
   "max_stage": 4,
-  "ongoing_stages": [0, 1, 2, 3],
+  "ongoing_stages": [
+    0,
+    1,
+    2,
+    3
+  ],
   "package_hints": [
     "kfc",
     "ubereats",
@@ -69,5 +74,6 @@
     "2": "待取餐",
     "3": "外送中",
     "4": "已送達"
-  }
+  },
+  "version": 1
 }

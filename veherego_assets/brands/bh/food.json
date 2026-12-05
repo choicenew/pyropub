@@ -1,0 +1,598 @@
+{
+  "type": "brand_catalog",
+  "version": 6,
+  "source": "nsi_auto_generated",
+  "country": "bh",
+  "category": "food",
+  "total_brands": 42,
+  "brand_aliases": {
+    "alliedbankpakistan_q4732553": {
+      "slug": "alliedbankpakistan_q4732553",
+      "name": "Allied Bank",
+      "name_en": "Allied Bank",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/alliedbank-4c5401.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "alliedbank-4c5401",
+        "wikidata": "Q4732553"
+      }
+    },
+    "bankalfalah_q4855895": {
+      "slug": "bankalfalah_q4855895",
+      "name": "Bank Alfalah",
+      "name_en": "Bank Alfalah",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/bankalfalah-a78d37.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "bankalfalah-a78d37",
+        "wikidata": "Q4855895"
+      }
+    },
+    "bnpparibas_q499707": {
+      "slug": "bnpparibas_q499707",
+      "name": "BNP Paribas",
+      "name_en": "BNP Paribas",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "bnpparibas-a4be3f",
+        "wikidata": "Q499707"
+      }
+    },
+    "mcbpakistan_q15982510": {
+      "slug": "mcbpakistan_q15982510",
+      "name": "MCB",
+      "name_en": "MCB",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "mcb-57526d",
+        "wikidata": "Q15982510"
+      }
+    },
+    "nationalbankofkuwait_q4045072": {
+      "slug": "nationalbankofkuwait_q4045072",
+      "name": "National Bank of Kuwait",
+      "name_en": "National Bank of Kuwait",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/nationalbankofkuwait-a264c3.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "nationalbankofkuwait-a264c3",
+        "wikidata": "Q4045072"
+      }
+    },
+    "elevationburger_q15291092": {
+      "slug": "elevationburger_q15291092",
+      "name": "Elevation Burger",
+      "name_en": "Elevation Burger",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/elevationburger-203491.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "elevationburger-203491",
+        "wikidata": "Q15291092"
+      }
+    },
+    "fiveguys_q1131810": {
+      "slug": "fiveguys_q1131810",
+      "name": "Five Guys",
+      "name_en": "Five Guys",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/fiveguys-f26f5c.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "fiveguys-f26f5c",
+        "wikidata": "Q1131810"
+      }
+    },
+    "ikeabistro_q54078": {
+      "slug": "ikeabistro_q54078",
+      "name": "IKEA Bistro",
+      "name_en": "IKEA Bistro",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/ikeabistro-e746e6.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "ikeabistro-e746e6",
+        "wikidata": "Q54078"
+      }
+    },
+    "ikearestaurant_q54078": {
+      "slug": "ikearestaurant_q54078",
+      "name": "IKEA Restaurant",
+      "name_en": "IKEA Restaurant",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/ikearestaurant-15fdc5.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "ikearestaurant-15fdc5",
+        "wikidata": "Q54078"
+      }
+    },
+    "momen_q3317535": {
+      "slug": "momen_q3317535",
+      "name": "Mo'men",
+      "name_en": "Mo'men",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/momen-f39225.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "momen-f39225",
+        "wikidata": "Q3317535"
+      }
+    },
+    "oakberryaabowls_q104870840": {
+      "slug": "oakberryaabowls_q104870840",
+      "name": "Oakberry Açaí bowls",
+      "name_en": "Oakberry Açaí bowls",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/oakberryacaibowls-5bb50d.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "oakberryacaibowls-5bb50d",
+        "wikidata": "Q104870840"
+      }
+    },
+    "texaschicken_q1089932": {
+      "slug": "texaschicken_q1089932",
+      "name": "Texas Chicken",
+      "name_en": "Texas Chicken",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/texaschicken-a57bb7.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "texaschicken-a57bb7",
+        "wikidata": "Q1089932"
+      }
+    },
+    "thepizzacompany_q2413520": {
+      "slug": "thepizzacompany_q2413520",
+      "name": "The Pizza Company",
+      "name_en": "The Pizza Company",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/thepizzacompany-abbb1f.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "thepizzacompany-abbb1f",
+        "wikidata": "Q2413520"
+      }
+    },
+    "_q4703536": {
+      "slug": "_q4703536",
+      "name": "البيك",
+      "name_en": "Albaik",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/albaik-060f89.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "albaik-060f89",
+        "wikidata": "Q4703536"
+      }
+    },
+    "_q4704878": {
+      "slug": "_q4704878",
+      "name": "الطازج",
+      "name_en": "Al Tazaj",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/altazaj-7c76bb.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "altazaj-7c76bb",
+        "wikidata": "Q4704878"
+      }
+    },
+    "_q847743": {
+      "slug": "_q847743",
+      "name": "دانكن دونتس",
+      "name_en": "Dunkin' Donuts",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/dunkindonuts-07d3e5.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "dunkindonuts-07d3e5",
+        "wikidata": "Q847743"
+      }
+    },
+    "_q524757": {
+      "slug": "_q524757",
+      "name": "دجاج كنتاكي",
+      "name_en": "KFC",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/kfc-15a250.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "kfc-15a250",
+        "wikidata": "Q524757"
+      }
+    },
+    "_q1192805": {
+      "slug": "_q1192805",
+      "name": "كرسبي كريم",
+      "name_en": "Krispy Krem",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/krispykrem-e5f89b.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "krispykrem-e5f89b",
+        "wikidata": "Q1192805"
+      }
+    },
+    "_q6441777": {
+      "slug": "_q6441777",
+      "name": "كودو",
+      "name_en": "Kudu",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/kudu-1b3be3.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "kudu-1b3be3",
+        "wikidata": "Q6441777"
+      }
+    },
+    "_q38076": {
+      "slug": "_q38076",
+      "name": "ماكدونالدز",
+      "name_en": "McDonald's",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/mcdonalds-19c993.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "mcdonalds-19c993",
+        "wikidata": "Q38076"
+      }
+    },
+    "_q5738371": {
+      "slug": "_q5738371",
+      "name": "هرفي",
+      "name_en": "Herfy",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/herfy-5a6b9f.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "herfy-5a6b9f",
+        "wikidata": "Q5738371"
+      }
+    },
+    "laromana_q136465428": {
+      "slug": "laromana_q136465428",
+      "name": "La Romana",
+      "name_en": "La Romana",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/laromana-6081d9.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "laromana-6081d9",
+        "wikidata": "Q136465428"
+      }
+    },
+    "menchies_q6816528": {
+      "slug": "menchies_q6816528",
+      "name": "Menchie's",
+      "name_en": "Menchie's",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/menchies-411174.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "menchies-411174",
+        "wikidata": "Q6816528"
+      }
+    },
+    "redmango_q7304565": {
+      "slug": "redmango_q7304565",
+      "name": "Red Mango",
+      "name_en": "Red Mango",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/redmango-73fcc9.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "redmango-73fcc9",
+        "wikidata": "Q7304565"
+      }
+    },
+    "yogurtland_q8054428": {
+      "slug": "yogurtland_q8054428",
+      "name": "Yogurtland",
+      "name_en": "Yogurtland",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/yogurtland-4111ef.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "yogurtland-4111ef",
+        "wikidata": "Q8054428"
+      }
+    },
+    "columbuscaf_q2984582": {
+      "slug": "columbuscaf_q2984582",
+      "name": "Columbus Café",
+      "name_en": "Columbus Café",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/columbuscafe-d3efe9.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "columbuscafe-d3efe9",
+        "wikidata": "Q2984582"
+      }
+    },
+    "espressolab_q97599059": {
+      "slug": "espressolab_q97599059",
+      "name": "Espressolab",
+      "name_en": "Espressolab",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/espressolab-b8d32b.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "espressolab-b8d32b",
+        "wikidata": "Q97599059"
+      }
+    },
+    "ikeacaf_q54078": {
+      "slug": "ikeacaf_q54078",
+      "name": "IKEA Café",
+      "name_en": "IKEA Café",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/ikeacafe-1552f9.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "ikeacafe-1552f9",
+        "wikidata": "Q54078"
+      }
+    },
+    "_q175106": {
+      "slug": "_q175106",
+      "name": "تيم هورتونز",
+      "name_en": "Tim Hortons",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/timhortons-2ad4e1.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "timhortons-2ad4e1",
+        "wikidata": "Q175106"
+      }
+    },
+    "_q37158": {
+      "slug": "_q37158",
+      "name": "ستاربكس",
+      "name_en": "Starbucks",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/starbucks-0dcee5.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "starbucks-0dcee5",
+        "wikidata": "Q37158"
+      }
+    },
+    "_q5039494": {
+      "slug": "_q5039494",
+      "name": "كاريبو كوفي",
+      "name_en": "Caribou Coffee",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/cariboucoffee-9bd633.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "cariboucoffee-9bd633",
+        "wikidata": "Q5039494"
+      }
+    },
+    "bapco_q803640": {
+      "slug": "bapco_q803640",
+      "name": "Bapco",
+      "name_en": "Bapco",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/bapco-f97176.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "bapco-f97176",
+        "wikidata": "Q803640"
+      }
+    },
+    "_q3045998": {
+      "slug": "_q3045998",
+      "name": "اينوك",
+      "name_en": "ENOC",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/enoc-7d34dd.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "enoc-7d34dd",
+        "wikidata": "Q3045998"
+      }
+    },
+    "_q154037": {
+      "slug": "_q154037",
+      "name": "توتال",
+      "name_en": "Total",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/total-7d34dd.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "total-7d34dd",
+        "wikidata": "Q154037"
+      }
+    },
+    "95219a7d34dd": {
+      "slug": "95219a7d34dd",
+      "name": "محطة",
+      "name_en": "محطة",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "95219a-7d34dd",
+        "wikidata": ""
+      }
+    },
+    "ce06e77d34dd": {
+      "slug": "ce06e77d34dd",
+      "name": "نفطال",
+      "name_en": "نفطال",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": null,
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "ce06e7-7d34dd",
+        "wikidata": ""
+      }
+    },
+    "mathnasium_q6787302": {
+      "slug": "mathnasium_q6787302",
+      "name": "Mathnasium",
+      "name_en": "Mathnasium",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/mathnasium-9561b7.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "mathnasium-9561b7",
+        "wikidata": "Q6787302"
+      }
+    },
+    "madscience_q17009137": {
+      "slug": "madscience_q17009137",
+      "name": "Mad Science",
+      "name_en": "Mad Science",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/madscience-0435a3.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "madscience-0435a3",
+        "wikidata": "Q17009137"
+      }
+    },
+    "blazepizza_q23016666": {
+      "slug": "blazepizza_q23016666",
+      "name": "Blaze Pizza",
+      "name_en": "Blaze Pizza",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/blazepizza-902636.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "blazepizza-902636",
+        "wikidata": "Q23016666"
+      }
+    },
+    "bonchonchicken_q4941248": {
+      "slug": "bonchonchicken_q4941248",
+      "name": "Bonchon Chicken",
+      "name_en": "Bonchon Chicken",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/bonchonchicken-b76b63.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "bonchonchicken-b76b63",
+        "wikidata": "Q4941248"
+      }
+    },
+    "chuckecheese_q2438391": {
+      "slug": "chuckecheese_q2438391",
+      "name": "Chuck E. Cheese",
+      "name_en": "Chuck E. Cheese",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/chuckecheese-826402.jpg",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "chuckecheese-826402",
+        "wikidata": "Q2438391"
+      }
+    },
+    "nandos_q3472954": {
+      "slug": "nandos_q3472954",
+      "name": "Nando's",
+      "name_en": "Nando's",
+      "category": "food",
+      "sub_category": "general",
+      "color": "#F97316",
+      "icon_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/nandos-32ebee.png",
+      "domain": null,
+      "custom_metadata": {
+        "nsi_id": "nandos-32ebee",
+        "wikidata": "Q3472954"
+      }
+    }
+  }
+}

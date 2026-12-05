@@ -3,36 +3,174 @@
   "domain": "drink",
   "locale": "zh-Hans",
   "brands": [
-    { "name": "星巴克", "aliases": ["STARBUCKS", "Starbucks"], "category": "饮品", "package_name": "com.starbucks.cn", "keywords": ["啡快口令"] },
-    { "name": "瑞幸", "aliases": ["LUCKIN"], "category": "饮品", "package_name": "com.lucky.luckyclient", "qr_pattern": "^a.{7}AA.=$", "special_rules": { "require_qr_code": true } },
-    { "name": "库迪", "category": "饮品" },
-    { "name": "幸运咖", "category": "饮品" },
-    { "name": "蜜雪冰城", "category": "饮品", "package_name": "com.mxbc.mxsa", "keywords": ["雪王"] },
-    { "name": "古茗", "category": "饮品", "keywords": ["葫芦"], "scoring_overrides": { "exact_match_weight": 15 } },
-    { "name": "茶百道", "category": "饮品", "keywords": ["熊猫币", "熊猫值"] },
-    { "name": "沪上阿姨", "category": "饮品" },
-    { "name": "甜啦啦", "category": "饮品" },
-    { "name": "霸王茶姬", "category": "饮品" },
-    { "name": "CoCo", "aliases": ["COCO", "coco"], "category": "饮品" },
-    { "name": "一点点", "category": "饮品" },
-    { "name": "书亦烧仙草", "category": "饮品" },
-    { "name": "喜茶", "aliases": ["HEYTEA"], "category": "饮品", "package_name": "com.heyteago", "keywords": ["喜茶GO"], "scoring_overrides": { "exact_match_weight": 15 } },
-    { "name": "奈雪的茶", "aliases": ["奈雪"], "category": "饮品" },
-    { "name": "Manner", "category": "饮品" },
-    { "name": "Tims", "aliases": ["TIMS"], "category": "饮品" },
-    { "name": "700CC", "category": "饮品" },
-    { "name": "鲜果时间", "category": "饮品" },
-    { "name": "快乐柠檬", "category": "饮品" },
-    { "name": "7分甜", "category": "饮品" },
-    { "name": "一只酸奶牛", "category": "饮品" },
-    { "name": "茶颜悦色", "category": "饮品" }
+    {
+      "name": "星巴克",
+      "aliases": [
+        "STARBUCKS",
+        "Starbucks"
+      ],
+      "category": "饮品",
+      "package_name": "com.starbucks.cn",
+      "keywords": [
+        "啡快口令"
+      ]
+    },
+    {
+      "name": "瑞幸",
+      "aliases": [
+        "LUCKIN"
+      ],
+      "category": "饮品",
+      "package_name": "com.lucky.luckyclient",
+      "qr_pattern": "^a.{7}AA.=$",
+      "special_rules": {
+        "require_qr_code": true
+      }
+    },
+    {
+      "name": "库迪",
+      "category": "饮品"
+    },
+    {
+      "name": "幸运咖",
+      "category": "饮品"
+    },
+    {
+      "name": "蜜雪冰城",
+      "category": "饮品",
+      "package_name": "com.mxbc.mxsa",
+      "keywords": [
+        "雪王"
+      ]
+    },
+    {
+      "name": "古茗",
+      "category": "饮品",
+      "keywords": [
+        "葫芦"
+      ],
+      "scoring_overrides": {
+        "exact_match_weight": 15
+      }
+    },
+    {
+      "name": "茶百道",
+      "category": "饮品",
+      "keywords": [
+        "熊猫币",
+        "熊猫值"
+      ]
+    },
+    {
+      "name": "沪上阿姨",
+      "category": "饮品"
+    },
+    {
+      "name": "甜啦啦",
+      "category": "饮品"
+    },
+    {
+      "name": "霸王茶姬",
+      "category": "饮品"
+    },
+    {
+      "name": "CoCo",
+      "aliases": [
+        "COCO",
+        "coco"
+      ],
+      "category": "饮品"
+    },
+    {
+      "name": "一点点",
+      "category": "饮品"
+    },
+    {
+      "name": "书亦烧仙草",
+      "category": "饮品"
+    },
+    {
+      "name": "喜茶",
+      "aliases": [
+        "HEYTEA"
+      ],
+      "category": "饮品",
+      "package_name": "com.heyteago",
+      "keywords": [
+        "喜茶GO"
+      ],
+      "scoring_overrides": {
+        "exact_match_weight": 15
+      }
+    },
+    {
+      "name": "奈雪的茶",
+      "aliases": [
+        "奈雪"
+      ],
+      "category": "饮品"
+    },
+    {
+      "name": "Manner",
+      "category": "饮品"
+    },
+    {
+      "name": "Tims",
+      "aliases": [
+        "TIMS"
+      ],
+      "category": "饮品"
+    },
+    {
+      "name": "700CC",
+      "category": "饮品"
+    },
+    {
+      "name": "鲜果时间",
+      "category": "饮品"
+    },
+    {
+      "name": "快乐柠檬",
+      "category": "饮品"
+    },
+    {
+      "name": "7分甜",
+      "category": "饮品"
+    },
+    {
+      "name": "一只酸奶牛",
+      "category": "饮品"
+    },
+    {
+      "name": "茶颜悦色",
+      "category": "饮品"
+    }
   ],
   "code_extraction": {
-    "trigger_keywords": ["啡快口令", "取餐码", "取茶码", "取茶号", "幸运码", "凭码取茶", "取茶", "口令"],
-    "hint_keywords": ["啡快", "自提", "雪王", "取杯", "待取餐", "已出餐", "制作完成"],
+    "trigger_keywords": [
+      "啡快口令",
+      "取餐码",
+      "取茶码",
+      "取茶号",
+      "幸运码",
+      "凭码取茶",
+      "取茶",
+      "口令"
+    ],
+    "hint_keywords": [
+      "啡快",
+      "自提",
+      "雪王",
+      "取杯",
+      "待取餐",
+      "已出餐",
+      "制作完成"
+    ],
     "starbucks_pattern": {
       "regex": "(\\d{1,3}[.．][\\u4e00-\\u9fa5]{2,10})",
-      "trigger_keywords": ["啡快口令"],
+      "trigger_keywords": [
+        "啡快口令"
+      ],
       "trigger_brand": "星巴克",
       "description": "星巴克啡快口令（如 17.超常发挥）"
     },
@@ -47,7 +185,18 @@
   "category_detection": {
     "drink_triggers": {
       "brand_based": true,
-      "text_keywords": ["咖啡", "奶茶", "拿铁", "饮品", "茶", "果茶", "美式", "卡布奇诺", "摩卡", "生椰拿铁"]
+      "text_keywords": [
+        "咖啡",
+        "奶茶",
+        "拿铁",
+        "饮品",
+        "茶",
+        "果茶",
+        "美式",
+        "卡布奇诺",
+        "摩卡",
+        "生椰拿铁"
+      ]
     }
   },
   "scoring": {
@@ -58,5 +207,6 @@
         }
       }
     }
-  }
+  },
+  "version": 1
 }
