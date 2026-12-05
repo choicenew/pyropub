@@ -1,7 +1,62 @@
 {
-  "type": "smart_dictionary",
+  "type": "live_update",
   "locale": "zh",
   "smart_rules": [
+    {
+      "id": "ticket",
+      "category": "travel",
+      "tag": "ticket",
+      "max_stage": 4,
+      "package_hints": [
+        "12306",
+        "railway",
+        "ctrip",
+        "qunar",
+        "fliggy"
+      ],
+      "text_triggers": [
+        "车票",
+        "机票",
+        "高铁",
+        "动车",
+        "列车",
+        "火车",
+        "车次",
+        "检票口",
+        "登机口",
+        "登机牌",
+        "航班",
+        "座席",
+        "席位",
+        "车厢",
+        "候车"
+      ],
+      "exclude_patterns": [
+        "(退票成功|改签成功|退款成功|支付失败)"
+      ],
+      "signals": [
+        {
+          "stage": 4,
+          "pattern": "(已到达|已终到|已降落)"
+        },
+        {
+          "stage": 3,
+          "pattern": "(已检票|已登机|运行中|已起飞)"
+        },
+        {
+          "stage": 2,
+          "pattern": "(正在检票|正在登机|检票中|登机中)"
+        },
+        {
+          "stage": 1,
+          "pattern": "(待检票|待登机|即将开车|即将起飞)"
+        },
+        {
+          "stage": 0,
+          "pattern": "(已出票|购票成功|出票成功|出票)"
+        }
+      ]
+    },
     {
       "id": "food",
       "max_stage": 4,
@@ -28,8 +83,6 @@
         "waimai"
       ],
       "text_triggers": [
-        "订单",
-        "訂單",
         "外卖",
         "外賣",
         "餐厅",
@@ -127,6 +180,61 @@
         {
           "stage": 0,
           "pattern": "(正在寻找司机|正在尋找司機|呼叫中|等待应答|等待應答|正在派单|正在派單|等待接驾|等待接駕)"
+        }
+      ]
+    },
+    {
+      "id": "ticket",
+      "category": "travel",
+      "tag": "ticket",
+      "max_stage": 4,
+      "package_hints": [
+        "12306",
+        "railway",
+        "ctrip",
+        "qunar",
+        "fliggy"
+      ],
+      "text_triggers": [
+        "车票",
+        "机票",
+        "高铁",
+        "动车",
+        "列车",
+        "火车",
+        "车次",
+        "检票口",
+        "登机口",
+        "登机牌",
+        "航班",
+        "座席",
+        "席位",
+        "车厢",
+        "候车"
+      ],
+      "exclude_patterns": [
+        "(退票成功|改签成功|退款成功|支付失败)"
+      ],
+      "signals": [
+        {
+          "stage": 4,
+          "pattern": "(已到达|已终到|已降落)"
+        },
+        {
+          "stage": 3,
+          "pattern": "(已检票|已登机|运行中|已起飞)"
+        },
+        {
+          "stage": 2,
+          "pattern": "(正在检票|正在登机|检票中|登机中)"
+        },
+        {
+          "stage": 1,
+          "pattern": "(待检票|待登机|即将开车|即将起飞)"
+        },
+        {
+          "stage": 0,
+          "pattern": "(已出票|购票成功|出票成功|出票)"
         }
       ]
     },
@@ -560,6 +668,5 @@
         "1": "VPN"
       }
     }
-  },
-  "version": 1
+  }
 }

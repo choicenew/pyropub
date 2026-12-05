@@ -50,6 +50,30 @@ OFFICIAL_TITLE_TEMPLATES = {
     "identity_rules": {
         "cn": ("自提身份码与核销二维码规则库", "Pick-up Identity Rules", "包含菜鸟身份码、多多提货码、快递柜扫码核销规则")
     },
+    "status_signal": {
+        "001": ("状态信号推导规则包", "Status Signal Rules", "外卖、打车、快递与导航多状态实时推导信号规则")
+    },
+    "service_provider": {
+        "001": ("服务提供商配置规则包", "Service Provider Rules", "外卖、打车、快递、出行等服务提供商特征定义")
+    },
+    "service_brands": {
+        "001": ("服务品牌商全量索引包", "Service Brands Catalog", "覆盖全球服务商与零售商户品牌")
+    },
+    "extraction_patterns": {
+        "001": ("结构化数据提取模式库", "Extraction Patterns Catalog", "包含外卖、饮品、快递及通用提取正则")
+    },
+    "matrix_apps": {
+        "001": ("矩阵应用清单与声明包", "Matrix Apps Registry", "VehereGo 全矩阵子系统声明清单")
+    },
+    "geo_rules": {
+        "001": ("全球地理围栏与站点基准库", "Geo & Location Rules", "全球高铁站、机场、配送站地理坐标与时区标注")
+    },
+    "course_rules": {
+        "001": ("课程表高校与调课规则包", "Course Schedule Rules", "高校作息时间表、学期周次与调课抹除规则")
+    },
+    "calendar_rules": {
+        "001": ("万年历节假日与休班数据库", "Holiday & Calendar Catalog", "法定节假日、调休安排、农历节气与民俗数据")
+    },
     "brand_catalog": {
         "001": ("Global Master Brands Manifest", "Global Master Brands Manifest", "Global chain stores, express, delivery, and services registry")
     },
@@ -89,6 +113,14 @@ def count_items_in_json_file(abs_path):
                     return len(data['transit_types'])
                 if 'identity_cards' in data and isinstance(data['identity_cards'], list):
                     return len(data['identity_cards'])
+                if 'signals' in data and isinstance(data['signals'], list):
+                    return len(data['signals'])
+                if 'providers' in data and isinstance(data['providers'], list):
+                    return len(data['providers'])
+                if 'patterns' in data and isinstance(data['patterns'], list):
+                    return len(data['patterns'])
+                if 'apps' in data and isinstance(data['apps'], list):
+                    return len(data['apps'])
                 if 'manifest_files' in data and isinstance(data['manifest_files'], list):
                     country_dir = os.path.dirname(abs_path)
                     total_c = 0
@@ -122,7 +154,7 @@ def generate_store_manifest():
         c_info = get_country_info(c_code)
         c_display = c_info.get('display_name', c_code)
 
-        tpl = OFFICIAL_TITLE_TEMPLATES.get(res_type, {}).get(c_code)
+        tpl = OFFICIAL_TITLE_TEMPLATES.get(res_type, {}).get(c_code) or OFFICIAL_TITLE_TEMPLATES.get(res_type, {}).get("001")
         if tpl:
             name_native, name_en, desc = tpl
         else:
@@ -180,12 +212,52 @@ def generate_store_manifest():
     if os.path.exists(identity_file):
         register_official_file("identity/identity_manifest.json", "identity_rules", "cn")
 
-    # 5. Brands Master Manifest (type: brand_catalog)
+    # 5. Status Signal Manifest (type: status_signal)
+    status_signal_file = os.path.join(VEHEREGO_ASSETS_DIR, 'status_signal', 'manifest.json')
+    if os.path.exists(status_signal_file):
+        register_official_file("status_signal/manifest.json", "status_signal", "001")
+
+    # 6. Service Provider Manifest (type: service_provider)
+    provider_file = os.path.join(VEHEREGO_ASSETS_DIR, 'service_provider', 'manifest.json')
+    if os.path.exists(provider_file):
+        register_official_file("service_provider/manifest.json", "service_provider", "001")
+
+    # 7. Service Brands Manifest (type: service_brands)
+    service_brands_file = os.path.join(VEHEREGO_ASSETS_DIR, 'service_brands', 'manifest.json')
+    if os.path.exists(service_brands_file):
+        register_official_file("service_brands/manifest.json", "service_brands", "001")
+
+    # 8. Extraction Patterns Manifest (type: extraction_patterns)
+    patterns_file = os.path.join(VEHEREGO_ASSETS_DIR, 'extraction_patterns', 'manifest.json')
+    if os.path.exists(patterns_file):
+        register_official_file("extraction_patterns/manifest.json", "extraction_patterns", "001")
+
+    # 9. Matrix Apps Manifest (type: matrix_apps)
+    matrix_file = os.path.join(VEHEREGO_ASSETS_DIR, 'matrix_apps', 'matrix_apps_manifest.json')
+    if os.path.exists(matrix_file):
+        register_official_file("matrix_apps/matrix_apps_manifest.json", "matrix_apps", "001")
+
+    # 10. Geo Rules (type: geo_rules)
+    for g_file in glob.glob(os.path.join(VEHEREGO_ASSETS_DIR, 'geo', '*.json')):
+        rel = f"geo/{os.path.basename(g_file)}"
+        register_official_file(rel, "geo_rules", "001")
+
+    # 11. Course Rules (type: course_rules)
+    for c_file in glob.glob(os.path.join(VEHEREGO_ASSETS_DIR, 'courses', '*.json')):
+        rel = f"courses/{os.path.basename(c_file)}"
+        register_official_file(rel, "course_rules", "cn")
+
+    # 12. Calendar Rules (type: calendar_rules)
+    for cal_file in glob.glob(os.path.join(VEHEREGO_ASSETS_DIR, 'calendar', '*.json')):
+        rel = f"calendar/{os.path.basename(cal_file)}"
+        register_official_file(rel, "calendar_rules", "cn")
+
+    # 13. Brands Master Manifest (type: brand_catalog)
     master_brand_file = os.path.join(VEHEREGO_ASSETS_DIR, 'brands', 'brands_manifest.json')
     if os.path.exists(master_brand_file):
         register_official_file("brands/brands_manifest.json", "brand_catalog", "001")
 
-    # 6. Country Brand Indexes (type: brand_catalog_index)
+    # 14. Country Brand Indexes (type: brand_catalog_index)
     for b_index in glob.glob(os.path.join(BRANDS_OUT_DIR, '*', 'index.json')):
         c_code = os.path.basename(os.path.dirname(b_index))
         rel = f"brands/{c_code}/index.json"

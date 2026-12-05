@@ -1,0 +1,380 @@
+{
+  "type": "service_provider",
+  "domain": "express",
+  "service_providers": {
+    "cainiao": {
+      "provider_id": "cainiao",
+      "name": "菜鸟驿站",
+      "category": "express",
+      "package_name": "com.cainiao.wireless",
+      "package_hints": [
+        "com.cainiao.wireless",
+        "com.taobao.cainiao"
+      ],
+      "schemes": [
+        "cainiao://",
+        "tbopen://m.taobao.com/tbopen/index.html?h5Url=https%3A%2F%2Fpages-fast.m.taobao.com%2Fwow%2Fz%2Funiapp%2F1100333%2Flast-mile-fe%2Fm-end-school-tab%2Fhome"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "supports_identity_code": true,
+      "color": "#FF6000"
+    },
+    "fengchao": {
+      "provider_id": "fengchao",
+      "name": "丰巢智能柜",
+      "category": "express",
+      "package_name": "com.fcbox.hiveconsumer",
+      "package_hints": [
+        "com.fcbox.hiveconsumer",
+        "com.fcbox.hivebox"
+      ],
+      "schemes": [
+        "fcbox://",
+        "hivebox://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "supports_identity_code": true,
+      "color": "#FF8000"
+    },
+    "jdlogistics": {
+      "provider_id": "jdlogistics",
+      "name": "京东快递",
+      "category": "express",
+      "package_name": "com.jd.jdl.android",
+      "package_hints": [
+        "com.jd.jdl.android",
+        "com.jingdong.app.mall"
+      ],
+      "schemes": [
+        "openapp.jdmobile://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#E1251B"
+    },
+    "sfexpress": {
+      "provider_id": "sfexpress",
+      "name": "顺丰速运",
+      "category": "express",
+      "package_name": "com.sf.activity",
+      "package_hints": [
+        "com.sf.activity",
+        "com.sf.express"
+      ],
+      "schemes": [
+        "sfexpress:// track?mailNo={code}",
+        "sfexpress://",
+        "sf-express://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#DC2626"
+    },
+    "zto": {
+      "provider_id": "zto",
+      "name": "中通快递",
+      "category": "express",
+      "package_name": "com.zto.express",
+      "package_hints": [
+        "com.zto.express"
+      ],
+      "schemes": [
+        "ztoexpress://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#0284C7"
+    },
+    "yto": {
+      "provider_id": "yto",
+      "name": "圆通速递",
+      "category": "express",
+      "package_name": "com.yto.android",
+      "package_hints": [
+        "com.yto.android"
+      ],
+      "schemes": [
+        "yto://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#7C3AED"
+    },
+    "sto": {
+      "provider_id": "sto",
+      "name": "申通快递",
+      "category": "express",
+      "package_name": "com.sto.android",
+      "package_hints": [
+        "com.sto.android"
+      ],
+      "schemes": [
+        "sto://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#EA580C"
+    },
+    "yunda": {
+      "provider_id": "yunda",
+      "name": "韵达快递",
+      "category": "express",
+      "package_name": "com.yunda.express",
+      "package_hints": [
+        "com.yunda.express"
+      ],
+      "schemes": [
+        "yunda://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#F59E0B"
+    },
+    "jtexpress": {
+      "provider_id": "jtexpress",
+      "name": "极兔速递",
+      "category": "express",
+      "package_name": "com.jtexpress.app",
+      "package_hints": [
+        "com.jtexpress.app"
+      ],
+      "schemes": [
+        "jtexpress://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#D90429"
+    },
+    "chinapost": {
+      "provider_id": "chinapost",
+      "name": "中国邮政 EMS",
+      "category": "express",
+      "package_name": "cn.chinapost.jdapp",
+      "package_hints": [
+        "cn.chinapost.jdapp"
+      ],
+      "schemes": [
+        "chinapost://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#059669"
+    },
+    "deppon": {
+      "provider_id": "deppon",
+      "name": "德邦快递",
+      "category": "express",
+      "package_name": "com.deppon.app",
+      "package_hints": [
+        "com.deppon.app"
+      ],
+      "schemes": [
+        "deppon://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#2563EB"
+    },
+    "tuxi": {
+      "provider_id": "tuxi",
+      "name": "兔喜生活",
+      "category": "express",
+      "package_name": "com.zto.tuxi",
+      "package_hints": [
+        "com.zto.tuxi"
+      ],
+      "schemes": [
+        "tuxilife://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "supports_identity_code": true,
+      "color": "#EC4899"
+    },
+    "kuayue": {
+      "provider_id": "kuayue",
+      "name": "跨越速运",
+      "category": "express",
+      "package_name": "com.ky.express",
+      "package_hints": [
+        "com.ky.express"
+      ],
+      "schemes": [
+        "kuayue://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#4F46E5"
+    },
+    "kuaibao": {
+      "provider_id": "kuaibao",
+      "name": "快宝驿站",
+      "category": "express",
+      "package_name": "com.kuaibao.express",
+      "package_hints": [
+        "com.kuaibao.express"
+      ],
+      "schemes": [
+        "kuaibao://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#06B6D4"
+    },
+    "mama": {
+      "provider_id": "mama",
+      "name": "妈妈驿站",
+      "category": "express",
+      "package_name": "com.yto.mama",
+      "package_hints": [
+        "com.yto.mama"
+      ],
+      "schemes": [
+        "mama://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#8B5CF6"
+    },
+    "gege": {
+      "provider_id": "gege",
+      "name": "格格货栈",
+      "category": "express",
+      "package_name": "com.gegebox.client",
+      "package_hints": [
+        "com.gegebox.client"
+      ],
+      "schemes": [
+        "gege://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#10B981"
+    },
+    "pinduoduo": {
+      "provider_id": "pinduoduo",
+      "name": "拼多多",
+      "category": "express",
+      "package_name": "com.xunmeng.pinduoduo",
+      "package_hints": [
+        "com.xunmeng.pinduoduo"
+      ],
+      "schemes": [
+        "pinduoduo://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "supports_identity_code": true,
+      "color": "#E02E24"
+    },
+    "taobao": {
+      "provider_id": "taobao",
+      "name": "淘宝",
+      "category": "express",
+      "package_name": "com.taobao.taobao",
+      "package_hints": [
+        "com.taobao.taobao"
+      ],
+      "schemes": [
+        "taobao://",
+        "tbopen://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "supports_identity_code": true,
+      "color": "#FF5000"
+    },
+    "dhl": {
+      "provider_id": "dhl",
+      "name": "DHL Express",
+      "category": "express",
+      "package_name": "com.dhl.express.mobile",
+      "package_hints": [
+        "com.dhl.express.mobile"
+      ],
+      "schemes": [
+        "dhl://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#FFCC00"
+    },
+    "fedex": {
+      "provider_id": "fedex",
+      "name": "FedEx",
+      "category": "express",
+      "package_name": "com.fedex.ida.android",
+      "package_hints": [
+        "com.fedex.ida.android"
+      ],
+      "schemes": [
+        "fedex://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#4D148C"
+    },
+    "ups": {
+      "provider_id": "ups",
+      "name": "UPS",
+      "category": "express",
+      "package_name": "com.ups.mobile.android",
+      "package_hints": [
+        "com.ups.mobile.android"
+      ],
+      "schemes": [
+        "ups://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#351C15"
+    },
+    "amazon": {
+      "provider_id": "amazon",
+      "name": "Amazon",
+      "category": "express",
+      "package_name": "com.amazon.mShop.android.shopping",
+      "package_hints": [
+        "com.amazon.mShop.android.shopping"
+      ],
+      "schemes": [
+        "amazon://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#FF9900"
+    },
+    "lazada": {
+      "provider_id": "lazada",
+      "name": "Lazada",
+      "category": "express",
+      "package_name": "com.lazada.android",
+      "package_hints": [
+        "com.lazada.android"
+      ],
+      "schemes": [
+        "lazada://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#0F146D"
+    },
+    "shopee": {
+      "provider_id": "shopee",
+      "name": "Shopee",
+      "category": "express",
+      "package_name": "com.shopee.app",
+      "package_hints": [
+        "com.shopee.app"
+      ],
+      "schemes": [
+        "shopee://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#EE4D2D"
+    }
+  }
+}

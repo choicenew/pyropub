@@ -1,0 +1,60 @@
+{
+  "type": "status_signal",
+  "domain": "express",
+  "locale": "ja",
+  "max_stage": 4,
+  "ongoing_stages": [0, 1, 2, 3],
+  "package_hints": [
+    "yamato",
+    "sagawa",
+    "japanpost",
+    "amazon",
+    "rakuten",
+    "kuroneko",
+    "pickup",
+    "locker"
+  ],
+  "text_triggers": [
+    "お荷物",
+    "荷物",
+    "配送",
+    "宅配",
+    "宅配ボックス",
+    "郵便",
+    "受け取り",
+    "不在連絡票"
+  ],
+  "exclude_patterns": [
+    "(セール|おすすめ|ポイント)",
+    "(お荷物の発送準備中|注文キャンセル)"
+  ],
+  "signals": [
+    {
+      "stage": 4,
+      "pattern": "(配達完了|お届け完了|宅配ボックスにお届けしました|受取完了)"
+    },
+    {
+      "stage": 3,
+      "pattern": "(店舗に到着|営業所でお預かりしています|宅配ロッカーに投函済み|受取可能|不在連絡票)"
+    },
+    {
+      "stage": 2,
+      "pattern": "(配達中|本日お届け予定|まもなく配達に伺います)"
+    },
+    {
+      "stage": 1,
+      "pattern": "(発送されました|輸送中|中継センターを通過)"
+    },
+    {
+      "stage": 0,
+      "pattern": "(発送準備中|伝票番号発行|集荷待ち)"
+    }
+  ],
+  "status_labels": {
+    "0": "荷物受付",
+    "1": "輸送中",
+    "2": "配達中",
+    "3": "受取可能",
+    "4": "配達完了"
+  }
+}

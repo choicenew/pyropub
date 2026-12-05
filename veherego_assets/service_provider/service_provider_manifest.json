@@ -1,0 +1,82 @@
+{
+  "type": "service_provider",
+  "version": 1,
+  "manifest_name": "VehereGo Global Sovereign Service Providers Registry",
+  "source": "veherego_certified_registry",
+  "updated_at": "2026-11-19T23:20:00.000Z",
+  "service_providers": {
+    "cainiao": {
+      "provider_id": "cainiao",
+      "name": "菜鸟网络",
+      "category": "express",
+      "package_name": "com.cainiao.wireless",
+      "schemes": [
+        "cainiao://",
+        "tbopen://m.taobao.com/tbopen/index.html?h5Url=https%3A%2F%2Fpages-fast.m.taobao.com%2Fwow%2Fz%2Funiapp%2F1100333%2Flast-mile-fe%2Fm-end-school-tab%2Fhome"
+      ],
+      "supports_pickup_code": true,
+      "supports_identity_code": true
+    },
+    "fengchao": {
+      "provider_id": "fengchao",
+      "name": "丰巢智能柜",
+      "category": "express",
+      "package_name": "com.fcbox.hiveconsumer",
+      "schemes": [
+        "fcbox://"
+      ],
+      "supports_pickup_code": true,
+      "supports_identity_code": true
+    },
+    "sfexpress": {
+      "provider_id": "sfexpress",
+      "name": "顺丰速运",
+      "category": "express",
+      "package_name": "com.sf.activity",
+      "schemes": [
+        "sfexpress://"
+      ],
+      "supports_pickup_code": true
+    },
+    "jdlogistics": {
+      "provider_id": "jdlogistics",
+      "name": "京东快递",
+      "category": "express",
+      "package_name": "com.jingdong.app.mall",
+      "schemes": [
+        "openapp.jdmobile://"
+      ],
+      "supports_pickup_code": true
+    },
+    "meituan": {
+      "provider_id": "meituan",
+      "name": "美团",
+      "category": "food",
+      "package_name": "com.sankuai.meituan",
+      "schemes": [
+        "imeituan://"
+      ],
+      "supports_live_activity": true
+    },
+    "eleme": {
+      "provider_id": "eleme",
+      "name": "饿了么",
+      "category": "food",
+      "package_name": "me.ele",
+      "schemes": [
+        "eleme://"
+      ],
+      "supports_live_activity": true
+    },
+    "didi": {
+      "provider_id": "didi",
+      "name": "滴滴出行",
+      "category": "taxi",
+      "package_name": "com.sdu.didi.psnger",
+      "schemes": [
+        "diditaxi://"
+      ],
+      "supports_live_activity": true
+    }
+  }
+}

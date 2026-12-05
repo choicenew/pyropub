@@ -1,0 +1,51 @@
+{
+  "type": "status_signal",
+  "domain": "taxi",
+  "locale": "en",
+  "max_stage": 4,
+  "ongoing_stages": [0, 1, 2, 3],
+  "package_hints": [
+    "taxi",
+    "uber",
+    "lyft",
+    "bolt",
+    "yango",
+    "yandex",
+    "didi",
+    "grab"
+  ],
+  "text_triggers": [
+    "taxi",
+    "ride",
+    "driver"
+  ],
+  "signals": [
+    {
+      "stage": 4,
+      "pattern": "(trip completed|arrived at destination|you'?ve arrived)"
+    },
+    {
+      "stage": 3,
+      "pattern": "(trip started|ride started|enjoy your ride)"
+    },
+    {
+      "stage": 2,
+      "pattern": "(driver[^\\n]*arriving|arriving in|on the way)"
+    },
+    {
+      "stage": 1,
+      "pattern": "(driver found|driver assigned|matched with driver)"
+    },
+    {
+      "stage": 0,
+      "pattern": "(searching for (a )?driver|finding driver)"
+    }
+  ],
+  "status_labels": {
+    "0": "Searching",
+    "1": "Driver",
+    "2": "Arriving",
+    "3": "On trip",
+    "4": "Done"
+  }
+}

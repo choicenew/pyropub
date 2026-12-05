@@ -1,0 +1,35 @@
+{
+  "type": "extraction_patterns",
+  "domain": "drink",
+  "locale": "zh-Hant",
+  "brands": [
+    { "name": "星巴克", "aliases": ["STARBUCKS", "Starbucks"], "category": "飲品", "package_name": "com.starbucks.cn" },
+    { "name": "路易莎", "aliases": ["LOUISA"], "category": "飲品" },
+    { "name": "cama", "aliases": ["CAMA"], "category": "飲品" },
+    { "name": "50嵐", "aliases": ["五十嵐"], "category": "飲品" },
+    { "name": "清心福全", "aliases": ["清心"], "category": "飲品" },
+    { "name": "麻古茶坊", "aliases": ["麻古"], "category": "飲品" },
+    { "name": "迷客夏", "aliases": ["Milksha"], "category": "飲品" },
+    { "name": "可不可熟成紅茶", "aliases": ["可不可"], "category": "飲品" },
+    { "name": "龜記茗品", "aliases": ["龜記"], "category": "飲品" },
+    { "name": "萬波島嶼紅茶", "aliases": ["萬波"], "category": "飲品" },
+    { "name": "大苑子", "category": "飲品" },
+    { "name": "CoCo都可", "aliases": ["CoCo", "COCO"], "category": "飲品" },
+    { "name": "天仁茗茶", "category": "飲品" },
+    { "name": "茶湯會", "category": "飲品" },
+    { "name": "貢茶", "aliases": ["Gong Cha"], "category": "飲品" },
+    { "name": "五桐號", "category": "飲品" },
+    { "name": "一沐日", "category": "飲品" },
+    { "name": "得正", "category": "飲品" }
+  ],
+  "code_extraction": {
+    "trigger_keywords": ["取餐碼", "取茶碼", "取茶號", "取杯碼", "訂單編號", "取餐號"],
+    "hint_keywords": ["外帶自取", "取茶", "飲品製作完成", "叫號取杯"]
+  },
+  "category_detection": {
+    "drink_triggers": {
+      "brand_based": true,
+      "text_keywords": ["咖啡", "奶茶", "拿鐵", "飲品", "茶", "鮮奶茶", "手搖飲"]
+    }
+  }
+}

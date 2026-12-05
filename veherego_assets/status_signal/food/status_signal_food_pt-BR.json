@@ -1,0 +1,67 @@
+{
+  "type": "status_signal",
+  "domain": "food",
+  "locale": "pt-BR",
+  "max_stage": 4,
+  "ongoing_stages": [0, 1, 2, 3],
+  "package_hints": [
+    "ifood",
+    "rappi",
+    "ubereats",
+    "uber.eats",
+    "99food",
+    "aiqfome",
+    "delivery",
+    "deliverymuch",
+    "ze.delivery",
+    "zedelivery",
+    "kfc",
+    "mcdonalds",
+    "burgerking",
+    "habibs"
+  ],
+  "text_triggers": [
+    "pedido",
+    "entrega",
+    "delivery",
+    "comida",
+    "lanche",
+    "restaurante",
+    "motoboy",
+    "entregador"
+  ],
+  "exclude_patterns": [
+    "(anivers[aá]rio|feliz anivers[aá]rio)",
+    "(desconto|cupom|promo[cç][aã]o|oferta|cashback)",
+    "(pagamento\\s*(?:falhou|recusado|negado|n[aã]o\\s+aprovado)|pedido\\s+cancelado)"
+  ],
+  "signals": [
+    {
+      "stage": 4,
+      "pattern": "(pedido\\s*(?:entregue|conclu[ií]do)|entrega\\s*realizada|seu\\s+pedido\\s+chegou|bom\\s+apetite)"
+    },
+    {
+      "stage": 3,
+      "pattern": "(pedido[^\\n]{0,60}(?:saiu\\s+para\\s+entrega|est[aá]\\s+a\\s+caminho|a\\s+caminho|em\\s+rota)|(?:entregador|motoboy)[^\\n]{0,80}(?:saiu|a\\s+caminho|chegando))"
+    },
+    {
+      "stage": 2,
+      "pattern": "(pedido[^\\n]{0,60}(?:pronto|preparado|aguardando\\s+retirada)|pronto\\s+para\\s+retirada|retire\\s+seu\\s+pedido)"
+    },
+    {
+      "stage": 1,
+      "pattern": "(pedido[^\\n]{0,60}(?:em\\s+preparo|sendo\\s+preparado|preparando)|restaurante[^\\n]{0,60}(?:aceitou|confirmou)|estamos\\s+preparando)"
+    },
+    {
+      "stage": 0,
+      "pattern": "(pedido[^\\n]{0,60}(?:recebido|confirmado|realizado|pago)|pagamento\\s+aprovado|recebemos\\s+seu\\s+pedido)"
+    }
+  ],
+  "status_labels": {
+    "0": "Pago",
+    "1": "Preparando",
+    "2": "Pronto",
+    "3": "A caminho",
+    "4": "Entregue"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "station_doorstep_rules",
+  "description": "Doorstep and direct delivery special semantic normalization rules",
+  "doorstep_patterns": [
+    "放在家门口",
+    "放到家门口",
+    "放至家门口",
+    "放在门口",
+    "暂放门口",
+    "门口自提",
+    "放门口",
+    "放家门口",
+    "送至门口",
+    "已放门口",
+    "已放在家门口",
+    "放到门口",
+    "置于门口",
+    "放置家门口"
+  ],
+  "doorstep_fallback_name": "Doorstep"
+}

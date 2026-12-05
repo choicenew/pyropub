@@ -1,0 +1,57 @@
+{
+  "type": "status_signal",
+  "domain": "taxi",
+  "locale": "ko",
+  "max_stage": 4,
+  "ongoing_stages": [0, 1, 2, 3],
+  "package_hints": [
+    "taxi",
+    "uber",
+    "lyft",
+    "bolt",
+    "yango",
+    "yandex",
+    "didi",
+    "grab",
+    "kakao.taxi",
+    "kakaotaxi",
+    "tada"
+  ],
+  "text_triggers": [
+    "taxi",
+    "ride",
+    "driver",
+    "택시",
+    "호출",
+    "기사님"
+  ],
+  "signals": [
+    {
+      "stage": 4,
+      "pattern": "(목적지에 도착했습니다.)"
+    },
+    {
+      "stage": 3,
+      "pattern": "(기사님이 출발지에 도착하였습니다.)"
+    },
+    {
+      "stage": 2,
+      "pattern": "(기사님이 도착해요.)"
+    },
+    {
+      "stage": 1,
+      "pattern": "(기사님이 배차되었습니다.)"
+    },
+    {
+      "stage": 0,
+      "pattern": "(기사님을 찾는 중입니다.)"
+    }
+  ],
+  "status_labels": {
+    "0": "탐색 중",
+    "1": "탐색 완료",
+    "2": "접근 중",
+    "3": "이동 중",
+    "4": "도착"
+  }
+}

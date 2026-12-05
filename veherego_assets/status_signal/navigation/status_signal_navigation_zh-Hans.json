@@ -1,0 +1,78 @@
+{
+  "type": "status_signal",
+  "domain": "navigation",
+  "locale": "zh-Hans",
+  "max_stage": 4,
+  "ongoing_stages": [1, 2, 3],
+  "package_hints": [
+    "ru.dublgis.dgismobile",
+    "dublgis",
+    "ru.yandex.yandexmaps",
+    "google.android.apps.maps",
+    "waze",
+    "here",
+    "tomtom",
+    "maps",
+    "map",
+    "navigator",
+    "navigation",
+    "navi",
+    "amap",
+    "baidu.BaiduMap",
+    "citymapper"
+  ],
+  "text_triggers": [
+    "导航",
+    "路线",
+    "目的地",
+    "转弯",
+    "向左转",
+    "向右转",
+    "匝道",
+    "高架",
+    "测速",
+    "圆环",
+    "向东",
+    "向南",
+    "向西",
+    "向北",
+    "往东",
+    "往南",
+    "往西",
+    "往北",
+    "向前",
+    "往前",
+    "向后",
+    "往后",
+    "向左",
+    "往左",
+    "向右",
+    "往右"
+  ],
+  "signals": [
+    {
+      "stage": 4,
+      "pattern": "(已到达目的地|导航结束|本次导航结束)"
+    },
+    {
+      "stage": 3,
+      "pattern": "(即将到达|接近目的地|目的地在|就在前方)"
+    },
+    {
+      "stage": 2,
+      "pattern": "(向左转|向右转|前方|公里|米|保持|进入环岛|继续直行|靠左行驶|靠右行驶|下匝道|测速照相)"
+    },
+    {
+      "stage": 1,
+      "pattern": "(开始导航|路线已规划|准备出发)"
+    }
+  ],
+  "navigation_distance_pattern": "(?<!\\d)\\d{1,4}(?:[\\s.,]\\d{1,2})?\\s*(?:km|m|mi|ft|公里|米)\\b",
+  "navigation_instruction_pattern": "((?:向|往|朝)(?:东|南|西|北|前|后|左|右)(?:转|方|行驶|走|直行)?|靠左行|靠右行|前方转弯|进入环岛|驶出|步行|乘坐|等待)",
+  "status_labels": {
+    "1": "路线规划",
+    "2": "导航中",
+    "3": "即将到达",
+    "4": "已到达"
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "type": "smart_dictionary",
+  "type": "live_update",
   "smart_rules": [
     {
       "id": "food",
@@ -228,6 +228,70 @@
         {
           "stage": 0,
           "pattern": "(procurando\\s+(?:um\\s+)?motorista|buscando\\s+(?:um\\s+)?motorista|encontrando\\s+(?:um\\s+)?motorista|solicita[cç][aã]o\\s+de\\s+corrida|chamando\\s+motorista)"
+        }
+      ]
+    },
+    {
+      "id": "ticket",
+      "category": "travel",
+      "tag": "ticket",
+      "max_stage": 4,
+      "package_hints": [
+        "12306",
+        "railway",
+        "ctrip",
+        "qunar",
+        "fliggy",
+        "amtrak",
+        "eurostar",
+        "trainline"
+      ],
+      "text_triggers": [
+        "ticket",
+        "boarding pass",
+        "flight",
+        "train",
+        "gate",
+        "seat",
+        "车票",
+        "机票",
+        "高铁",
+        "动车",
+        "列车",
+        "火车",
+        "车次",
+        "检票口",
+        "登机口",
+        "登机牌",
+        "航班",
+        "座席",
+        "席位",
+        "车厢",
+        "候车"
+      ],
+      "exclude_patterns": [
+        "(cancelled|refunded|failed)"
+      ],
+      "signals": [
+        {
+          "stage": 4,
+          "pattern": "(arrived|completed)"
+        },
+        {
+          "stage": 3,
+          "pattern": "(boarded|in transit)"
+        },
+        {
+          "stage": 2,
+          "pattern": "(boarding)"
+        },
+        {
+          "stage": 1,
+          "pattern": "(ready for boarding|gate open)"
+        },
+        {
+          "stage": 0,
+          "pattern": "(ticket issued|booking confirmed|confirmed)"
         }
       ]
     },
@@ -849,11 +913,13 @@
     "配送",
     "pedido",
     "entrega",
-    "rastreamento"
+    "rastreamento",
+    "주문번호",
+    "주문"
   ],
   "entity_token_patterns": [
-    "(?:заказ|order|trip|ride|поездк[аы]|订单|訂單|行程)\\s*(?:#|№|id|no\\.?|number|номер|编号|編號|号|號)\\s*([a-zA-Z0-9-]{2,16})",
-    "(?:заказ|order|trip|ride|поездк[аы]|订单|訂單|行程)\\s+([a-zA-Z0-9-]*\\d[a-zA-Z0-9-]{1,15})",
+    "(?:заказ|order|trip|ride|поездк[аы]|订单|訂單|行程|주문번호|주문)\\s*(?:#|№|id|no\\.?|number|номер|编号|編號|号|號)?\\s*([a-zA-Z0-9-]{2,16})",
+    "(?:заказ|order|trip|ride|поездк[аы]|订单|訂單|行程|주문번호|주문)\\s+([a-zA-Z0-9-]*\\d[a-zA-Z0-9-]{1,15})",
     "(?:#|№)\\s*([a-zA-Z0-9-]{2,16})",
     "(?:pedido|corrida|viagem|entrega)\\s*(?:#|n[ºo°]|id|n[uú]mero|c[óo]digo)\\s*([a-zA-Z0-9-]{2,16})",
     "(?:pedido|corrida|viagem|entrega)\\s+([a-zA-Z0-9-]*\\d[a-zA-Z0-9-]{1,15})"
@@ -1004,6 +1070,5 @@
         "1": "VPN"
       }
     }
-  },
-  "version": 1
+  }
 }

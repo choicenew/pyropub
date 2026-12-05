@@ -1,0 +1,57 @@
+{
+  "type": "status_signal",
+  "domain": "express",
+  "locale": "pt-BR",
+  "max_stage": 4,
+  "ongoing_stages": [0, 1, 2, 3],
+  "package_hints": [
+    "correios",
+    "mercado.livre",
+    "amazon",
+    "shopee",
+    "shein",
+    "magalu",
+    "fedex",
+    "dhl",
+    "jadlog",
+    "loggi"
+  ],
+  "text_triggers": [
+    "encomenda",
+    "pacote",
+    "rastreio",
+    "entrega",
+    "código de rastreio",
+    "objeto",
+    "correios"
+  ],
+  "signals": [
+    {
+      "stage": 4,
+      "pattern": "(objeto entregue|entregue ao destinatário|entregue|retirado)"
+    },
+    {
+      "stage": 3,
+      "pattern": "(objeto aguardando retirada|disponível para retirada|no locker|ponto de coleta|código de retirada)"
+    },
+    {
+      "stage": 2,
+      "pattern": "(objeto saiu para entrega|saiu para entrega|com o entregador|em rota de entrega)"
+    },
+    {
+      "stage": 1,
+      "pattern": "(objeto em trânsito|em transferência|encaminhado para|centro de distribuição)"
+    },
+    {
+      "stage": 0,
+      "pattern": "(objeto postado|etiqueta emitida|coleta solicitada|recebido pelos correios)"
+    }
+  ],
+  "status_labels": {
+    "0": "Postado",
+    "1": "Em trânsito",
+    "2": "Saiu para entrega",
+    "3": "Aguardando retirada",
+    "4": "Entregue"
+  }
+}

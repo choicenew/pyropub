@@ -5,6 +5,9 @@
   "updated_at": "2026-09-04T00:00:00Z",
   "jsonpackage": "com.veherego.rules",
   "description": "VehereGo built-in default recognition rules (language-neutral base)",
+  "validation": {
+    "distraction_words": ["coupon", "discount", "promo", "voucher", "sale", "price", "off", "deal"]
+  },
   "brands": {
     "drink": [],
     "food": [],
@@ -17,7 +20,7 @@
       "patterns": [
         {
           "id": "express_locker_box_segment",
-          "regex": "([A-Za-z]?\\d{1,2}[-－]\\d{1,2}[-－]\\d{3,6})",
+          "regex": "([A-Za-z]?\\d{1,4}[-－—–]\\d{1,4}[-－—–]\\d{1,6})",
           "priority": 1,
           "description": "Universal locker multi-segment pattern",
           "weight_multiplier": 20
@@ -28,9 +31,15 @@
           "priority": 1,
           "description": "Universal 3-segment code",
           "weight_multiplier": 20
+        },
+        {
+          "id": "express_alphanumeric_code",
+          "regex": "(?:\\b|(?<=[^A-Za-z0-9]))([A-Za-z0-9]{4,8})(?=\\b|[^A-Za-z0-9])",
+          "priority": 2,
+          "description": "Universal alphanumeric pickup code",
+          "weight_multiplier": 10
         }
       ]
     }
-  },
-  "version": 1
+  }
 }

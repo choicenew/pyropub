@@ -11,6 +11,14 @@ DIRECTORY_TYPE_MAP = {
     'dictionaries': 'smart_dictionary',
     'travel': 'travel_rules',
     'identity': 'identity_rules',
+    'status_signal': 'status_signal',
+    'service_provider': 'service_provider',
+    'service_brands': 'service_brands',
+    'extraction_patterns': 'extraction_patterns',
+    'matrix_apps': 'matrix_apps',
+    'geo': 'geo_rules',
+    'courses': 'course_rules',
+    'calendar': 'calendar_rules',
 }
 
 def clean_file_header(file_path, expected_type):
@@ -48,10 +56,10 @@ def clean_file_header(file_path, expected_type):
 def run_all_asset_cleaners():
     print("Starting total asset JSON header & key normalization...")
 
-    # 1. 基础领域目录驱动清洗 (rules, dictionaries, travel, identity)
+    # 1. 基础领域目录驱动清洗 (支持递归洗刷深层子目录文件)
     for dir_name, target_type in DIRECTORY_TYPE_MAP.items():
         dir_path = os.path.join(VEHEREGO_ASSETS_DIR, dir_name)
-        for json_file in glob.glob(os.path.join(dir_path, '*.json')):
+        for json_file in glob.glob(os.path.join(dir_path, '**', '*.json'), recursive=True):
             clean_file_header(json_file, target_type)
 
     # 2. 品牌领域文件清洗

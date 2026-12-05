@@ -1,0 +1,46 @@
+{
+  "client_id": "889a210d-4125-4f87-9937-cd8ae28aa1fd",
+  "authorization_user_agent": "DEFAULT",
+  "redirect_uri": "msauth://com.mypyro.veherego/Kc9IZFHWzhupuhqmFPxchQ31yeI%3D",
+  "broker_redirect_uri_registered": true,
+  "multiple_clouds_supported": false,
+  "shared_device_mode_supported": false,
+  "account_mode": "MULTIPLE",
+  "authorities": [
+    {
+      "type": "AAD",
+      "audience": {
+        "type": "AzureADandPersonalMicrosoftAccount"
+      },
+      "default": true
+    },
+    {
+      "type": "AAD",
+      "audience": {
+        "type": "AzureADMyOrg",
+        "tenant_id": "8be70234-1fae-4944-831e-7e2d42f1b556"
+      }
+    },
+    {
+      "type": "AAD",
+      "audience": {
+        "type": "AzureADMultipleOrgs"
+      }
+    },
+    {
+      "type": "AAD",
+      "audience": {
+        "type": "PersonalMicrosoftAccount"
+      }
+    }
+  ],
+  "http": {
+    "connect_timeout": 10000,
+    "read_timeout": 30000
+  },
+  "logging": {
+    "pii_enabled": false,
+    "log_level": "WARNING",
+    "logcat_enabled": false
+  }
+}

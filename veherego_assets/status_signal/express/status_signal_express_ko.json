@@ -1,0 +1,52 @@
+{
+  "type": "status_signal",
+  "domain": "express",
+  "locale": "ko",
+  "max_stage": 4,
+  "ongoing_stages": [0, 1, 2, 3],
+  "package_hints": [
+    "cjlogistics",
+    "post",
+    "lotte",
+    "hanjin",
+    "logis",
+    "delivery",
+    "coupang"
+  ],
+  "text_triggers": [
+    "택배",
+    "배송",
+    "송장",
+    "기사님",
+    "보관함"
+  ],
+  "signals": [
+    {
+      "stage": 4,
+      "pattern": "(배송완료|수령완료|보관함에 보관)"
+    },
+    {
+      "stage": 3,
+      "pattern": "(배송출발|오늘 배송 예정|기사님이 방문 예정|무인택배함|보관 완료)"
+    },
+    {
+      "stage": 2,
+      "pattern": "(배송출발|배달중|기사님 출발|배송 중)"
+    },
+    {
+      "stage": 1,
+      "pattern": "(간선하차|간선상차|이동중|터미널 입고)"
+    },
+    {
+      "stage": 0,
+      "pattern": "(집화처리|상품준비중|접수)"
+    }
+  ],
+  "status_labels": {
+    "0": "접수",
+    "1": "이동 중",
+    "2": "배송 출발",
+    "3": "도착/보관",
+    "4": "배송 완료"
+  }
+}

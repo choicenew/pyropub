@@ -1,0 +1,68 @@
+{
+  "type": "status_signal",
+  "domain": "taxi",
+  "locale": "pt-BR",
+  "max_stage": 4,
+  "ongoing_stages": [0, 1, 2, 3],
+  "package_hints": [
+    "uber",
+    "99",
+    "99app",
+    "cabify",
+    "indrive",
+    "in.driver",
+    "taxi",
+    "táxi",
+    "mobizap",
+    "yango",
+    "didi",
+    "lyft",
+    "bolt",
+    "grab"
+  ],
+  "text_triggers": [
+    "corrida",
+    "viagem",
+    "táxi",
+    "taxi",
+    "motorista",
+    "carro",
+    "veículo",
+    "placa",
+    "embarque",
+    "desembarque",
+    "partida",
+    "destino",
+    "passageiro",
+    "app de corrida"
+  ],
+  "signals": [
+    {
+      "stage": 4,
+      "pattern": "(corrida\\s+(?:finalizada|conclu[ií]da|encerrada)|viagem\\s+(?:finalizada|conclu[ií]da|encerrada)|voc[eê]\\s+chegou\\s+ao\\s+destino|chegamos\\s+ao\\s+destino|destino\\s+alcan[cç]ado|pagamento\\s+da\\s+corrida|avalie\\s+(?:sua\\s+)?(?:corrida|viagem|motorista))"
+    },
+    {
+      "stage": 3,
+      "pattern": "(corrida\\s+(?:iniciada|come[cç]ou|em\\s+andamento)|viagem\\s+(?:iniciada|come[cç]ou|em\\s+andamento)|voc[eê]\\s+est[aá]\\s+em\\s+viagem|embarque\\s+confirmado|aproveite\\s+(?:sua\\s+)?viagem|siga\\s+viagem|a\\s+caminho\\s+do\\s+destino)"
+    },
+    {
+      "stage": 2,
+      "pattern": "(motorista[^\\n]{0,80}(?:est[aá]\\s+chegando|chega\\s+em|a\\s+caminho|est[aá]\\s+pr[oó]ximo|est[aá]\\s+perto|chegou|j[aá]\\s+chegou)|carro[^\\n]{0,80}(?:est[aá]\\s+chegando|a\\s+caminho|chegou)|chegando\\s+em\\s*\\d+\\s*(?:min|minutos?)|v[aá]\\s+at[eé]\\s+o\\s+local\\s+de\\s+embarque|dirija-se\\s+ao\\s+embarque)"
+    },
+    {
+      "stage": 1,
+      "pattern": "(motorista[^\\n]{0,80}(?:encontrado|definido|designado|aceitou|confirmou|foi\\s+encontrado|foi\\s+chamado)|corrida[^\\n]{0,80}(?:aceita|confirmada)|viagem[^\\n]{0,80}(?:aceita|confirmada)|encontramos\\s+um\\s+motorista|seu\\s+motorista\\s+ser[aá])"
+    },
+    {
+      "stage": 0,
+      "pattern": "(procurando\\s+(?:um\\s+)?motorista|buscando\\s+(?:um\\s+)?motorista|chamando\\s+(?:um\\s+)?motorista|solicitando\\s+(?:sua\\s+)?corrida|pedido\\s+de\\s+corrida\\s+enviado|aguardando\\s+(?:motorista|aceite)|encontrando\\s+(?:um\\s+)?motorista)"
+    }
+  ],
+  "status_labels": {
+    "0": "Buscando",
+    "1": "Motorista",
+    "2": "Chegando",
+    "3": "Em viagem",
+    "4": "Concluída"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "express",
+  "category": "logistics",
+  "manifest_name": "VehereGo Parcel Express Status Signal Manifest",
+  "max_stage": 4,
+  "ongoing_stages": [0, 1, 2, 3],
+  "supported_locales": ["zh-Hans", "zh-Hant", "en", "ja", "ko", "ru", "pt", "pt-BR"],
+  "locales": {
+    "zh-Hans": "status_signal_express_zh-Hans.json",
+    "zh-Hant": "status_signal_express_zh-Hant.json",
+    "en": "status_signal_express_en.json",
+    "ja": "status_signal_express_ja.json",
+    "ko": "status_signal_express_ko.json",
+    "ru": "status_signal_express_ru.json",
+    "pt": "status_signal_express_pt.json",
+    "pt-BR": "status_signal_express_pt-BR.json"
+  }
+}

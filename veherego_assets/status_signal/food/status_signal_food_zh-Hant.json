@@ -1,0 +1,73 @@
+{
+  "type": "status_signal",
+  "domain": "food",
+  "locale": "zh-Hant",
+  "max_stage": 4,
+  "ongoing_stages": [0, 1, 2, 3],
+  "package_hints": [
+    "kfc",
+    "ubereats",
+    "doordash",
+    "grubhub",
+    "delivery",
+    "food",
+    "外賣",
+    "meituan",
+    "eleme",
+    "foodpanda",
+    "zepto",
+    "zomato",
+    "swiggy",
+    "blinkit",
+    "instamart",
+    "bigbasket",
+    "easi.customer",
+    "fantuan.customer",
+    "waimai"
+  ],
+  "text_triggers": [
+    "外賣",
+    "餐廳",
+    "騎手",
+    "外送員",
+    "餐點",
+    "配送",
+    "商家"
+  ],
+  "exclude_patterns": [
+    "(生日快樂)",
+    "(紅包|優惠|折扣|滿減|返現|促銷|券|免運)",
+    "(支付失敗|扣款失敗|訂單取消|已退款)",
+    "(滿\\d+減)",
+    "(取件碼|快遞|驛站|包裹|收發室)"
+  ],
+  "signals": [
+    {
+      "stage": 4,
+      "pattern": "(已送達|訂單已完成|祝您用餐愉快|取餐成功|餐點已送達|您的外賣已送達)"
+    },
+    {
+      "stage": 3,
+      "pattern": "(外送中|配送中|正在送出|騎手已取餐|外送員已取餐|正在前往|即將送達|外送員正在前往|距離您)"
+    },
+    {
+      "stage": 2,
+      "pattern": "(已出餐|待取餐|打包完成|準備就緒|等待騎手|可取餐|餐點已備妥|外送員已接單)"
+    },
+    {
+      "stage": 1,
+      "pattern": "(準備中|製作中|開始製作|烹飪中)"
+    },
+    {
+      "stage": 0,
+      "pattern": "(訂單已接|已付款|支付成功|訂單已確認|下單成功|已建立|商家已接單)"
+    }
+  ],
+  "status_labels": {
+    "0": "已付款",
+    "1": "準備中",
+    "2": "待取餐",
+    "3": "外送中",
+    "4": "已送達"
+  }
+}

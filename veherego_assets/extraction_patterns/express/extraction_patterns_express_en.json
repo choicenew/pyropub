@@ -1,0 +1,85 @@
+{
+  "type": "extraction_patterns",
+  "domain": "express",
+  "locale": "en",
+  "brands": [
+    { "name": "DHL", "category": "parcel" },
+    { "name": "UPS", "category": "parcel" },
+    { "name": "FedEx", "category": "parcel" },
+    { "name": "USPS", "category": "parcel" },
+    { "name": "Royal Mail", "aliases": ["ROYALMAIL"], "category": "parcel" },
+    { "name": "Amazon Logistics", "aliases": ["AMAZON", "Amazon Locker", "Amazon Hub"], "category": "parcel" },
+    { "name": "Hermes", "aliases": ["Evri"], "category": "parcel" },
+    { "name": "InPost", "aliases": ["Paczkomat", "InPost Locker"], "category": "parcel" },
+    { "name": "DPD", "aliases": ["DPD Pickup"], "category": "parcel" },
+    { "name": "GLS", "aliases": ["GLS ParcelShop"], "category": "parcel" },
+    { "name": "Mondial Relay", "aliases": ["Point Relais"], "category": "parcel" },
+    { "name": "Yamato", "category": "parcel" },
+    { "name": "Sagawa", "category": "parcel" }
+  ],
+  "code_extraction": {
+    "trigger_keywords": [
+      "pickup code",
+      "collection code",
+      "parcel code",
+      "locker code",
+      "access code",
+      "PIN",
+      "pickup PIN",
+      "retrieval code",
+      "kod odbioru",
+      "kod paczkomat",
+      "Abholcode",
+      "mTan",
+      "code de retrait",
+      "your code is",
+      "code:",
+      "reference"
+    ],
+    "hint_keywords": [
+      "pickup",
+      "collect",
+      "parcel",
+      "locker",
+      "delivered",
+      "packstation",
+      "paczkomat",
+      "access point",
+      "hub locker"
+    ]
+  },
+  "category_detection": {
+    "express_triggers": {
+      "text_keywords": ["parcel","package","delivery","shipment","locker","courier","pickup"],
+      "brand_in_text": true
+    }
+  },
+  "pickup_location": {
+    "start_keywords": ["at","from","located at","address:","pick up at","collect from","delivered to"],
+    "target_keywords": ["locker","parcel shop","post office","collection point","access point","pickup point","hub","depot","store"],
+    "stop_keywords": ["collect","pickup","view","contact","click","tap"],
+    "trailing_labels": ["pickup address","collection address","delivery address","store address","locker address","location"],
+    "sentence_patterns": [
+      "((?:Amazon Locker|InPost Locker|DHL Packstation|UPS Access Point|FedEx OnSite|Hub Locker|Royal Mail Delivery Office)\\s*[-:\\s]*[A-Za-z0-9\\s]{2,25})",
+      "(?:at|from|located at|pick up at|collect from)\\s+([A-Za-z0-9\\s,&-]{3,40}(?:Store|Shop|Locker|Post Office|Hub|Depot|Point))"
+    ],
+    "road_patterns": [
+      "(\\b\\d{1,5}\\s+[A-Za-z0-9\\s]{2,20}(?:Street|St|Avenue|Ave|Road|Rd|Boulevard|Blvd|Drive|Dr|Lane|Ln|Way|Place|Pl|Court|Ct)\\b)",
+      "([A-Za-z0-9\\s]{2,20}(?:Street|St|Avenue|Ave|Road|Rd)\\s*,?\\s*[A-Za-z\\s]{2,20})"
+    ],
+    "transit_patterns": [
+      "([A-Za-z0-9\\s]{2,20}(?:Station|Airport|Terminal|Stop|Hub))"
+    ],
+    "business_hour_keywords": ["opening hours","business hours","hours of operation","collection hours","open until","horario","horaires"]
+  },
+  "validation": {
+    "distraction_words": ["coupon", "discount", "promo", "voucher"],
+    "reject_time_keywords": ["time","date","speed","KB/s","mb/s"],
+    "express_code": {
+      "distraction_words": ["coupon", "discount", "promo", "voucher"]
+    },
+    "phone_tail": {
+      "context_keywords": ["mobile","phone","tel","contact","number ending"]
+    }
+  }
+}

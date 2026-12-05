@@ -1,5 +1,5 @@
 {
-  "type": "smart_dictionary",
+  "type": "live_update",
   "locale": "ko",
   "smart_rules": [
     {
@@ -340,10 +340,12 @@
     "(?<!\\S)([A-Z0-9]{4,8})(?!\\w)"
   ],
   "order_context_hints": [
+    "주문번호",
     "주문",
     "배달"
   ],
   "entity_token_patterns": [
+    "(?:주문번호|주문)\\s*(?:#|№|id|no\\.?|number|номер|编号|編號|号|號)?\\s*([a-zA-Z0-9-]{2,16})",
     "(?:#|№)\\s*([a-zA-Z0-9-]{2,16})"
   ],
   "status_labels": {
@@ -384,6 +386,5 @@
         "1": "VPN"
       }
     }
-  },
-  "version": 1
+  }
 }

@@ -1,0 +1,25 @@
+[
+  {
+    "packageName": "com.mypyro.veherego",
+    "titleKey": "vehereGoProTitle",
+    "descKey": "vehereGoProDesc",
+    "defaultTitle": "VehereGo Pro",
+    "defaultDesc": "Unlock Real-time Multi-Core Engine & Cards",
+    "badgeText": "PRO",
+    "weight": 100,
+    "gradientColors": ["0xFF006A60", "0xFF00897B"],
+    "iconName": "workspace_premium_rounded",
+    "vipRoute": "/settings"
+  },
+  {
+    "packageName": "com.yours.yourcallyourrule",
+    "titleKey": "promoYourCallTitle",
+    "descKey": "promoYourCallDesc",
+    "defaultTitle": "Your Call Your Rule",
+    "defaultDesc": "Smart Call Blocker & Spam Shield",
+    "badgeText": "HOT",
+    "weight": 100,
+    "gradientColors": ["0xFF1E88E5", "0xFF0D47A1"],
+    "iconName": "security_rounded"
+  }
+]

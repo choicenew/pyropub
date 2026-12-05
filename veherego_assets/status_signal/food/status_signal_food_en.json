@@ -1,0 +1,66 @@
+{
+  "type": "status_signal",
+  "domain": "food",
+  "locale": "en",
+  "max_stage": 4,
+  "ongoing_stages": [0, 1, 2, 3],
+  "package_hints": [
+    "kfc",
+    "ubereats",
+    "doordash",
+    "grubhub",
+    "delivery",
+    "food",
+    "meituan",
+    "eleme",
+    "foodpanda",
+    "zepto",
+    "zomato",
+    "swiggy",
+    "blinkit",
+    "instamart",
+    "bigbasket"
+  ],
+  "text_triggers": [
+    "order",
+    "courier",
+    "food",
+    "restaurant"
+  ],
+  "exclude_patterns": [
+    "(happy birthday|birthday)",
+    "(discount|\\d+%\\s*off|promo\\s*code|coupon|cash\\s*back|cashback|sale)",
+    "(payment\\s*(?:failure|failed|declined|unsuccessful))",
+    "(order\\s+from\\s*\\d)",
+    "(tracking|shipment|parcel|pickup\\s*point)"
+  ],
+  "signals": [
+    {
+      "stage": 4,
+      "pattern": "(delivery completed|order delivered|delivered|completed|enjoy(?: your (?:meal|order))?|thanks for ordering)"
+    },
+    {
+      "stage": 3,
+      "pattern": "(out for delivery|on the way|heading to you|courier[^\\n]*(picked up|heading|on the way|nearby)|give[^\\n]{0,60}a\\s+moment\\s+to\\s+leave\\s+your\\s+order\\s+at\\s+the\\s+door)"
+    },
+    {
+      "stage": 2,
+      "pattern": "(order[^\\n]{0,40}(ready(?:\\s+for\\s+(?:pickup|delivery))?)|ready for pickup|ready for delivery|packed|almost ready)"
+    },
+    {
+      "stage": 1,
+      "pattern": "(order[^\\n]{0,40}(preparing|in kitchen|being prepared|being cooked|cooking|assembling)|preparing|in kitchen|is being prepared|is being cooked|being cooked|cooking|assembling)"
+    },
+    {
+      "stage": 0,
+      "pattern": "(order[^\\n]*(received|accepted|confirmed|created|placed|paid)|payment[^\\n]*(successful|confirmed|received|accepted))"
+    }
+  ],
+  "status_labels": {
+    "0": "Paid",
+    "1": "Cooking",
+    "2": "Ready",
+    "3": "On the way",
+    "4": "Delivered"
+  }
+}

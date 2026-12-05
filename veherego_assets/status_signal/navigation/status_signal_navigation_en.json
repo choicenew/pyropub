@@ -1,0 +1,54 @@
+{
+  "type": "status_signal",
+  "domain": "navigation",
+  "locale": "en",
+  "max_stage": 4,
+  "ongoing_stages": [1, 2, 3],
+  "package_hints": [
+    "google.android.apps.maps",
+    "waze",
+    "here",
+    "tomtom",
+    "maps",
+    "map",
+    "navigator",
+    "navigation"
+  ],
+  "text_triggers": [
+    "route",
+    "turn left",
+    "turn right",
+    "keep left",
+    "keep right",
+    "take exit",
+    "u-turn",
+    "roundabout",
+    "destination"
+  ],
+  "signals": [
+    {
+      "stage": 4,
+      "pattern": "(finish the route|arrived|destination reached|you'?ve arrived)"
+    },
+    {
+      "stage": 3,
+      "pattern": "(destination (is )?on (your )?(right|left)|almost there)"
+    },
+    {
+      "stage": 2,
+      "pattern": "(\\b\\d+\\s*(m|km|ft|mi)\\b|turn (left|right)|keep (left|right)|continue|head\\s|take\\s+the|exit|merge|roundabout|u-?turn)"
+    },
+    {
+      "stage": 1,
+      "pattern": "(navigation started|starting route|follow the route|route started)"
+    }
+  ],
+  "navigation_distance_pattern": "(?<!\\d)\\d{1,4}(?:[\\s.,]\\d{1,2})?\\s*(?:km|m|mi|ft)\\b",
+  "navigation_instruction_pattern": "(turn\\s+(?:left|right)|keep\\s+(?:left|right)|take\\s+exit|u-?turn|roundabout)",
+  "status_labels": {
+    "1": "Route",
+    "2": "Navigation",
+    "3": "Almost there",
+    "4": "Arrived"
+  }
+}

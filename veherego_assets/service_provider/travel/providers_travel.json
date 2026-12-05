@@ -1,0 +1,237 @@
+{
+  "type": "service_provider",
+  "domain": "travel",
+  "service_providers": {
+    "12306": {
+      "provider_id": "12306",
+      "name": "中国铁路 12306",
+      "category": "travel",
+      "package_name": "com.MobileTicket",
+      "package_hints": [
+        "com.MobileTicket",
+        "com.railway.ticket"
+      ],
+      "schemes": [
+        "com.MobileTicket://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#1E88E5"
+    },
+    "umetrip": {
+      "provider_id": "umetrip",
+      "name": "航旅纵横",
+      "category": "travel",
+      "package_name": "com.umetrip.android.msky.app",
+      "package_hints": [
+        "com.umetrip.android.msky.app"
+      ],
+      "schemes": [
+        "umetrip://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#1E40AF"
+    },
+    "ctrip": {
+      "provider_id": "ctrip",
+      "name": "携程旅行",
+      "category": "travel",
+      "package_name": "ctrip.android.view",
+      "package_hints": [
+        "ctrip.android.view"
+      ],
+      "schemes": [
+        "ctrip://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wx73a4369d7159c991&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#2563EB"
+    },
+    "fliggy": {
+      "provider_id": "fliggy",
+      "name": "飞猪旅行",
+      "category": "travel",
+      "package_name": "com.taobao.trip",
+      "package_hints": [
+        "com.taobao.trip"
+      ],
+      "schemes": [
+        "fleamarket://",
+        "trip://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#F59E0B"
+    },
+    "qunar": {
+      "provider_id": "qunar",
+      "name": "去哪儿旅行",
+      "category": "travel",
+      "package_name": "com.Qunar",
+      "package_hints": [
+        "com.Qunar"
+      ],
+      "schemes": [
+        "qunaraphone://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#0EA5E9"
+    },
+    "tongcheng": {
+      "provider_id": "tongcheng",
+      "name": "同程旅行",
+      "category": "travel",
+      "package_name": "com.tongcheng.android",
+      "package_hints": [
+        "com.tongcheng.android"
+      ],
+      "schemes": [
+        "tongcheng://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#E11D48"
+    },
+    "airchina": {
+      "provider_id": "airchina",
+      "name": "中国国际航空",
+      "category": "travel",
+      "package_name": "com.airchina.android",
+      "package_hints": [
+        "com.airchina.android"
+      ],
+      "schemes": [
+        "airchina://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#E11D48"
+    },
+    "ceair": {
+      "provider_id": "ceair",
+      "name": "中国东方航空",
+      "category": "travel",
+      "package_name": "com.ceair.activity",
+      "package_hints": [
+        "com.ceair.activity"
+      ],
+      "schemes": [
+        "ceair://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#0284C7"
+    },
+    "csair": {
+      "provider_id": "csair",
+      "name": "中国南方航空",
+      "category": "travel",
+      "package_name": "com.csair.mbp",
+      "package_hints": [
+        "com.csair.mbp"
+      ],
+      "schemes": [
+        "csair://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#0D9488"
+    },
+    "hainanair": {
+      "provider_id": "hainanair",
+      "name": "海南航空",
+      "category": "travel",
+      "package_name": "com.hainanairlines.mclient",
+      "package_hints": [
+        "com.hainanairlines.mclient"
+      ],
+      "schemes": [
+        "hainanairlines://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#DC2626"
+    },
+    "shenzhenair": {
+      "provider_id": "shenzhenair",
+      "name": "深圳航空",
+      "category": "travel",
+      "package_name": "com.shenzhenair.android",
+      "package_hints": [
+        "com.shenzhenair.android"
+      ],
+      "schemes": [
+        "shenzhenair://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#EA580C"
+    },
+    "xiamenair": {
+      "provider_id": "xiamenair",
+      "name": "厦门航空",
+      "category": "travel",
+      "package_name": "com.xiamenair.h5",
+      "package_hints": [
+        "com.xiamenair.h5"
+      ],
+      "schemes": [
+        "xiamenair://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#2563EB"
+    },
+    "sichuanair": {
+      "provider_id": "sichuanair",
+      "name": "四川航空",
+      "category": "travel",
+      "package_name": "com.sichuanair.client",
+      "package_hints": [
+        "com.sichuanair.client"
+      ],
+      "schemes": [
+        "sichuanair://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#DC2626"
+    },
+    "springair": {
+      "provider_id": "springair",
+      "name": "春秋航空",
+      "category": "travel",
+      "package_name": "com.ch.chflightapp",
+      "package_hints": [
+        "com.ch.chflightapp"
+      ],
+      "schemes": [
+        "springair://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#16A34A"
+    },
+    "juneyaoair": {
+      "provider_id": "juneyaoair",
+      "name": "吉祥航空",
+      "category": "travel",
+      "package_name": "com.juneyao.air",
+      "package_hints": [
+        "com.juneyao.air"
+      ],
+      "schemes": [
+        "juneyaoair://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#BE185D"
+    }
+  }
+}
+

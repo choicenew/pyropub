@@ -1,0 +1,15 @@
+{
+  "name": "service_brands",
+  "version": "1.0.0",
+  "description": "VehereGo Sovereign Physical Store Brands Registry index by domain",
+  "domains": [
+    "food",
+    "supermarket"
+  ],
+  "cdn_providers": [
+    "https://cdn.simpleicons.org/{identifier}",
+    "https://api.iconify.design/simple-icons:{identifier}.svg",
+    "https://unavatar.io/{domain}?fallback=false",
+    "https://icons.duckduckgo.com/ip3/{domain}.ico"
+  ]
+}

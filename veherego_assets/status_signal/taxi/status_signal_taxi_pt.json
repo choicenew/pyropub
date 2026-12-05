@@ -1,0 +1,48 @@
+{
+  "type": "status_signal",
+  "domain": "taxi",
+  "locale": "pt",
+  "max_stage": 4,
+  "ongoing_stages": [0, 1, 2, 3],
+  "package_hints": [
+    "uber",
+    "bolt",
+    "freenow",
+    "taxi"
+  ],
+  "text_triggers": [
+    "táxi",
+    "viagem",
+    "motorista",
+    "carro"
+  ],
+  "signals": [
+    {
+      "stage": 4,
+      "pattern": "(viagem concluída|chegou ao destino)"
+    },
+    {
+      "stage": 3,
+      "pattern": "(em viagem|viagem iniciada)"
+    },
+    {
+      "stage": 2,
+      "pattern": "(motorista a chegar|a caminho)"
+    },
+    {
+      "stage": 1,
+      "pattern": "(motorista atribuído|encontrado)"
+    },
+    {
+      "stage": 0,
+      "pattern": "(a procurar motorista)"
+    }
+  ],
+  "status_labels": {
+    "0": "A procurar",
+    "1": "Motorista",
+    "2": "A chegar",
+    "3": "Em viagem",
+    "4": "Concluída"
+  }
+}

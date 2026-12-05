@@ -1,0 +1,23 @@
+{
+  "type": "extraction_patterns",
+  "domain": "drink",
+  "locale": "en",
+  "brands": [
+    { "name": "Starbucks", "aliases": ["STARBUCKS"], "category": "beverage", "keywords": ["Siren Order", "Mobile Order"] },
+    { "name": "Luckin Coffee", "aliases": ["LUCKIN"], "category": "beverage" },
+    { "name": "CoCo", "aliases": ["COCO"], "category": "beverage" },
+    { "name": "Heytea", "aliases": ["HEYTEA"], "category": "beverage" },
+    { "name": "Manner", "category": "beverage" },
+    { "name": "Tims", "aliases": ["TIMS"], "category": "beverage" }
+  ],
+  "code_extraction": {
+    "trigger_keywords": ["mobile order", "pickup code", "beverage ready", "barista call", "order number"],
+    "hint_keywords": ["coffee", "latte", "tea", "drink", "cup", "ready at counter"]
+  },
+  "category_detection": {
+    "drink_triggers": {
+      "brand_based": true,
+      "text_keywords": ["coffee", "tea", "latte", "drink", "beverage", "bubble tea", "boba", "espresso"]
+    }
+  }
+}

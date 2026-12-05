@@ -1,0 +1,147 @@
+{
+  "type": "service_provider",
+  "domain": "taxi",
+  "service_providers": {
+    "didi": {
+      "provider_id": "didi",
+      "name": "滴滴出行",
+      "category": "taxi",
+      "package_name": "com.sdu.didi.psnger",
+      "package_hints": [
+        "com.sdu.didi.psnger",
+        "com.didi.passenger"
+      ],
+      "schemes": [
+        "diditaxi://",
+        "didi://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wxafec6f8422e35760&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": false,
+      "color": "#FF8000"
+    },
+    "amap": {
+      "provider_id": "amap",
+      "name": "高德打车",
+      "category": "taxi",
+      "package_name": "com.autonavi.minimap",
+      "package_hints": [
+        "com.autonavi.minimap"
+      ],
+      "schemes": [
+        "amapuri://",
+        "androidamap://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": false,
+      "color": "#0091FF"
+    },
+    "huaxiaozhu": {
+      "provider_id": "huaxiaozhu",
+      "name": "花小猪打车",
+      "category": "taxi",
+      "package_name": "com.huaxiaozhu.passenger",
+      "package_hints": [
+        "com.huaxiaozhu.passenger"
+      ],
+      "schemes": [
+        "huaxiaozhu://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": false,
+      "color": "#F43F5E"
+    },
+    "t3go": {
+      "provider_id": "t3go",
+      "name": "T3出行",
+      "category": "taxi",
+      "package_name": "com.t3.passenger",
+      "package_hints": [
+        "com.t3.passenger"
+      ],
+      "schemes": [
+        "t3go://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": false,
+      "color": "#0D9488"
+    },
+    "caocao": {
+      "provider_id": "caocao",
+      "name": "曹操出行",
+      "category": "taxi",
+      "package_name": "com.caocaokeji.carpassenger",
+      "package_hints": [
+        "com.caocaokeji.carpassenger"
+      ],
+      "schemes": [
+        "caocaotaxi://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": false,
+      "color": "#0284C7"
+    },
+    "hellobike": {
+      "provider_id": "hellobike",
+      "name": "哈啰出行",
+      "category": "taxi",
+      "package_name": "com.hello.bike",
+      "package_hints": [
+        "com.hello.bike"
+      ],
+      "schemes": [
+        "hellobike://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": false,
+      "color": "#06B6D4"
+    },
+    "uber": {
+      "provider_id": "uber",
+      "name": "Uber",
+      "category": "taxi",
+      "package_name": "com.ubercab",
+      "package_hints": [
+        "com.ubercab"
+      ],
+      "schemes": [
+        "uber://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": false,
+      "color": "#000000"
+    },
+    "grab": {
+      "provider_id": "grab",
+      "name": "Grab",
+      "category": "taxi",
+      "package_name": "com.grabtaxi.passenger",
+      "package_hints": [
+        "com.grabtaxi.passenger"
+      ],
+      "schemes": [
+        "grab://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": false,
+      "color": "#00B14F"
+    },
+    "lyft": {
+      "provider_id": "lyft",
+      "name": "Lyft",
+      "category": "taxi",
+      "package_name": "me.lyft.android",
+      "package_hints": [
+        "me.lyft.android"
+      ],
+      "schemes": [
+        "lyft://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": false,
+      "color": "#FF00BF"
+    }
+  }
+}

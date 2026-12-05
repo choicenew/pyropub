@@ -1,0 +1,59 @@
+{
+  "type": "status_signal",
+  "domain": "food",
+  "locale": "ko",
+  "max_stage": 4,
+  "ongoing_stages": [0, 1, 2, 3],
+  "package_hints": [
+    "kfc",
+    "ubereats",
+    "doordash",
+    "grubhub",
+    "delivery",
+    "exampleapp",
+    "eats",
+    "food",
+    "baemin",
+    "yogiyo",
+    "coupangeats"
+  ],
+  "text_triggers": [
+    "주문",
+    "배달",
+    "오더",
+    "음식"
+  ],
+  "exclude_patterns": [
+    "(생일)",
+    "(할인|쿠폰)"
+  ],
+  "signals": [
+    {
+      "stage": 4,
+      "pattern": "(배달이 완료되었습니다.|만에 완료됐습니다.)"
+    },
+    {
+      "stage": 3,
+      "pattern": "(라이더님이 곧 도착해요!|주문이 거의 도착했습니다.)"
+    },
+    {
+      "stage": 2,
+      "pattern": "(라이더님이 배달을 시작했어요|배달원이 고객님의 음식을 픽업했습니다.)"
+    },
+    {
+      "stage": 1,
+      "pattern": "(주문이[^\\n]*(접수됐어요|수락되었습니다.))"
+    },
+    {
+      "stage": 0,
+      "pattern": "(주문 완료)"
+    }
+  ],
+  "status_labels": {
+    "0": "결제 완료",
+    "1": "조리 중",
+    "2": "배달 시작",
+    "3": "도착 예정",
+    "4": "주문 완료"
+  }
+}

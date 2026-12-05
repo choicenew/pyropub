@@ -1,0 +1,45 @@
+{
+  "type": "status_signal",
+  "domain": "vpn",
+  "locale": "zh-Hans",
+  "max_stage": 1,
+  "ongoing_stages": [1],
+  "package_hints": [
+    "vpn",
+    "wireguard",
+    "openvpn",
+    "nordvpn",
+    "protonvpn",
+    "surfshark",
+    "expressvpn",
+    "outline",
+    "amnezia",
+    "clash",
+    "v2ray",
+    "hiddify",
+    "tailscale",
+    "zerotier",
+    "shadowsocks"
+  ],
+  "text_triggers": [
+    "节点",
+    "代理",
+    "虚拟私人网络",
+    "连线安全",
+    "已连线",
+    "已连接"
+  ],
+  "signals": [
+    {
+      "stage": 1,
+      "pattern": "(?<!\\d)\\d{1,4}(?:[.,]\\d{1,2})?\\s*(?:[kmg]?i?b)\\s*(?:(?:/\\s*s)|(?:/\\s*sec)|ps)\\b|(已连接|已连线|connected)"
+    }
+  ],
+  "vpn_speed_pattern": "(?<!\\d)\\d{1,4}(?:[.,]\\d{1,2})?\\s*(?:[kmg]?i?b)\\s*(?:(?:/\\s*s)|(?:/\\s*sec)|ps)\\b",
+  "vpn_context_pattern": "(代理|节点)",
+  "vpn_download_markers": ["↓", "dl", "downlink", "download", "down", "rx", "recv", "receive", "incoming", "inbound", "ingress", "下载", "接收"],
+  "vpn_upload_markers": ["↑", "ul", "uplink", "upload", "up", "tx", "send", "outgoing", "outbound", "egress", "上传", "发送"],
+  "status_labels": {
+    "1": "VPN"
+  }
+}

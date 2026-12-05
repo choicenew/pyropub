@@ -1,0 +1,53 @@
+{
+  "type": "status_signal",
+  "domain": "taxi",
+  "locale": "ja",
+  "max_stage": 4,
+  "ongoing_stages": [0, 1, 2, 3],
+  "package_hints": [
+    "go.taxi",
+    "uber",
+    "didiglobal",
+    "s.ride",
+    "taxi"
+  ],
+  "text_triggers": [
+    "タクシー",
+    "配車",
+    "乗車",
+    "ドライバー",
+    "降車"
+  ],
+  "exclude_patterns": [
+    "(クーポン|キャンペーン)"
+  ],
+  "signals": [
+    {
+      "stage": 4,
+      "pattern": "(降車完了|目的地に到着しました|ご利用ありがとうございました)"
+    },
+    {
+      "stage": 3,
+      "pattern": "(ご乗車中|目的地へ向かっています)"
+    },
+    {
+      "stage": 2,
+      "pattern": "(タクシーが到着しました|乗車場所でお待ちください)"
+    },
+    {
+      "stage": 1,
+      "pattern": "(お迎えに向かっています|タクシーが向かっています)"
+    },
+    {
+      "stage": 0,
+      "pattern": "(タクシーを手配中|配車確定)"
+    }
+  ],
+  "status_labels": {
+    "0": "手配中",
+    "1": "配車確定",
+    "2": "到着済み",
+    "3": "乗車中",
+    "4": "降車完了"
+  }
+}

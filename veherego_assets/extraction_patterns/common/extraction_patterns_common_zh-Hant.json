@@ -1,0 +1,28 @@
+{
+  "type": "extraction_patterns",
+  "domain": "common",
+  "locale": "zh-Hant",
+  "homepage_detection": {
+    "threshold": 3,
+    "keywords": ["我的", "首頁", "會員", "點數", "前往下單", "掃一掃"]
+  },
+  "text_cleaning": {
+    "datetime_pattern": "(?<!\\d)(?:(?:19|20)\\d{2}(?:[-/.](?:0?[1-9]|1[0-2])[-/.](?:0?[1-9]|[12]\\d|3[01])|年(?:0?[1-9]|1[0-2])月(?:0?[1-9]|[12]\\d|3[01])日?)[T\\s]*|(?:0?[1-9]|1[0-2])[-/.月](?:0?[1-9]|[12]\\d|3[01])日?\\s+)(?:[01]?\\d|2[0-3])[:：][0-5]\\d(?:[:：][0-5]\\d)?(?!\\d)",
+    "corrections": [
+      { "from": "包 裹", "to": "包裹" },
+      { "from": "己到", "to": "已到" },
+      { "from": "已至", "to": "已至" },
+      { "from": "取性碼", "to": "取件碼" }
+    ],
+    "char_removals": [
+      "|"
+    ],
+    "space_collapse": "(?<=[\\u4e00-\\u9fa5A-Z0-9-])\\s+(?=[\\u4e00-\\u9fa5])",
+    "trailing_punctuation": "[,，。！!?;？;|\\s]+$"
+  },
+  "validation": {
+    "reject_carrier_codes": ["1999", "110", "119"],
+    "non_delivery_keywords": ["帳單", "話費", "消費明細", "應付金額", "電信費用", "發送簡訊"],
+    "reject_time_keywords": ["時間", "日期", "時", "分", "秒", "KB/s", "mb/s"]
+  }
+}

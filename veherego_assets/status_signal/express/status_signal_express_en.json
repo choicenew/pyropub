@@ -1,0 +1,63 @@
+{
+  "type": "status_signal",
+  "domain": "express",
+  "locale": "en",
+  "max_stage": 4,
+  "ongoing_stages": [0, 1, 2, 3],
+  "package_hints": [
+    "ups",
+    "fedex",
+    "dhl",
+    "usps",
+    "amazon",
+    "royalmail",
+    "dpd",
+    "hermes",
+    "evri",
+    "gls",
+    "inpost",
+    "paczkomat",
+    "mondialrelay"
+  ],
+  "text_triggers": [
+    "package",
+    "parcel",
+    "shipment",
+    "tracking",
+    "delivery",
+    "courier",
+    "pickup",
+    "locker",
+    "paczkomat",
+    "packstation"
+  ],
+  "signals": [
+    {
+      "stage": 4,
+      "pattern": "(delivered|package delivered|parcel picked up|signed by)"
+    },
+    {
+      "stage": 3,
+      "pattern": "(ready for pickup|available at parcel locker|at access point|awaiting collection)"
+    },
+    {
+      "stage": 2,
+      "pattern": "(out for delivery|driver is arriving|on courier van|scheduled for delivery today)"
+    },
+    {
+      "stage": 1,
+      "pattern": "(in transit|departed facility|arrived at sorting center|customs cleared|on the way to facility)"
+    },
+    {
+      "stage": 0,
+      "pattern": "(shipping label created|shipment information received|carrier picked up package)"
+    }
+  ],
+  "status_labels": {
+    "0": "Created",
+    "1": "In transit",
+    "2": "Out for delivery",
+    "3": "Ready for pickup",
+    "4": "Delivered"
+  }
+}

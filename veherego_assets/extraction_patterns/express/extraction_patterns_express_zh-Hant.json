@@ -1,0 +1,69 @@
+{
+  "type": "extraction_patterns",
+  "domain": "express",
+  "locale": "zh-Hant",
+  "brands": [
+    { "name": "黑貓宅急便", "aliases": ["黑貓"], "category": "快遞" },
+    { "name": "中華郵政", "aliases": ["郵局"], "category": "快遞" },
+    { "name": "新竹物流", "aliases": ["新竹客運"], "category": "快遞" },
+    { "name": "嘉里大榮", "aliases": ["大榮貨運"], "category": "快遞" },
+    { "name": "順豐速運", "aliases": ["順豐"], "category": "快遞" },
+    { "name": "宅配通", "aliases": ["台灣宅配通"], "category": "快遞" },
+    { "name": "7-ELEVEN取件", "aliases": ["7-11取貨"], "category": "快遞" },
+    { "name": "全家取件", "aliases": ["全家取貨"], "category": "快遞" },
+    { "name": "萊爾富取件", "category": "快遞" },
+    { "name": "OK超商取件", "category": "快遞" },
+    { "name": "蝦皮店到店", "aliases": ["蝦皮智取櫃"], "category": "快遞" }
+  ],
+  "code_extraction": {
+    "trigger_keywords": ["取件碼", "取貨碼", "提貨碼", "請憑", "可憑", "智取櫃", "智取店", "店到店", "包裹已到店", "取件驗證碼"],
+    "hint_keywords": ["取件", "取貨", "包裹", "已到達", "取件碼", "待取件", "超商取貨"],
+    "cluster_patterns": [
+      "(?:取件碼|提取碼|自取碼|取貨碼)[為是：:\\s]*([A-Za-z0-9-]{3,20}(?:\\s*[,，、;；\\s]\\s*[A-Za-z0-9-]{3,20})*)"
+    ],
+    "by_patterns": [
+      "憑\\s*(\\d{1,6}(?:-\\d{1,4}){1,2}|[A-Za-z]?\\d{4,9})(?=[到去取領，。,\\s]|$)"
+    ]
+  },
+  "category_detection": {
+    "express_triggers": {
+      "text_keywords": ["包裹", "快遞", "超商取貨", "自提", "智取店", "取件", "蝦皮", "黑貓", "宅配", "店到店"],
+      "brand_in_text": true
+    }
+  },
+  "platform_hints": [
+    { "platform": "shopee", "keywords": ["蝦皮", "蝦皮購物", "蝦皮店到店"] },
+    { "platform": "momo", "keywords": ["momo", "富邦momo"] },
+    { "platform": "pchome", "keywords": ["PChome", "24h購物"] },
+    { "platform": "seven", "keywords": ["7-ELEVEN", "交貨便", "賣貨便"] },
+    { "platform": "family", "keywords": ["全家", "好賣+"] }
+  ],
+  "pickup_location": {
+    "start_keywords": [
+      "已送達", "已到達", "到達", "到了", "在", "於", "前往", "送至", "到", "至"
+    ],
+    "target_keywords": [
+      "門市", "分店", "營業所", "自提點", "智取店", "智能櫃", "櫃機", "超商", "便利商店"
+    ],
+    "stop_keywords": [
+      "領取", "取件", "查看", "請憑", "如有疑問", "取您的", "點擊", "聯絡"
+    ],
+    "trailing_labels": [
+      "門市地址", "店鋪地址", "取貨地址", "取件地址", "櫃機地址", "所在位置"
+    ],
+    "sentence_patterns": [
+      "(?:請憑.*(?:已送達|到達|到了|在|於|前往|到|至)|請前往|憑碼至|請至)\\s*([^\\n,，。]{3,30}(?:門市|分店|智取店|店|自取點))"
+    ]
+  },
+  "validation": {
+    "reject_phone_patterns": [
+      "^09\\d{8}$"
+    ],
+    "non_delivery_keywords": ["話費", "帳單", "消費", "應付", "流量", "電信", "中華電信", "遠傳", "台灣大哥大"],
+    "three_segment": {
+      "pattern": "([A-Z0-9]+-[A-Z0-9]+-[A-Z0-9]+)",
+      "last_segment_length": 4,
+      "last_segment_pattern": "[0-9]{4}"
+    }
+  }
+}

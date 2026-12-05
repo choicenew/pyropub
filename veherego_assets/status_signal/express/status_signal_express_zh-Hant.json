@@ -1,0 +1,60 @@
+{
+  "type": "status_signal",
+  "domain": "express",
+  "locale": "zh-Hant",
+  "max_stage": 4,
+  "ongoing_stages": [0, 1, 2, 3],
+  "package_hints": [
+    "cainiao",
+    "sfexpress",
+    "blackcat",
+    "post",
+    "hct",
+    "kerry",
+    "convenience"
+  ],
+  "text_triggers": [
+    "快遞",
+    "包裹",
+    "取件碼",
+    "驛站",
+    "快遞員",
+    "運單號",
+    "智取櫃",
+    "順豐"
+  ],
+  "exclude_patterns": [
+    "(生日快樂)",
+    "(紅包|優惠|折扣|滿減|返現|促銷|券|免運)",
+    "(退款成功|支付失敗|訂單取消)"
+  ],
+  "signals": [
+    {
+      "stage": 4,
+      "pattern": "(已簽收|已取件|簽收人|代簽收|取件成功)"
+    },
+    {
+      "stage": 3,
+      "pattern": "(待取件|已存入|已到達驛站|請憑取件碼|智取櫃|取件碼|包裹已到店)"
+    },
+    {
+      "stage": 2,
+      "pattern": "(派送中|正在派送|派件員|快遞員正在送件|即將送達)"
+    },
+    {
+      "stage": 1,
+      "pattern": "(運輸中|已發貨|幹線運輸|轉運站|下一站|離開|到達處理中心)"
+    },
+    {
+      "stage": 0,
+      "pattern": "(已攬收|已下單|攬收成功|快遞員已收件|電子面單已生成)"
+    }
+  ],
+  "status_labels": {
+    "0": "已攬收",
+    "1": "運輸中",
+    "2": "派送中",
+    "3": "待取件",
+    "4": "已簽收"
+  }
+}

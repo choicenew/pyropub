@@ -1,0 +1,18 @@
+{
+  "id": "navigation",
+  "category": "utility",
+  "manifest_name": "VehereGo Turn-by-Turn Navigation Status Signal Manifest",
+  "max_stage": 4,
+  "ongoing_stages": [1, 2, 3],
+  "supported_locales": ["zh-Hans", "zh-Hant", "en", "ja", "ko", "ru", "pt", "pt-BR"],
+  "locales": {
+    "zh-Hans": "status_signal_navigation_zh-Hans.json",
+    "zh-Hant": "status_signal_navigation_zh-Hant.json",
+    "en": "status_signal_navigation_en.json",
+    "ja": "status_signal_navigation_ja.json",
+    "ko": "status_signal_navigation_ko.json",
+    "ru": "status_signal_navigation_ru.json",
+    "pt": "status_signal_navigation_pt.json",
+    "pt-BR": "status_signal_navigation_pt-BR.json"
+  }
+}

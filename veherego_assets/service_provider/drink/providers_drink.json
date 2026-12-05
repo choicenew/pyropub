@@ -1,0 +1,327 @@
+{
+  "type": "service_provider",
+  "domain": "drink",
+  "service_providers": {
+    "starbucks": {
+      "provider_id": "starbucks",
+      "name": "星巴克",
+      "category": "drink",
+      "package_name": "com.starbucks.cn",
+      "package_hints": [
+        "com.starbucks.cn"
+      ],
+      "schemes": [
+        "starbucks://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wx1a8523c0b1e4c34a&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#006241"
+    },
+    "luckin": {
+      "provider_id": "luckin",
+      "name": "瑞幸咖啡",
+      "category": "drink",
+      "package_name": "com.lucky.luckyclient",
+      "package_hints": [
+        "com.lucky.luckyclient"
+      ],
+      "schemes": [
+        "luckincoffee://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wx2c348cf579062e56&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#002B7F"
+    },
+    "cotti": {
+      "provider_id": "cotti",
+      "name": "库迪咖啡",
+      "category": "drink",
+      "package_name": "com.cotticoffee.app",
+      "package_hints": [
+        "com.cotticoffee.app"
+      ],
+      "schemes": [
+        "cotti://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wx45465a3c5a6117b3&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#D90429"
+    },
+    "heytea": {
+      "provider_id": "heytea",
+      "name": "喜茶",
+      "category": "drink",
+      "package_name": "com.heyteago",
+      "package_hints": [
+        "com.heyteago",
+        "com.tencent.mm"
+      ],
+      "schemes": [
+        "heytea://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wxd930ea5d5a258f4f&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#111827"
+    },
+    "chagee": {
+      "provider_id": "chagee",
+      "name": "霸王茶姬",
+      "category": "drink",
+      "package_name": "com.chagee.retail",
+      "package_hints": [
+        "com.chagee.retail",
+        "com.tencent.mm"
+      ],
+      "schemes": [
+        "chagee://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wx397c8cf435165416&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#991B1B"
+    },
+    "chapanda": {
+      "provider_id": "chapanda",
+      "name": "茶百道",
+      "category": "drink",
+      "package_name": "com.chapanda.app",
+      "package_hints": [
+        "com.chapanda.app",
+        "com.tencent.mm"
+      ],
+      "schemes": [
+        "chapanda://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wxe2b89ad21e5f8f8b&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#0284C7"
+    },
+    "mixue": {
+      "provider_id": "mixue",
+      "name": "蜜雪冰城",
+      "category": "drink",
+      "package_name": "com.mixue.bingcheng",
+      "package_hints": [
+        "com.mixue.bingcheng",
+        "com.tencent.mm"
+      ],
+      "schemes": [
+        "mixue://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wxb4d4b3df3ba058df&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#DC2626"
+    },
+    "goodme": {
+      "provider_id": "goodme",
+      "name": "古茗",
+      "category": "drink",
+      "package_name": "com.goodme.app",
+      "package_hints": [
+        "com.goodme.app",
+        "com.tencent.mm"
+      ],
+      "schemes": [
+        "goodme://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wx38827fa1aaecb164&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#0D9488"
+    },
+    "coco": {
+      "provider_id": "coco",
+      "name": "CoCo都可",
+      "category": "drink",
+      "package_name": "com.coco.app",
+      "package_hints": [
+        "com.coco.app",
+        "com.tencent.mm"
+      ],
+      "schemes": [
+        "coco://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wx833772fe18cf324c&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#EA580C"
+    },
+    "yidiandian": {
+      "provider_id": "yidiandian",
+      "name": "一点点",
+      "category": "drink",
+      "package_name": "com.yidiandian.app",
+      "package_hints": [
+        "com.yidiandian.app",
+        "com.tencent.mm"
+      ],
+      "schemes": [
+        "yidiandian://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wxa5862d5a13346d02&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#059669"
+    },
+    "naixue": {
+      "provider_id": "naixue",
+      "name": "奈雪的茶",
+      "category": "drink",
+      "package_name": "com.naixue.app",
+      "package_hints": [
+        "com.naixue.app",
+        "com.tencent.mm"
+      ],
+      "schemes": [
+        "naixue://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wxfc2794c483d9cfab&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#65A30D"
+    },
+    "manner": {
+      "provider_id": "manner",
+      "name": "Manner Coffee",
+      "category": "drink",
+      "package_name": "com.manner.app",
+      "package_hints": [
+        "com.manner.app",
+        "com.tencent.mm"
+      ],
+      "schemes": [
+        "manner://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wxd9046a36c642e0fa&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#27272A"
+    },
+    "hushangayi": {
+      "provider_id": "hushangayi",
+      "name": "沪上阿姨",
+      "category": "drink",
+      "package_name": "com.hushangayi.app",
+      "package_hints": [
+        "com.hushangayi.app",
+        "com.tencent.mm"
+      ],
+      "schemes": [
+        "hushangayi://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wx70a4401bb8703112&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#E11D48"
+    },
+    "chayan": {
+      "provider_id": "chayan",
+      "name": "茶颜悦色",
+      "category": "drink",
+      "package_name": "com.chayan.app",
+      "package_hints": [
+        "com.chayan.app",
+        "com.tencent.mm"
+      ],
+      "schemes": [
+        "chayan://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wx2bca6bb5cb5ea476&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#BE123C"
+    },
+    "tims": {
+      "provider_id": "tims",
+      "name": "Tims天好咖啡",
+      "category": "drink",
+      "package_name": "com.timhortons.china",
+      "package_hints": [
+        "com.timhortons.china",
+        "com.tencent.mm"
+      ],
+      "schemes": [
+        "tims://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wx47cb1929314781ca&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#B91C1C"
+    },
+    "linlee": {
+      "provider_id": "linlee",
+      "name": "LINLEE 林里",
+      "category": "drink",
+      "package_name": "com.linlee.app",
+      "package_hints": [
+        "com.linlee.app",
+        "com.tencent.mm"
+      ],
+      "schemes": [
+        "linlee://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wx27eb5bcf943cf67e&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#84CC16"
+    },
+    "noyetea": {
+      "provider_id": "noyetea",
+      "name": "爷爷不泡茶",
+      "category": "drink",
+      "package_name": "com.noyetea.app",
+      "package_hints": [
+        "com.noyetea.app",
+        "com.tencent.mm"
+      ],
+      "schemes": [
+        "noyetea://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wx98363aa39dc125b2&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#78716C"
+    }
+  }
+}
+

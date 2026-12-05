@@ -1,0 +1,50 @@
+{
+  "type": "status_signal",
+  "domain": "express",
+  "locale": "pt",
+  "max_stage": 4,
+  "ongoing_stages": [0, 1, 2, 3],
+  "package_hints": [
+    "ctt",
+    "dhl",
+    "dpd",
+    "gls",
+    "ups",
+    "fedex"
+  ],
+  "text_triggers": [
+    "encomenda",
+    "objeto",
+    "rastreio",
+    "entrega"
+  ],
+  "signals": [
+    {
+      "stage": 4,
+      "pattern": "(entregue|objeto entregue)"
+    },
+    {
+      "stage": 3,
+      "pattern": "(disponível para levantamento|ponto de recolha|locker)"
+    },
+    {
+      "stage": 2,
+      "pattern": "(em distribuição|em rota de entrega|com o estafeta)"
+    },
+    {
+      "stage": 1,
+      "pattern": "(em trânsito|em transferência)"
+    },
+    {
+      "stage": 0,
+      "pattern": "(objeto aceite|registado)"
+    }
+  ],
+  "status_labels": {
+    "0": "Aceite",
+    "1": "Em trânsito",
+    "2": "Em distribuição",
+    "3": "Pronto para recolha",
+    "4": "Entregue"
+  }
+}

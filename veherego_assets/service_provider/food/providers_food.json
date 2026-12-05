@@ -1,0 +1,330 @@
+{
+  "type": "service_provider",
+  "domain": "food",
+  "service_providers": {
+    "meituan": {
+      "provider_id": "meituan",
+      "name": "美团",
+      "category": "food",
+      "package_name": "com.sankuai.meituan",
+      "package_hints": [
+        "com.sankuai.meituan"
+      ],
+      "schemes": [
+        "imeituan://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wxde40e02d72de4263&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#FFC300"
+    },
+    "eleme": {
+      "provider_id": "eleme",
+      "name": "饿了么",
+      "category": "food",
+      "package_name": "me.ele",
+      "package_hints": [
+        "me.ele"
+      ],
+      "schemes": [
+        "eleme://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wx2c348cf579062e56&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#0091FF"
+    },
+    "mcdonalds": {
+      "provider_id": "mcdonalds",
+      "name": "麦当劳",
+      "category": "food",
+      "package_name": "com.mcdonalds.gma.cn",
+      "package_hints": [
+        "com.mcdonalds.gma.cn"
+      ],
+      "schemes": [
+        "mcdonalds://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wx97f90e54d6fc7e6f&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#DA291C"
+    },
+    "kfc": {
+      "provider_id": "kfc",
+      "name": "肯德基",
+      "category": "food",
+      "package_name": "com.yek.android.kfc.activitys",
+      "package_hints": [
+        "com.yek.android.kfc.activitys"
+      ],
+      "schemes": [
+        "kfccn://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wxe1a4e1505c275990&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#C41230"
+    },
+    "burgerking": {
+      "provider_id": "burgerking",
+      "name": "汉堡王",
+      "category": "food",
+      "package_name": "com.burgerking.china",
+      "package_hints": [
+        "com.burgerking.china"
+      ],
+      "schemes": [
+        "burgerking://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wx68ec4b901a14ebfd&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#D62300"
+    },
+    "pizzahut": {
+      "provider_id": "pizzahut",
+      "name": "必胜客",
+      "category": "food",
+      "package_name": "com.pizzahut.activity",
+      "package_hints": [
+        "com.pizzahut.activity"
+      ],
+      "schemes": [
+        "pizzahut://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wxeb53df5eef37cb5b&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#EE3124"
+    },
+    "dominos": {
+      "provider_id": "dominos",
+      "name": "达美乐比萨",
+      "category": "food",
+      "package_name": "com.dominos.china",
+      "package_hints": [
+        "com.dominos.china"
+      ],
+      "schemes": [
+        "dominos://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wx76150efb94b05537&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#006491"
+    },
+    "tasting": {
+      "provider_id": "tasting",
+      "name": "塔斯汀中国汉堡",
+      "category": "food",
+      "package_name": "com.tastin.client",
+      "package_hints": [
+        "com.tastin.client"
+      ],
+      "schemes": [
+        "tastin://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wx2fc0b38c039dfa42&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#E11D48"
+    },
+    "haidilao": {
+      "provider_id": "haidilao",
+      "name": "海底捞",
+      "category": "food",
+      "package_name": "com.haidilao.hdl",
+      "package_hints": [
+        "com.haidilao.hdl"
+      ],
+      "schemes": [
+        "haidilao://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wx62502c38531d044d&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#DC2626"
+    },
+    "xibei": {
+      "provider_id": "xibei",
+      "name": "西贝莜面村",
+      "category": "food",
+      "package_name": "com.xibei.app",
+      "package_hints": [
+        "com.xibei.app"
+      ],
+      "schemes": [
+        "xibei://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wxa5c490a6e87f8725&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#C2410C"
+    },
+    "laoxiangji": {
+      "provider_id": "laoxiangji",
+      "name": "老乡鸡",
+      "category": "food",
+      "package_name": "com.laoxiangji.app",
+      "package_hints": [
+        "com.laoxiangji.app"
+      ],
+      "schemes": [
+        "laoxiangji://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wx47cb988a7db3005a&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#15803D"
+    },
+    "zhenkongfu": {
+      "provider_id": "zhenkongfu",
+      "name": "真功夫",
+      "category": "food",
+      "package_name": "com.zkf.app",
+      "package_hints": [
+        "com.zkf.app"
+      ],
+      "schemes": [
+        "zhenkongfu://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#D97706"
+    },
+    "wallace": {
+      "provider_id": "wallace",
+      "name": "华莱士",
+      "category": "food",
+      "package_name": "com.cnwallace.app",
+      "package_hints": [
+        "com.cnwallace.app"
+      ],
+      "schemes": [
+        "wallace://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wx2bb76f2537f897f2&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#EF4444"
+    },
+    "holiland": {
+      "provider_id": "holiland",
+      "name": "好利来",
+      "category": "food",
+      "package_name": "com.holiland.client",
+      "package_hints": [
+        "com.holiland.client"
+      ],
+      "schemes": [
+        "holiland://"
+      ],
+      "deep_links": [
+        "weixin://dl/business/?appid=wxa5c83fc6e4ff5d4b&path=pages/index/index"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#BE185D"
+    },
+    "subway": {
+      "provider_id": "subway",
+      "name": "赛百味",
+      "category": "food",
+      "package_name": "com.subway.mobile.app",
+      "package_hints": [
+        "com.subway.mobile.app"
+      ],
+      "schemes": [
+        "subway://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#008C15"
+    },
+    "doordash": {
+      "provider_id": "doordash",
+      "name": "DoorDash",
+      "category": "food",
+      "package_name": "com.dd.doordash",
+      "package_hints": [
+        "com.dd.doordash"
+      ],
+      "schemes": [
+        "doordash://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#FF3008"
+    },
+    "ubereats": {
+      "provider_id": "ubereats",
+      "name": "Uber Eats",
+      "category": "food",
+      "package_name": "com.ubercab.eats",
+      "package_hints": [
+        "com.ubercab.eats"
+      ],
+      "schemes": [
+        "ubereats://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#06C167"
+    },
+    "deliveroo": {
+      "provider_id": "deliveroo",
+      "name": "Deliveroo",
+      "category": "food",
+      "package_name": "com.deliveroo.orderapp",
+      "package_hints": [
+        "com.deliveroo.orderapp"
+      ],
+      "schemes": [
+        "deliveroo://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#00CDBC"
+    },
+    "foodpanda": {
+      "provider_id": "foodpanda",
+      "name": "Foodpanda",
+      "category": "food",
+      "package_name": "com.global.foodpanda.android",
+      "package_hints": [
+        "com.global.foodpanda.android"
+      ],
+      "schemes": [
+        "foodpanda://"
+      ],
+      "supports_live_activity": true,
+      "supports_pickup_code": true,
+      "color": "#D70F64"
+    }
+  }
+}

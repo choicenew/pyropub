@@ -1,0 +1,56 @@
+{
+  "name": "station_clean_rules",
+  "description": "Noise prefixes, trailing carrier noise, floor normalizations and punctuation cleanup rules aligned with StationNormalizer",
+  "noise_prefix_pattern": "^(?:中国|中华人民共和国)?(?:[\\u4e00-\\u9fa5]{2,5}省)?(?:[\\u4e00-\\u9fa5]{2,5}市)?(?:[\\u4e00-\\u9fa5]{2,5}[区县镇乡街道])?",
+  "redundant_prefixes": [
+    "菜鸟驿站",
+    "兔喜生活",
+    "妈妈驿站",
+    "多多驿站",
+    "顺丰速运",
+    "顺丰快递",
+    "京东便民",
+    "京东快递",
+    "中通快递",
+    "中通速递",
+    "圆通速递",
+    "圆通快递",
+    "申通快递",
+    "韵达快递",
+    "极兔速递",
+    "极兔快递",
+    "中国邮政",
+    "EMS",
+    "丰巢快递柜",
+    "丰巢"
+  ],
+  "trailing_noise": [
+    "中通快递",
+    "圆通快递",
+    "圆通速递",
+    "韵达快递",
+    "申通快递",
+    "顺丰速运",
+    "顺丰快递",
+    "极兔速递",
+    "极兔快递",
+    "京东快递",
+    "邮政快递",
+    "快递"
+  ],
+  "keep_carrier_suffix_pattern": "\\d+栋(圆通|中通|韵达|顺丰|丰巢|申通|极兔)$",
+  "punctuation_clean_patterns": {
+    "leading": "^[，,。.、；;!！\\s]+",
+    "trailing": "[，,。.、；;!！\\s]+$",
+    "multi_comma": "[，,]{2,}.*$"
+  },
+  "normalizations": {
+    "一楼": "1楼",
+    "二楼": "2楼",
+    "三楼": "3楼",
+    "四楼": "4楼",
+    "五楼": "5楼",
+    "负一楼": "B1楼",
+    "地下室": "负1层"
+  }
+}
