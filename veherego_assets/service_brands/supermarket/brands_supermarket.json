@@ -1,376 +1,311 @@
-﻿{
-    "brand_aliases":  {
-                          "walmart":  {
-                                          "slug":  "walmart",
-                                          "title":  "沃尔玛",
-                                          "short_name":  "沃尔玛",
-                                          "badge_text":  "沃",
-                                          "category":  "supermarket",
-                                          "sub_category":  "hypermarket",
-                                          "color":  "#0071DC",
-                                          "aliases":  [
-
-                                                      ],
-                                          "keywords":  [
-                                                           "沃尔玛",
-                                                           "Walmart",
-                                                           "walmart"
-                                                       ],
-                                          "package_hints":  [
-                                                                "com.walmart.android"
-                                                            ],
-                                          "icon_url":  null,
-                                          "domain":  null,
-                                          "forces_pickup_scene":  true,
-                                          "special_rules":  {
-                                                                "qr_pattern":  null,
-                                                                "code_patterns":  [
-
-                                                                                  ],
-                                                                "require_qr_code":  false
-                                                            },
-                                          "custom_metadata":  {
-
-                                                              }
-                                      },
-                          "rtmart":  {
-                                         "slug":  "rtmart",
-                                         "title":  "大润发",
-                                         "short_name":  "大润发",
-                                         "badge_text":  "大",
-                                         "category":  "supermarket",
-                                         "sub_category":  "hypermarket",
-                                         "color":  "#DC2626",
-                                         "aliases":  [
-
-                                                     ],
-                                         "keywords":  [
-                                                          "大润发",
-                                                          "大润发优鲜",
-                                                          "rtmart"
-                                                      ],
-                                         "package_hints":  [
-                                                               "com.rtmart.android"
-                                                           ],
-                                         "icon_url":  null,
-                                         "domain":  null,
-                                         "forces_pickup_scene":  true,
-                                         "special_rules":  {
-                                                               "qr_pattern":  null,
-                                                               "code_patterns":  [
-
-                                                                                 ],
-                                                               "require_qr_code":  false
-                                                           },
-                                         "custom_metadata":  {
-
-                                                             }
-                                     },
-                          "dingdong":  {
-                                           "slug":  "dingdong",
-                                           "title":  "叮咚买菜",
-                                           "short_name":  "叮咚买菜",
-                                           "badge_text":  "叮",
-                                           "category":  "supermarket",
-                                           "sub_category":  "fresh",
-                                           "color":  "#16A34A",
-                                           "aliases":  [
-
-                                                       ],
-                                           "keywords":  [
-                                                            "叮咚买菜",
-                                                            "叮咚",
-                                                            "dingdong"
-                                                        ],
-                                           "package_hints":  [
-                                                                 "com.yousan.dingdong"
-                                                             ],
-                                           "icon_url":  null,
-                                           "domain":  null,
-                                           "forces_pickup_scene":  true,
-                                           "special_rules":  {
-                                                                 "qr_pattern":  null,
-                                                                 "code_patterns":  [
-
-                                                                                   ],
-                                                                 "require_qr_code":  false
-                                                             },
-                                           "custom_metadata":  {
-
-                                                               }
-                                       },
-                          "seveneleven":  {
-                                              "slug":  "seveneleven",
-                                              "title":  "7-Eleven",
-                                              "short_name":  "7-Eleven",
-                                              "badge_text":  "7",
-                                              "category":  "supermarket",
-                                              "sub_category":  "hypermarket",
-                                              "color":  "#FF6000",
-                                              "aliases":  [
-
-                                                          ],
-                                              "keywords":  [
-                                                               "7-Eleven",
-                                                               "7-11",
-                                                               "711便利店"
-                                                           ],
-                                              "package_hints":  [
-                                                                    "com.seveneleven.app"
-                                                                ],
-                                              "icon_url":  null,
-                                              "domain":  null,
-                                              "forces_pickup_scene":  true,
-                                              "special_rules":  {
-                                                                    "qr_pattern":  null,
-                                                                    "code_patterns":  [
-
-                                                                                      ],
-                                                                    "require_qr_code":  false
-                                                                },
-                                              "custom_metadata":  {
-
-                                                                  }
-                                          },
-                          "pupu":  {
-                                       "slug":  "pupu",
-                                       "title":  "朴朴超市",
-                                       "short_name":  "朴朴超市",
-                                       "badge_text":  "朴",
-                                       "category":  "supermarket",
-                                       "sub_category":  "hypermarket",
-                                       "color":  "#10B981",
-                                       "aliases":  [
-
-                                                   ],
-                                       "keywords":  [
-                                                        "朴朴",
-                                                        "朴朴超市",
-                                                        "pupu"
-                                                    ],
-                                       "package_hints":  [
-                                                             "com.pupu.mall"
-                                                         ],
-                                       "icon_url":  null,
-                                       "domain":  null,
-                                       "forces_pickup_scene":  true,
-                                       "special_rules":  {
-                                                             "qr_pattern":  null,
-                                                             "code_patterns":  [
-
-                                                                               ],
-                                                             "require_qr_code":  false
-                                                         },
-                                       "custom_metadata":  {
-
-                                                           }
-                                   },
-                          "familymart":  {
-                                             "slug":  "familymart",
-                                             "title":  "全家 FamilyMart",
-                                             "short_name":  "全家 FamilyMart",
-                                             "badge_text":  "全",
-                                             "category":  "supermarket",
-                                             "sub_category":  "convenience",
-                                             "color":  "#00854A",
-                                             "aliases":  [
-
-                                                         ],
-                                             "keywords":  [
-                                                              "全家",
-                                                              "FamilyMart",
-                                                              "全家便利店"
-                                                          ],
-                                             "package_hints":  [
-                                                                   "com.familymart.app"
-                                                               ],
-                                             "icon_url":  null,
-                                             "domain":  null,
-                                             "forces_pickup_scene":  true,
-                                             "special_rules":  {
-                                                                   "qr_pattern":  null,
-                                                                   "code_patterns":  [
-
-                                                                                     ],
-                                                                   "require_qr_code":  false
-                                                               },
-                                             "custom_metadata":  {
-
-                                                                 }
-                                         },
-                          "yonghui":  {
-                                          "slug":  "yonghui",
-                                          "title":  "永辉超市",
-                                          "short_name":  "永辉超市",
-                                          "badge_text":  "永",
-                                          "category":  "supermarket",
-                                          "sub_category":  "hypermarket",
-                                          "color":  "#EF4444",
-                                          "aliases":  [
-
-                                                      ],
-                                          "keywords":  [
-                                                           "永辉",
-                                                           "永辉超市",
-                                                           "永辉生活",
-                                                           "yonghui"
-                                                       ],
-                                          "package_hints":  [
-                                                                "com.yonghui.active"
-                                                            ],
-                                          "icon_url":  null,
-                                          "domain":  null,
-                                          "forces_pickup_scene":  true,
-                                          "special_rules":  {
-                                                                "qr_pattern":  null,
-                                                                "code_patterns":  [
-
-                                                                                  ],
-                                                                "require_qr_code":  false
-                                                            },
-                                          "custom_metadata":  {
-
-                                                              },
-                                          "pickup_schemes":  [
-                                                                 "sfexpress://",
-                                                                 "sf-express://"
-                                                             ]
-                                      },
-                          "hema":  {
-                                       "slug":  "hema",
-                                       "title":  "盒马鲜生",
-                                       "short_name":  "盒马鲜生",
-                                       "badge_text":  "盒",
-                                       "category":  "supermarket",
-                                       "sub_category":  "hypermarket",
-                                       "color":  "#0284C7",
-                                       "aliases":  [
-
-                                                   ],
-                                       "keywords":  [
-                                                        "盒马",
-                                                        "盒马鲜生",
-                                                        "盒马邻里",
-                                                        "hema"
-                                                    ],
-                                       "package_hints":  [
-                                                             "com.alibaba.wireless.resell"
-                                                         ],
-                                       "icon_url":  null,
-                                       "domain":  null,
-                                       "forces_pickup_scene":  true,
-                                       "special_rules":  {
-                                                             "qr_pattern":  null,
-                                                             "code_patterns":  [
-
-                                                                               ],
-                                                             "require_qr_code":  false
-                                                         },
-                                       "custom_metadata":  {
-
-                                                           }
-                                   },
-                          "xiaoxiang":  {
-                                            "slug":  "xiaoxiang",
-                                            "title":  "小象超市 / 美团买菜",
-                                            "short_name":  "小象超市 / 美团买菜",
-                                            "badge_text":  "小",
-                                            "category":  "supermarket",
-                                            "sub_category":  "fresh",
-                                            "color":  "#F59E0B",
-                                            "aliases":  [
-
-                                                        ],
-                                            "keywords":  [
-                                                             "小象超市",
-                                                             "美团买菜",
-                                                             "xiaoxiang"
-                                                         ],
-                                            "package_hints":  [
-                                                                  "com.sankuai.meituan"
-                                                              ],
-                                            "icon_url":  null,
-                                            "domain":  null,
-                                            "forces_pickup_scene":  true,
-                                            "special_rules":  {
-                                                                  "qr_pattern":  null,
-                                                                  "code_patterns":  [
-
-                                                                                    ],
-                                                                  "require_qr_code":  false
-                                                              },
-                                            "custom_metadata":  {
-
-                                                                }
-                                        },
-                          "lawson":  {
-                                         "slug":  "lawson",
-                                         "title":  "罗森 Lawson",
-                                         "short_name":  "罗森 Lawson",
-                                         "badge_text":  "罗",
-                                         "category":  "supermarket",
-                                         "sub_category":  "convenience",
-                                         "color":  "#005BA6",
-                                         "aliases":  [
-
-                                                     ],
-                                         "keywords":  [
-                                                          "罗森",
-                                                          "Lawson",
-                                                          "罗森便利店"
-                                                      ],
-                                         "package_hints":  [
-                                                               "com.lawson.app"
-                                                           ],
-                                         "icon_url":  null,
-                                         "domain":  null,
-                                         "forces_pickup_scene":  true,
-                                         "special_rules":  {
-                                                               "qr_pattern":  null,
-                                                               "code_patterns":  [
-
-                                                                                 ],
-                                                               "require_qr_code":  false
-                                                           },
-                                         "custom_metadata":  {
-
-                                                             }
-                                     },
-                          "samsclub":  {
-                                           "slug":  "samsclub",
-                                           "title":  "山姆会员商店",
-                                           "short_name":  "山姆会员商店",
-                                           "badge_text":  "山",
-                                           "category":  "supermarket",
-                                           "sub_category":  "hypermarket",
-                                           "color":  "#00629B",
-                                           "aliases":  [
-
-                                                       ],
-                                           "keywords":  [
-                                                            "山姆",
-                                                            "山姆会员商店",
-                                                            "Sam\u0027s Club",
-                                                            "samsclub"
-                                                        ],
-                                           "package_hints":  [
-                                                                 "com.walmart.sams"
-                                                             ],
-                                           "icon_url":  null,
-                                           "domain":  null,
-                                           "forces_pickup_scene":  true,
-                                           "special_rules":  {
-                                                                 "qr_pattern":  null,
-                                                                 "code_patterns":  [
-
-                                                                                   ],
-                                                                 "require_qr_code":  false
-                                                             },
-                                           "custom_metadata":  {
-
-                                                               }
-                                       }
-                      },
-    "category":  "supermarket",
-    "type":  "brand"
+{
+  "brand_aliases": {
+    "walmart": {
+      "slug": "walmart",
+      "short_name": "沃尔玛",
+      "badge_text": "沃",
+      "category": "supermarket",
+      "sub_category": "hypermarket",
+      "color": "#0071DC",
+      "aliases": [],
+      "keywords": [
+        "沃尔玛",
+        "Walmart",
+        "walmart"
+      ],
+      "package_hints": [
+        "com.walmart.android"
+      ],
+      "icon_url": null,
+      "domain": null,
+      "forces_pickup_scene": true,
+      "special_rules": {
+        "qr_pattern": null,
+        "code_patterns": [],
+        "require_qr_code": false
+      },
+      "custom_metadata": {},
+      "name": "沃尔玛"
+    },
+    "rtmart": {
+      "slug": "rtmart",
+      "short_name": "大润发",
+      "badge_text": "大",
+      "category": "supermarket",
+      "sub_category": "hypermarket",
+      "color": "#DC2626",
+      "aliases": [],
+      "keywords": [
+        "大润发",
+        "大润发优鲜",
+        "rtmart"
+      ],
+      "package_hints": [
+        "com.rtmart.android"
+      ],
+      "icon_url": null,
+      "domain": null,
+      "forces_pickup_scene": true,
+      "special_rules": {
+        "qr_pattern": null,
+        "code_patterns": [],
+        "require_qr_code": false
+      },
+      "custom_metadata": {},
+      "name": "大润发"
+    },
+    "dingdong": {
+      "slug": "dingdong",
+      "short_name": "叮咚买菜",
+      "badge_text": "叮",
+      "category": "supermarket",
+      "sub_category": "fresh",
+      "color": "#16A34A",
+      "aliases": [],
+      "keywords": [
+        "叮咚买菜",
+        "叮咚",
+        "dingdong"
+      ],
+      "package_hints": [
+        "com.yousan.dingdong"
+      ],
+      "icon_url": null,
+      "domain": null,
+      "forces_pickup_scene": true,
+      "special_rules": {
+        "qr_pattern": null,
+        "code_patterns": [],
+        "require_qr_code": false
+      },
+      "custom_metadata": {},
+      "name": "叮咚买菜"
+    },
+    "seveneleven": {
+      "slug": "seveneleven",
+      "short_name": "7-Eleven",
+      "badge_text": "7",
+      "category": "supermarket",
+      "sub_category": "hypermarket",
+      "color": "#FF6000",
+      "aliases": [],
+      "keywords": [
+        "7-Eleven",
+        "7-11",
+        "711便利店"
+      ],
+      "package_hints": [
+        "com.seveneleven.app"
+      ],
+      "icon_url": null,
+      "domain": null,
+      "forces_pickup_scene": true,
+      "special_rules": {
+        "qr_pattern": null,
+        "code_patterns": [],
+        "require_qr_code": false
+      },
+      "custom_metadata": {},
+      "name": "7-Eleven"
+    },
+    "pupu": {
+      "slug": "pupu",
+      "short_name": "朴朴超市",
+      "badge_text": "朴",
+      "category": "supermarket",
+      "sub_category": "hypermarket",
+      "color": "#10B981",
+      "aliases": [],
+      "keywords": [
+        "朴朴",
+        "朴朴超市",
+        "pupu"
+      ],
+      "package_hints": [
+        "com.pupu.mall"
+      ],
+      "icon_url": null,
+      "domain": null,
+      "forces_pickup_scene": true,
+      "special_rules": {
+        "qr_pattern": null,
+        "code_patterns": [],
+        "require_qr_code": false
+      },
+      "custom_metadata": {},
+      "name": "朴朴超市"
+    },
+    "familymart": {
+      "slug": "familymart",
+      "short_name": "全家 FamilyMart",
+      "badge_text": "全",
+      "category": "supermarket",
+      "sub_category": "convenience",
+      "color": "#00854A",
+      "aliases": [],
+      "keywords": [
+        "全家",
+        "FamilyMart",
+        "全家便利店"
+      ],
+      "package_hints": [
+        "com.familymart.app"
+      ],
+      "icon_url": null,
+      "domain": null,
+      "forces_pickup_scene": true,
+      "special_rules": {
+        "qr_pattern": null,
+        "code_patterns": [],
+        "require_qr_code": false
+      },
+      "custom_metadata": {},
+      "name": "全家 FamilyMart"
+    },
+    "yonghui": {
+      "slug": "yonghui",
+      "short_name": "永辉超市",
+      "badge_text": "永",
+      "category": "supermarket",
+      "sub_category": "hypermarket",
+      "color": "#EF4444",
+      "aliases": [],
+      "keywords": [
+        "永辉",
+        "永辉超市",
+        "永辉生活",
+        "yonghui"
+      ],
+      "package_hints": [
+        "com.yonghui.active"
+      ],
+      "icon_url": null,
+      "domain": null,
+      "forces_pickup_scene": true,
+      "special_rules": {
+        "qr_pattern": null,
+        "code_patterns": [],
+        "require_qr_code": false
+      },
+      "custom_metadata": {},
+      "pickup_schemes": [
+        "sfexpress://",
+        "sf-express://"
+      ],
+      "name": "永辉超市"
+    },
+    "hema": {
+      "slug": "hema",
+      "short_name": "盒马鲜生",
+      "badge_text": "盒",
+      "category": "supermarket",
+      "sub_category": "hypermarket",
+      "color": "#0284C7",
+      "aliases": [],
+      "keywords": [
+        "盒马",
+        "盒马鲜生",
+        "盒马邻里",
+        "hema"
+      ],
+      "package_hints": [
+        "com.alibaba.wireless.resell"
+      ],
+      "icon_url": null,
+      "domain": null,
+      "forces_pickup_scene": true,
+      "special_rules": {
+        "qr_pattern": null,
+        "code_patterns": [],
+        "require_qr_code": false
+      },
+      "custom_metadata": {},
+      "name": "盒马鲜生"
+    },
+    "xiaoxiang": {
+      "slug": "xiaoxiang",
+      "short_name": "小象超市 / 美团买菜",
+      "badge_text": "小",
+      "category": "supermarket",
+      "sub_category": "fresh",
+      "color": "#F59E0B",
+      "aliases": [],
+      "keywords": [
+        "小象超市",
+        "美团买菜",
+        "xiaoxiang"
+      ],
+      "package_hints": [
+        "com.sankuai.meituan"
+      ],
+      "icon_url": null,
+      "domain": null,
+      "forces_pickup_scene": true,
+      "special_rules": {
+        "qr_pattern": null,
+        "code_patterns": [],
+        "require_qr_code": false
+      },
+      "custom_metadata": {},
+      "name": "小象超市 / 美团买菜"
+    },
+    "lawson": {
+      "slug": "lawson",
+      "short_name": "罗森 Lawson",
+      "badge_text": "罗",
+      "category": "supermarket",
+      "sub_category": "convenience",
+      "color": "#005BA6",
+      "aliases": [],
+      "keywords": [
+        "罗森",
+        "Lawson",
+        "罗森便利店"
+      ],
+      "package_hints": [
+        "com.lawson.app"
+      ],
+      "icon_url": null,
+      "domain": null,
+      "forces_pickup_scene": true,
+      "special_rules": {
+        "qr_pattern": null,
+        "code_patterns": [],
+        "require_qr_code": false
+      },
+      "custom_metadata": {},
+      "name": "罗森 Lawson"
+    },
+    "samsclub": {
+      "slug": "samsclub",
+      "short_name": "山姆会员商店",
+      "badge_text": "山",
+      "category": "supermarket",
+      "sub_category": "hypermarket",
+      "color": "#00629B",
+      "aliases": [],
+      "keywords": [
+        "山姆",
+        "山姆会员商店",
+        "Sam's Club",
+        "samsclub"
+      ],
+      "package_hints": [
+        "com.walmart.sams"
+      ],
+      "icon_url": null,
+      "domain": null,
+      "forces_pickup_scene": true,
+      "special_rules": {
+        "qr_pattern": null,
+        "code_patterns": [],
+        "require_qr_code": false
+      },
+      "custom_metadata": {},
+      "name": "山姆会员商店"
+    }
+  },
+  "category": "supermarket",
+  "type": "service_brands",
+  "version": 1
 }
