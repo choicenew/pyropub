@@ -744,6 +744,10 @@ def main():
             except Exception as e:
                 print(f"  读取持久化缓存 {file_name} 警告: {e}")
 
+    # 防止 繁體中文 (香港) 出现 alibaba: "zh" 与 简体中文 碰撞
+    if "繁體中文 (香港)" in value_map and value_map["繁體中文 (香港)"].get("alibaba") == "zh":
+        value_map["繁體中文 (香港)"]["alibaba"] = "zh-HK"
+
     # 4. 生成标准 JSON 文件并导出至多个路径
     print(f"💾 [Step 4] 导出标准 supported_languages.json...")
     def sort_key(val_name):
