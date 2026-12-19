@@ -12,8 +12,6 @@ workspace:
   - packages/ai/pyro_ai_agent_ports
   - packages/ai/pyro_ai_cache
   - packages/ai/pyro_ai_dispatcher
-  - packages/ai/pyro_ai_driver_cloud
-  - packages/ai/pyro_ai_driver_cloud_ui
   - packages/ai/pyro_ai_driver_edge
   - packages/ai/pyro_ai_hub
   - packages/ai/pyro_ai_policy
@@ -23,14 +21,9 @@ workspace:
   - packages/ai/pyro_ai_visualization
   - packages/ai/pyro_comic_overlay_engine
   - packages/ai/pyro_comic_overlay_ui
-  - packages/ai/pyro_edge_ai
   - packages/ai/pyro_edge_ai_detect
   - packages/ai/pyro_edge_ai_infra
   - packages/ai/pyro_edge_ai_infra_ui
-  - packages/ai/pyro_edge_ai_ocr
-  - packages/ai/pyro_edge_ai_orchestrator
-  - packages/ai/pyro_edge_ai_orchestrator_ui
-  - packages/ai/pyro_edge_ai_translate
 
   - packages/algorithms/pyro_algorithm_ad_insertion
   - packages/algorithms/pyro_algorithm_behavior
@@ -66,17 +59,16 @@ workspace:
   - packages/config/pyro_shadow_identity
   - packages/config/pyro_theme
   - packages/config/pyro_theme_ui
-  - packages/core/pyro_api_translate
-  - packages/core/pyro_atmosphere
+  - packages/translation/pyro_api_translate
   - packages/core/pyro_cloudflare_proxy
   - packages/core/pyro_database
   - packages/core/pyro_fetch_protocol
   - packages/core/pyro_hetu_script_engine
   - packages/core/pyro_metadata_service
   - packages/core/pyro_platform_http_adapter
-  - packages/core/pyro_translation_cache
-  - packages/core/pyro_translation_policy
-  - packages/core/pyro_web_translator
+  - packages/translation/pyro_translation_cache
+  - packages/translation/pyro_translation_policy
+  - packages/translation/pyro_web_translator
   - packages/tts/pyro_tts
   - packages/tts/pyro_tts_adaptive_pacer
   - packages/tts/pyro_tts_ui
@@ -117,14 +109,9 @@ workspace:
   - packages/source/pyro_source_rss
   - packages/source/pyro_source_ui
   - packages/source/pyro_source_zlibrary
-  - packages/sync/pyro_crowdsourcing_arbiter
-  - packages/sync/pyro_sync_cloudflare
-  - packages/sync/pyro_sync_database
+  - packages/crowdsourcing/pyro_crowdsourcing_arbiter
   - packages/sync/pyro_sync_hub
-  - packages/sync/pyro_sync_koreader
   - packages/sync/pyro_sync_protocol
-  - packages/sync/pyro_sync_supabase
-  - packages/sync/pyro_sync_suwayomi
   - packages/sync/pyro_sync_syncitron
   - packages/stats/pyro_stats_protocol
   - packages/stats/pyro_stats_hub
@@ -147,18 +134,13 @@ workspace:
   - packages/sync/pyro_sync_ui
   - packages/core/pyro_citation_parser
   - packages/viewers/pyro_manga_edge_tint
-  - packages/tools/pyro_reading_list_protocol
-  - packages/tools/pyro_reading_list_hub
-  - packages/tools/pyro_reading_list_ui
-  - packages/tools/pyro_reading_rest_reminder
+  - packages/reading_list/pyro_reading_list_protocol
+  - packages/reading_list/pyro_reading_list_hub
+  - packages/reading_list/pyro_reading_list_ui
   - packages/tracker/pyro_tracker_hub
   - packages/telemetry/pyro_analytics_firebase
   - packages/telemetry/pyro_analytics_telemetry
   - packages/notes/pyro_annotation
-  - packages/tools/pyro_dictionary
-  - packages/tools/pyro_flashcard
-  - packages/tools/pyro_pomodoro
-  - packages/tools/pyro_shelf
   - packages/viewers/pyro_viewer_epub
   - packages/viewers/pyro_viewer_hub
   - packages/viewers/pyro_viewer_manga
