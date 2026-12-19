@@ -355,3 +355,40 @@ jobs:
           name: pyromagma-ios-unsigned-${{ github.event.inputs.build_mode || 'release' }}
           path: pyro_magma/release_assets/*.ipa
           retention-days: 14
+
+  publish_release:
+    name: Publish Multi-Platform Release
+    needs: [build_linux, build_windows, build_ios]
+    if: always() && (needs.build_linux.result == 'success' || needs.build_windows.result == 'success' || needs.build_ios.result == 'success')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout pyropub
+        uses: actions/checkout@v4
+
+      - name: Download All Built Artifacts
+        uses: actions/download-artifact@v4
+        with:
+          path: release_assets
+          merge-multiple: true
+
+      - name: List Release Assets
+        run: ls -la release_assets
+
+      - name: Publish to GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: "pyromagma-multiplatform-v1.0.0.${{ github.run_number }}"
+          name: "PyroMagma Multi-Platform v1.0.0.${{ github.run_number }} (${{ github.event.inputs.build_mode || 'release' }})"
+          body: |
+            Automated multi-platform build for PyroMagma.
+            - **Mode**: `${{ github.event.inputs.build_mode || 'release' }}`
+            - **Linux**: `${{ needs.build_linux.result }}`
+            - **Windows**: `${{ needs.build_windows.result }}`
+            - **iOS (unsigned)**: `${{ needs.build_ios.result }}`
+          files: release_assets/*
+          make_latest: "false"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
