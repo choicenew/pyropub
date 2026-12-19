@@ -336,11 +336,18 @@ jobs:
         run: |
           MODE="${{ github.event.inputs.build_mode }}"
           MODE="${MODE:-release}"
-          if [ ! -f ios/Podfile ]; then
-            flutter build ios --config-only "--${MODE}" --no-codesign || true
+          flutter build ios --config-only "--${MODE}" --no-codesign || true
+          # 1. 确保 Podfile 明确声明 platform :ios, '15.1'
+          if [ -f ios/Podfile ]; then
+            python3 -c "import re;p='ios/Podfile';t=open(p).read();t=re.sub(r'^#?\s*platform\s*:ios.*$', \"platform :ios, '15.1'\", t, flags=re.M);t=t.replace(\"target 'Runner' do\",\"target 'Runner' do\n  pod 'onnxruntime-c', :path => ENV['ORT_C_LOCAL_POD_PATH'] if ENV['ORT_C_LOCAL_POD_PATH']\",1) if 'ORT_C_LOCAL_POD_PATH' not in t else t;open(p,'w').write(t)"
           fi
-          if [ -f ios/Podfile ] && ! grep -q "ORT_C_LOCAL_POD_PATH" ios/Podfile; then
-            python3 -c "p='ios/Podfile';t=open(p).read();t=t.replace(\"# platform :ios, '13.0'\",\"platform :ios, '15.1'\");t=t.replace(\"target 'Runner' do\",\"target 'Runner' do\n  pod 'onnxruntime-c', :path => ENV['ORT_C_LOCAL_POD_PATH'] if ENV['ORT_C_LOCAL_POD_PATH']\",1);open(p,'w').write(t)"
+          # 2. 将 onnxruntime_v2.podspec 中的 onnxruntime-objc 替换为本地 NuGet onnxruntime.xcframework，彻底绕开 download.onnxruntime.ai
+          PODSPEC="ios/.symlinks/plugins/onnxruntime_v2/ios/onnxruntime_v2.podspec"
+          if [ -f "$PODSPEC" ] && [ -d "$ORT_C_LOCAL_POD_PATH/onnxruntime.xcframework" ]; then
+            rm -rf "ios/.symlinks/plugins/onnxruntime_v2/ios/onnxruntime.xcframework"
+            cp -R "$ORT_C_LOCAL_POD_PATH/onnxruntime.xcframework" "ios/.symlinks/plugins/onnxruntime_v2/ios/"
+            python3 -c "import re;p='$PODSPEC';t=open(p).read();t=re.sub(r\"s\.dependency\s+['\"]onnxruntime-(?:c|objc)['\"].*\", \"s.vendored_frameworks = 'onnxruntime.xcframework'\", t);open(p,'w').write(t)"
+            echo "Patched $PODSPEC to use local NuGet onnxruntime.xcframework"
           fi
           flutter build ios "--${MODE}" --no-codesign --no-tree-shake-icons \
             --build-name="${{ env.APP_VERSION }}" \
