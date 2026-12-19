@@ -337,9 +337,7 @@ jobs:
           MODE="${{ github.event.inputs.build_mode }}"
           MODE="${MODE:-release}"
           if [ -f ios/Podfile ] && ! grep -q "ORT_C_LOCAL_POD_PATH" ios/Podfile; then
-            sed -i '' "/target 'Runner' do/a\\
-  pod 'onnxruntime-c', :path => ENV['ORT_C_LOCAL_POD_PATH'] if ENV['ORT_C_LOCAL_POD_PATH']
-" ios/Podfile
+            python3 -c "p='ios/Podfile';t=open(p).read();open(p,'w').write(t.replace(\"target 'Runner' do\", \"target 'Runner' do\n  pod 'onnxruntime-c', :path => ENV['ORT_C_LOCAL_POD_PATH'] if ENV['ORT_C_LOCAL_POD_PATH']\", 1))"
           fi
           flutter build ios "--${MODE}" --no-codesign --no-tree-shake-icons \
             --build-name="${{ env.APP_VERSION }}" \
