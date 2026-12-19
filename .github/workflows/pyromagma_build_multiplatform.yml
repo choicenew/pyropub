@@ -314,7 +314,7 @@ jobs:
 
       - name: Setup Local onnxruntime-c Pod from NuGet (Workaround for microsoft/onnxruntime#34408)
         run: |
-          ORT_IOS_VER=$(curl -sL https://raw.githubusercontent.com/haygcao/onnxruntime_flutter_1_22_0/auto-sync/ios/onnxruntime_v2.podspec \
+          ORT_IOS_VER=$(curl -sL https://raw.githubusercontent.com/haygcao/onnxruntime_flutter/auto-sync/ios/onnxruntime_v2.podspec \
             | sed -nE "s/.*dependency 'onnxruntime-objc', '([^']+)'.*/\1/p" | head -n 1)
           ORT_IOS_VER="${ORT_IOS_VER:-1.30.0}"
           echo "Resolved onnxruntime-c version dynamically: $ORT_IOS_VER"
