@@ -312,11 +312,31 @@ jobs:
         run: |
           flutter pub get
 
+      - name: Setup Local onnxruntime-c Pod from NuGet (Workaround for microsoft/onnxruntime#34408)
+        run: |
+          mkdir -p /tmp/ort
+          curl -fL -o /tmp/ort/ort.nupkg https://api.nuget.org/v3-flatcontainer/microsoft.ml.onnxruntime/1.30.0/microsoft.ml.onnxruntime.1.30.0.nupkg
+          unzip -qo /tmp/ort/ort.nupkg runtimes/ios/native/onnxruntime.xcframework.zip LICENSE -d /tmp/ort
+          unzip -qo /tmp/ort/runtimes/ios/native/onnxruntime.xcframework.zip -d /tmp/ort
+          P="$HOME/.ort-local/onnxruntime-c"
+          mkdir -p "$P/Headers"
+          cp -R /tmp/ort/onnxruntime.xcframework /tmp/ort/LICENSE "$P/"
+          cp /tmp/ort/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/*.h "$P/Headers/"
+          curl -sL https://cdn.cocoapods.org/Specs/3/a/a/onnxruntime-c/1.30.0/onnxruntime-c.podspec.json \
+            | python3 -c "import sys,json;d=json.load(sys.stdin);d['source']={'http':'file:///dev/null'};print(json.dumps(d,indent=2))" \
+            > "$P/onnxruntime-c.podspec.json"
+          echo "ORT_C_LOCAL_POD_PATH=$P" >> "$GITHUB_ENV"
+
       - name: Build iOS (no-codesign)
         working-directory: ./pyro_magma
         run: |
           MODE="${{ github.event.inputs.build_mode }}"
           MODE="${MODE:-release}"
+          if [ -f ios/Podfile ] && ! grep -q "ORT_C_LOCAL_POD_PATH" ios/Podfile; then
+            sed -i '' "/target 'Runner' do/a\\
+  pod 'onnxruntime-c', :path => ENV['ORT_C_LOCAL_POD_PATH'] if ENV['ORT_C_LOCAL_POD_PATH']
+" ios/Podfile
+          fi
           flutter build ios "--${MODE}" --no-codesign --no-tree-shake-icons \
             --build-name="${{ env.APP_VERSION }}" \
             --build-number="${{ env.APP_BUILD_NUMBER }}"
