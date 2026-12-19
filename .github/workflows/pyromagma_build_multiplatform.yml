@@ -314,15 +314,19 @@ jobs:
 
       - name: Setup Local onnxruntime-c Pod from NuGet (Workaround for microsoft/onnxruntime#34408)
         run: |
+          ORT_IOS_VER=$(curl -sL https://raw.githubusercontent.com/haygcao/onnxruntime_flutter_1_22_0/auto-sync/ios/onnxruntime_v2.podspec \
+            | sed -nE "s/.*dependency 'onnxruntime-objc', '([^']+)'.*/\1/p" | head -n 1)
+          ORT_IOS_VER="${ORT_IOS_VER:-1.30.0}"
+          echo "Resolved onnxruntime-c version dynamically: $ORT_IOS_VER"
           mkdir -p /tmp/ort
-          curl -fL -o /tmp/ort/ort.nupkg https://api.nuget.org/v3-flatcontainer/microsoft.ml.onnxruntime/1.30.0/microsoft.ml.onnxruntime.1.30.0.nupkg
+          curl -fL -o /tmp/ort/ort.nupkg "https://api.nuget.org/v3-flatcontainer/microsoft.ml.onnxruntime/${ORT_IOS_VER}/microsoft.ml.onnxruntime.${ORT_IOS_VER}.nupkg"
           unzip -qo /tmp/ort/ort.nupkg runtimes/ios/native/onnxruntime.xcframework.zip LICENSE -d /tmp/ort
           unzip -qo /tmp/ort/runtimes/ios/native/onnxruntime.xcframework.zip -d /tmp/ort
           P="$HOME/.ort-local/onnxruntime-c"
           mkdir -p "$P/Headers"
           cp -R /tmp/ort/onnxruntime.xcframework /tmp/ort/LICENSE "$P/"
           cp /tmp/ort/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/*.h "$P/Headers/"
-          curl -sL https://cdn.cocoapods.org/Specs/3/a/a/onnxruntime-c/1.30.0/onnxruntime-c.podspec.json \
+          curl -sL "https://cdn.cocoapods.org/Specs/3/a/a/onnxruntime-c/${ORT_IOS_VER}/onnxruntime-c.podspec.json" \
             | python3 -c "import sys,json;d=json.load(sys.stdin);d['source']={'http':'file:///dev/null'};print(json.dumps(d,indent=2))" \
             > "$P/onnxruntime-c.podspec.json"
           echo "ORT_C_LOCAL_POD_PATH=$P" >> "$GITHUB_ENV"
