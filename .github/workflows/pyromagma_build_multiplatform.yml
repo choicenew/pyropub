@@ -1,0 +1,295 @@
+name: "[PyroMagma] Multi-Platform Build (iOS / Windows / Linux)"
+
+on:
+  workflow_dispatch:
+    inputs:
+      platforms:
+        description: 'Target platforms (all, ios, windows, linux)'
+        type: choice
+        required: false
+        default: all
+        options:
+          - all
+          - ios
+          - windows
+          - linux
+      build_mode:
+        description: 'Flutter build mode'
+        type: choice
+        required: false
+        default: release
+        options:
+          - release
+          - debug
+      include_all_plugins:
+        description: 'Include ALL sample plugins (Default: false = Academic plugins only)'
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pyromagma-multiplatform-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build_linux:
+    name: Build Linux
+    if: github.event.inputs.platforms == 'all' || github.event.inputs.platforms == 'linux' || github.event.inputs.platforms == ''
+    runs-on: ubuntu-latest
+    steps:
+      - name: Install Linux Desktop Build Dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y clang cmake ninja-build pkg-config libgtk-3-dev liblzma-dev libstdc++-12-dev libwebkit2gtk-4.1-dev libmpv-dev mpv
+
+      - name: Checkout pyropub
+        uses: actions/checkout@v4
+
+      - name: Checkout pyro_magma
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/pyro_magma
+          path: pyro_magma
+          token: ${{ secrets.GH_PAT }}
+          submodules: false
+
+      - name: Checkout packages
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/packages
+          path: packages
+          token: ${{ secrets.GH_PAT }}
+          submodules: false
+
+      - name: Checkout legado_parser
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/legado_parser
+          path: legado_parser
+          token: ${{ secrets.GH_PAT }}
+          submodules: false
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: 'stable'
+          cache: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Python Deps
+        run: pip install pyyaml requests
+
+      - name: Extract Dynamic Version
+        working-directory: ./pyro_magma
+        run: |
+          BASE_VER=$(grep '^version:' pubspec.yaml | sed -E 's/version:[[:space:]]*([0-9]+\.[0-9]+\.[0-9]+).*/\1/')
+          BASE_VER="${BASE_VER:-1.0.0}"
+          echo "APP_VERSION=${BASE_VER}.${{ github.run_number }}" >> "$GITHUB_ENV"
+          echo "APP_BUILD_NUMBER=${{ github.run_number }}" >> "$GITHUB_ENV"
+
+      - name: Prune Sample Plugins
+        run: |
+          MODE="academic_only"
+          if [ "${{ github.event.inputs.include_all_plugins }}" = "true" ]; then
+            MODE="all"
+          fi
+          python pyro_magma/tools/prune_sample_plugins.py "$MODE"
+
+      - name: Resolve Dependencies & Build Linux
+        working-directory: ./pyro_magma
+        run: |
+          flutter config --enable-linux-desktop
+          flutter pub get
+          MODE="${{ github.event.inputs.build_mode }}"
+          MODE="${MODE:-release}"
+          flutter build linux "--${MODE}" --no-tree-shake-icons \
+            --build-name="${{ env.APP_VERSION }}" \
+            --build-number="${{ env.APP_BUILD_NUMBER }}"
+          mkdir -p release_assets
+          cd "build/linux/x64/${MODE}/bundle"
+          tar -czf "${{ github.workspace }}/pyro_magma/release_assets/pyro_magma-v${{ env.APP_VERSION }}-linux-x64-${MODE}.tar.gz" .
+
+      - name: Upload Linux Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: pyromagma-linux-x64-${{ github.event.inputs.build_mode || 'release' }}
+          path: pyro_magma/release_assets/*.tar.gz
+          retention-days: 14
+
+  build_windows:
+    name: Build Windows
+    if: github.event.inputs.platforms == 'all' || github.event.inputs.platforms == 'windows' || github.event.inputs.platforms == ''
+    runs-on: windows-latest
+    steps:
+      - name: Checkout pyropub
+        uses: actions/checkout@v4
+
+      - name: Checkout pyro_magma
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/pyro_magma
+          path: pyro_magma
+          token: ${{ secrets.GH_PAT }}
+          submodules: false
+
+      - name: Checkout packages
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/packages
+          path: packages
+          token: ${{ secrets.GH_PAT }}
+          submodules: false
+
+      - name: Checkout legado_parser
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/legado_parser
+          path: legado_parser
+          token: ${{ secrets.GH_PAT }}
+          submodules: false
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: 'stable'
+          cache: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Python Deps
+        run: pip install pyyaml requests
+
+      - name: Extract Dynamic Version
+        working-directory: ./pyro_magma
+        shell: pwsh
+        run: |
+          $line = Get-Content pubspec.yaml | Where-Object { $_ -match '^version:' } | Select-Object -First 1
+          $baseVer = if ($line -match 'version:\s*([0-9]+\.[0-9]+\.[0-9]+)') { $matches[1] } else { '1.0.0' }
+          $appVer = "$baseVer.${{ github.run_number }}"
+          "APP_VERSION=$appVer" >> $env:GITHUB_ENV
+          "APP_BUILD_NUMBER=${{ github.run_number }}" >> $env:GITHUB_ENV
+
+      - name: Prune Sample Plugins
+        shell: pwsh
+        run: |
+          $mode = if ("${{ github.event.inputs.include_all_plugins }}" -eq "true") { "all" } else { "academic_only" }
+          python pyro_magma/tools/prune_sample_plugins.py $mode
+
+      - name: Resolve Dependencies & Build Windows
+        working-directory: ./pyro_magma
+        shell: pwsh
+        run: |
+          flutter config --enable-windows-desktop
+          flutter pub get
+          $mode = if ("${{ github.event.inputs.build_mode }}") { "${{ github.event.inputs.build_mode }}" } else { "release" }
+          flutter build windows "--$mode" --no-tree-shake-icons `
+            --build-name="${{ env.APP_VERSION }}" `
+            --build-number="${{ env.APP_BUILD_NUMBER }}"
+          New-Item -ItemType Directory -Force -Path release_assets | Out-Null
+          $outMode = if ($mode -eq "debug") { "Debug" } else { "Release" }
+          Compress-Archive -Path "build/windows/x64/runner/$outMode/*" `
+            -DestinationPath "release_assets/pyro_magma-v${{ env.APP_VERSION }}-windows-x64-$mode.zip" -Force
+
+      - name: Upload Windows Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: pyromagma-windows-x64-${{ github.event.inputs.build_mode || 'release' }}
+          path: pyro_magma/release_assets/*.zip
+          retention-days: 14
+
+  build_ios:
+    name: Build iOS (unsigned)
+    if: github.event.inputs.platforms == 'all' || github.event.inputs.platforms == 'ios' || github.event.inputs.platforms == ''
+    runs-on: macos-latest
+    steps:
+      - name: Checkout pyropub
+        uses: actions/checkout@v4
+
+      - name: Checkout pyro_magma
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/pyro_magma
+          path: pyro_magma
+          token: ${{ secrets.GH_PAT }}
+          submodules: false
+
+      - name: Checkout packages
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/packages
+          path: packages
+          token: ${{ secrets.GH_PAT }}
+          submodules: false
+
+      - name: Checkout legado_parser
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/legado_parser
+          path: legado_parser
+          token: ${{ secrets.GH_PAT }}
+          submodules: false
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: 'stable'
+          cache: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Python Deps
+        run: pip install pyyaml requests
+
+      - name: Extract Dynamic Version
+        working-directory: ./pyro_magma
+        run: |
+          BASE_VER=$(grep '^version:' pubspec.yaml | sed -E 's/version:[[:space:]]*([0-9]+\.[0-9]+\.[0-9]+).*/\1/')
+          BASE_VER="${BASE_VER:-1.0.0}"
+          echo "APP_VERSION=${BASE_VER}.${{ github.run_number }}" >> "$GITHUB_ENV"
+          echo "APP_BUILD_NUMBER=${{ github.run_number }}" >> "$GITHUB_ENV"
+
+      - name: Prune Sample Plugins
+        run: |
+          MODE="academic_only"
+          if [ "${{ github.event.inputs.include_all_plugins }}" = "true" ]; then
+            MODE="all"
+          fi
+          python pyro_magma/tools/prune_sample_plugins.py "$MODE"
+
+      - name: Resolve Dependencies & Build iOS (no-codesign)
+        working-directory: ./pyro_magma
+        run: |
+          flutter pub get
+          MODE="${{ github.event.inputs.build_mode }}"
+          MODE="${MODE:-release}"
+          flutter build ios "--${MODE}" --no-codesign --no-tree-shake-icons \
+            --build-name="${{ env.APP_VERSION }}" \
+            --build-number="${{ env.APP_BUILD_NUMBER }}"
+          mkdir -p release_assets Payload
+          if [ "$MODE" = "debug" ]; then
+            cp -r build/ios/iphoneos/Runner.app Payload/Runner.app
+          else
+            cp -r build/ios/iphoneos/Runner.app Payload/Runner.app
+          fi
+          zip -qr "release_assets/pyro_magma-v${{ env.APP_VERSION }}-ios-unsigned-${MODE}.ipa" Payload
+          rm -rf Payload
+
+      - name: Upload iOS Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: pyromagma-ios-unsigned-${{ github.event.inputs.build_mode || 'release' }}
+          path: pyro_magma/release_assets/*.ipa
+          retention-days: 14
