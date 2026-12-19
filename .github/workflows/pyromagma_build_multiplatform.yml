@@ -193,6 +193,8 @@ jobs:
 
       - name: Prune Sample Plugins
         shell: pwsh
+        env:
+          PYTHONUTF8: "1"
         run: |
           $mode = if ("${{ github.event.inputs.include_all_plugins }}" -eq "true") { "all" } else { "academic_only" }
           python pyro_magma/tools/prune_sample_plugins.py $mode
