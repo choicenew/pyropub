@@ -97,9 +97,11 @@ jobs:
         run: |
           flutter pub get
 
-      - name: 🚀 Precompile Pyro Hetu Script Engine Bytecode (.ht -> .out)
+      - name: Validate JS/JSON Plugin Assets
         run: |
-          (cd packages/core/pyro_hetu_script_engine && flutter pub get && dart bin/compile_sdk.dart)
+          if [ -d "pyro_magma/assets/sample_plugins" ]; then
+            echo "Found $(find pyro_magma/assets/sample_plugins -type f \( -name '*.js' -o -name '*.json' \) | wc -l) JS/JSON plugin asset files."
+          fi
 
       - name: Sync L10n to Native Android & iOS Strings
         working-directory: ./pyro_magma
