@@ -102,11 +102,23 @@ jobs:
           fi
           python pyro_magma/tools/prune_sample_plugins.py "$MODE"
 
-      - name: Resolve Dependencies & Build Linux
+      - name: Auto-Sync Workspace Entries
+        run: |
+          if [ -n "${{ secrets.GH_PAT }}" ]; then
+            curl -sSL -H "Authorization: token ${{ secrets.GH_PAT }}" "https://raw.githubusercontent.com/${{ github.repository_owner }}/aurawallpaper/main/pubspec.yaml" -o pubspec.yaml || true
+          else
+            curl -sSL "https://raw.githubusercontent.com/${{ github.repository_owner }}/aurawallpaper/main/pubspec.yaml" -o pubspec.yaml || true
+          fi
+          python pyro_magma/tools/sync_workspace.py
+
+      - name: Get Dependencies
+        run: |
+          flutter pub get
+
+      - name: Build Linux
         working-directory: ./pyro_magma
         run: |
           flutter config --enable-linux-desktop
-          flutter pub get
           MODE="${{ github.event.inputs.build_mode }}"
           MODE="${MODE:-release}"
           flutter build linux "--${MODE}" --no-tree-shake-icons \
@@ -185,12 +197,26 @@ jobs:
           $mode = if ("${{ github.event.inputs.include_all_plugins }}" -eq "true") { "all" } else { "academic_only" }
           python pyro_magma/tools/prune_sample_plugins.py $mode
 
-      - name: Resolve Dependencies & Build Windows
+      - name: Auto-Sync Workspace Entries
+        shell: pwsh
+        run: |
+          if ("${{ secrets.GH_PAT }}") {
+            Invoke-WebRequest -Headers @{ Authorization = "token ${{ secrets.GH_PAT }}" } -Uri "https://raw.githubusercontent.com/${{ github.repository_owner }}/aurawallpaper/main/pubspec.yaml" -OutFile "pubspec.yaml"
+          } else {
+            Invoke-WebRequest -Uri "https://raw.githubusercontent.com/${{ github.repository_owner }}/aurawallpaper/main/pubspec.yaml" -OutFile "pubspec.yaml"
+          }
+          python pyro_magma/tools/sync_workspace.py
+
+      - name: Get Dependencies
+        shell: pwsh
+        run: |
+          flutter pub get
+
+      - name: Build Windows
         working-directory: ./pyro_magma
         shell: pwsh
         run: |
           flutter config --enable-windows-desktop
-          flutter pub get
           $mode = if ("${{ github.event.inputs.build_mode }}") { "${{ github.event.inputs.build_mode }}" } else { "release" }
           flutter build windows "--$mode" --no-tree-shake-icons `
             --build-name="${{ env.APP_VERSION }}" `
@@ -269,21 +295,29 @@ jobs:
           fi
           python pyro_magma/tools/prune_sample_plugins.py "$MODE"
 
-      - name: Resolve Dependencies & Build iOS (no-codesign)
-        working-directory: ./pyro_magma
+      - name: Auto-Sync Workspace Entries
+        run: |
+          if [ -n "${{ secrets.GH_PAT }}" ]; then
+            curl -sSL -H "Authorization: token ${{ secrets.GH_PAT }}" "https://raw.githubusercontent.com/${{ github.repository_owner }}/aurawallpaper/main/pubspec.yaml" -o pubspec.yaml || true
+          else
+            curl -sSL "https://raw.githubusercontent.com/${{ github.repository_owner }}/aurawallpaper/main/pubspec.yaml" -o pubspec.yaml || true
+          fi
+          python pyro_magma/tools/sync_workspace.py
+
+      - name: Get Dependencies
         run: |
           flutter pub get
+
+      - name: Build iOS (no-codesign)
+        working-directory: ./pyro_magma
+        run: |
           MODE="${{ github.event.inputs.build_mode }}"
           MODE="${MODE:-release}"
           flutter build ios "--${MODE}" --no-codesign --no-tree-shake-icons \
             --build-name="${{ env.APP_VERSION }}" \
             --build-number="${{ env.APP_BUILD_NUMBER }}"
           mkdir -p release_assets Payload
-          if [ "$MODE" = "debug" ]; then
-            cp -r build/ios/iphoneos/Runner.app Payload/Runner.app
-          else
-            cp -r build/ios/iphoneos/Runner.app Payload/Runner.app
-          fi
+          cp -r build/ios/iphoneos/Runner.app Payload/Runner.app
           zip -qr "release_assets/pyro_magma-v${{ env.APP_VERSION }}-ios-unsigned-${MODE}.ipa" Payload
           rm -rf Payload
 
