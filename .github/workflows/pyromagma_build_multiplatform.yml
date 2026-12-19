@@ -43,7 +43,7 @@ jobs:
       - name: Install Linux Desktop Build Dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y clang cmake ninja-build pkg-config libgtk-3-dev liblzma-dev libstdc++-12-dev libwebkit2gtk-4.1-dev libmpv-dev mpv
+          sudo apt-get install -y clang cmake ninja-build pkg-config libgtk-3-dev liblzma-dev libstdc++-12-dev libwebkit2gtk-4.1-dev libmpv-dev mpv libsecret-1-dev libjsoncpp-dev
 
       - name: Checkout pyropub
         uses: actions/checkout@v4
@@ -201,6 +201,8 @@ jobs:
 
       - name: Auto-Sync Workspace Entries
         shell: pwsh
+        env:
+          PYTHONUTF8: "1"
         run: |
           if ("${{ secrets.GH_PAT }}") {
             Invoke-WebRequest -Headers @{ Authorization = "token ${{ secrets.GH_PAT }}" } -Uri "https://raw.githubusercontent.com/${{ github.repository_owner }}/aurawallpaper/main/pubspec.yaml" -OutFile "pubspec.yaml"

@@ -147,10 +147,10 @@ jobs:
           echo "keyAlias=${{ secrets.VEHEREGO_KEYSTORE_ALIAS }}" >> "$VEHEREGO_DIR/android/key.properties"
           echo "storeFile=key.jks" >> "$VEHEREGO_DIR/android/key.properties"
 
-      - name: Set up Flutter SDK 3.47.1
+      - name: Set up Flutter SDK 3.47.3
         uses: subosito/flutter-action@v2
         with:
-          flutter-version: '3.47.1'
+          flutter-version: '3.47.3'
           channel: 'stable'
           cache: true
 
