@@ -1,0 +1,148 @@
+name: "[VehereGo] Build iOS (unsigned)"
+
+on:
+  workflow_dispatch:
+    inputs:
+      build_mode:
+        description: 'Flutter build mode'
+        type: choice
+        required: false
+        default: release
+        options:
+          - release
+          - debug
+
+permissions:
+  contents: write
+
+concurrency:
+  group: veherego-ios-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build_ios:
+    name: Build iOS (unsigned)
+    runs-on: macos-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout VehereGo
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/veherego
+          path: veherego
+          token: ${{ secrets.GH_PAT }}
+          fetch-depth: 0
+
+      - name: Checkout packages repository
+        uses: actions/checkout@v4
+        with:
+          repository: choicenew/packages
+          path: packages
+          token: ${{ secrets.GH_PAT }}
+          submodules: false
+
+      - name: Sync packages into veherego/packages
+        run: |
+          mkdir -p veherego/packages
+          cp -rn packages/* veherego/packages/ 2>/dev/null || true
+
+      - name: Locate Flutter Project
+        run: |
+          if [ -f "veherego/pubspec.yaml" ] && [ -d "veherego/ios" ]; then
+            VEHEREGO_DIR="veherego"
+          else
+            VEHEREGO_DIR=$(find veherego -path 'veherego/packages*' -prune -o -type f -name pubspec.yaml -print0 | while IFS= read -r -d '' manifest; do
+              project_dir=${manifest%/pubspec.yaml}
+              if [ -d "$project_dir/ios" ]; then
+                printf '%s' "$project_dir"
+                break
+              fi
+            done)
+          fi
+          if [ -z "$VEHEREGO_DIR" ]; then
+            echo "Unable to locate the VehereGo Flutter project with ios/"
+            exit 1
+          fi
+          echo "VEHEREGO_DIR=$VEHEREGO_DIR" >> "$GITHUB_ENV"
+
+      - name: Extract Dynamic Version from pubspec.yaml
+        working-directory: ${{ env.VEHEREGO_DIR }}
+        run: |
+          BASE_VER=$(grep '^version:' pubspec.yaml | sed -E 's/version:[[:space:]]*([0-9]+\.[0-9]+\.[0-9]+).*/\1/')
+          BASE_VER="${BASE_VER:-1.0.0}"
+          BUILD_NUM="${{ github.run_number }}"
+          APP_VER="${BASE_VER}.${BUILD_NUM}"
+          echo "APP_VERSION=${APP_VER}" >> "$GITHUB_ENV"
+          echo "APP_BUILD_NUMBER=${BUILD_NUM}" >> "$GITHUB_ENV"
+
+      - name: Set up Flutter SDK 3.47.3
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.47.3'
+          channel: 'stable'
+          cache: true
+
+      - name: Get Dependencies
+        working-directory: ${{ env.VEHEREGO_DIR }}
+        run: |
+          flutter pub get
+
+      - name: Setup Local onnxruntime-c Pod from NuGet (Workaround for microsoft/onnxruntime#34408)
+        run: |
+          ORT_IOS_VER=$(curl -sL https://raw.githubusercontent.com/haygcao/onnxruntime_flutter/auto-sync/ios/onnxruntime_v2.podspec \
+            | sed -nE "s/.*dependency 'onnxruntime-objc', '([^']+)'.*/\1/p" | head -n 1)
+          ORT_IOS_VER="${ORT_IOS_VER:-1.30.0}"
+          echo "Resolved onnxruntime-c version dynamically: $ORT_IOS_VER"
+          mkdir -p /tmp/ort
+          curl -fL -o /tmp/ort/ort.nupkg "https://api.nuget.org/v3-flatcontainer/microsoft.ml.onnxruntime/${ORT_IOS_VER}/microsoft.ml.onnxruntime.${ORT_IOS_VER}.nupkg"
+          unzip -qo /tmp/ort/ort.nupkg runtimes/ios/native/onnxruntime.xcframework.zip LICENSE -d /tmp/ort
+          unzip -qo /tmp/ort/runtimes/ios/native/onnxruntime.xcframework.zip -d /tmp/ort
+          P="$HOME/.ort-local/onnxruntime-c"
+          mkdir -p "$P/Headers"
+          cp -R /tmp/ort/onnxruntime.xcframework /tmp/ort/LICENSE "$P/"
+          echo "ORT_C_LOCAL_POD_PATH=$P" >> "$GITHUB_ENV"
+
+      - name: Build iOS (no-codesign)
+        working-directory: ${{ env.VEHEREGO_DIR }}
+        run: |
+          MODE="${{ github.event.inputs.build_mode }}"
+          MODE="${MODE:-release}"
+          flutter build ios --config-only "--${MODE}" --no-codesign || true
+          if [ -f ios/Podfile ]; then
+            python3 -c 'import re; p="ios/Podfile"; t=open(p).read(); t=re.sub(r"^#?\s*platform\s*:ios.*$", "platform :ios, \x2715.1\x27", t, flags=re.M); open(p,"w").write(t)'
+          fi
+          export PODSPEC="ios/.symlinks/plugins/onnxruntime_v2/ios/onnxruntime_v2.podspec"
+          if [ -f "$PODSPEC" ] && [ -d "$ORT_C_LOCAL_POD_PATH/onnxruntime.xcframework" ]; then
+            rm -rf "ios/.symlinks/plugins/onnxruntime_v2/ios/onnxruntime.xcframework"
+            cp -R "$ORT_C_LOCAL_POD_PATH/onnxruntime.xcframework" "ios/.symlinks/plugins/onnxruntime_v2/ios/"
+            python3 -c 'import os,re; p=os.environ["PODSPEC"]; t=open(p).read(); t=re.sub(r"s\.dependency\s+[\x27\x22]onnxruntime-(?:c|objc)[\x27\x22].*", "s.vendored_frameworks = \x27onnxruntime.xcframework\x27", t); open(p,"w").write(t)'
+            echo "Patched $PODSPEC to use local NuGet onnxruntime.xcframework"
+          fi
+          flutter build ios "--${MODE}" --no-codesign --no-tree-shake-icons \
+            --build-name="${{ env.APP_VERSION }}" \
+            --build-number="${{ env.APP_BUILD_NUMBER }}"
+          mkdir -p release_assets Payload
+          cp -r build/ios/iphoneos/Runner.app Payload/Runner.app
+          zip -qr "release_assets/veherego-v${{ env.APP_VERSION }}-ios-unsigned-${MODE}.ipa" Payload
+          rm -rf Payload
+
+      - name: Upload iOS Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: veherego-ios-unsigned-${{ github.event.inputs.build_mode || 'release' }}
+          path: ${{ env.VEHEREGO_DIR }}/release_assets/*.ipa
+          retention-days: 14
+
+      - name: Publish to GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: "veherego-ios-v${{ env.APP_VERSION }}"
+          name: "VehereGo iOS v${{ env.APP_VERSION }} (unsigned, ${{ github.event.inputs.build_mode || 'release' }})"
+          body: |
+            Automated unsigned iOS build for VehereGo.
+            - **Mode**: `${{ github.event.inputs.build_mode || 'release' }}`
+            - **Version**: `${{ env.APP_VERSION }}`
+          files: ${{ env.VEHEREGO_DIR }}/release_assets/*.ipa
+          make_latest: "false"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
