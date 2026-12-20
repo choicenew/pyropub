@@ -339,7 +339,7 @@ jobs:
           flutter build ios --config-only "--${MODE}" --no-codesign || true
           # 1. 确保 Podfile 明确声明 platform :ios, '15.1'
           if [ -f ios/Podfile ]; then
-            python3 -c "import re;p='ios/Podfile';t=open(p).read();t=re.sub(r'^#?\s*platform\s*:ios.*$', \"platform :ios, '15.1'\", t, flags=re.M);t=t.replace(\"target 'Runner' do\",\"target 'Runner' do\n  pod 'onnxruntime-c', :path => ENV['ORT_C_LOCAL_POD_PATH'] if ENV['ORT_C_LOCAL_POD_PATH']\",1) if 'ORT_C_LOCAL_POD_PATH' not in t else t;open(p,'w').write(t)"
+            python3 -c 'import re; p="ios/Podfile"; t=open(p).read(); t=re.sub(r"^#?\s*platform\s*:ios.*$", "platform :ios, \x2715.1\x27", t, flags=re.M); open(p,"w").write(t)'
           fi
           # 2. 将 onnxruntime_v2.podspec 中的 onnxruntime-objc 替换为本地 NuGet onnxruntime.xcframework，彻底绕开 download.onnxruntime.ai
           export PODSPEC="ios/.symlinks/plugins/onnxruntime_v2/ios/onnxruntime_v2.podspec"
