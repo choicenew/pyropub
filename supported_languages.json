@@ -57,6 +57,7 @@
     {
         "Value": "繁體中文 (香港)",
         "alibaba": "zh-HK",
+        "baidu": "zh",
         "caiyun": "zh",
         "deepl": "zh",
         "iciba": "zh",
@@ -140,6 +141,7 @@
     },
     {
         "Value": "ᠮᠣᠩᠭᠣᠯ",
+        "baidu": "mon",
         "bing": "mn-Mong",
         "mglip": "mon"
     },
@@ -1587,6 +1589,7 @@
     },
     {
         "Value": "康巴语",
+        "baidu": "kam",
         "modernMt": "kam"
     },
     {
@@ -2180,7 +2183,8 @@
     },
     {
         "Value": "奥克西坦语",
-        "apertium": "oci"
+        "apertium": "oci",
+        "baidu": "oci"
     },
     {
         "Value": "阿兰语",
@@ -2996,6 +3000,7 @@
     {
         "Value": "ئۇيغۇرچە",
         "alibaba": "ug",
+        "baidu": "uig",
         "bing": "ug",
         "cloudTranslation": "ug",
         "google": "ug",
@@ -3201,189 +3206,6 @@
         "baidu": "zaz"
     },
     {
-        "Value": "bs-Latn",
-        "youdao": "bs-Latn"
-    },
-    {
-        "Value": "zh-CHT",
-        "youdao": "zh-CHT"
-    },
-    {
-        "Value": "zh-lzh",
-        "youdao": "zh-lzh"
-    },
-    {
-        "Value": "arn",
-        "qqTranSmart": "arn"
-    },
-    {
-        "Value": "cgg",
-        "google": "cgg",
-        "qqTranSmart": "cgg"
-    },
-    {
-        "Value": "nah",
-        "qqTranSmart": "nah"
-    },
-    {
-        "Value": "nap",
-        "qqTranSmart": "nap"
-    },
-    {
-        "Value": "jy",
-        "iciba": "jy",
-        "xunjie": "jy"
-    },
-    {
-        "Value": "uy",
-        "iciba": "uy",
-        "xunjie": "uy"
-    },
-    {
-        "Value": "acu",
-        "iciba": "acu"
-    },
-    {
-        "Value": "agr",
-        "iciba": "agr"
-    },
-    {
-        "Value": "ake",
-        "iciba": "ake"
-    },
-    {
-        "Value": "amu",
-        "iciba": "amu"
-    },
-    {
-        "Value": "bsn",
-        "iciba": "bsn"
-    },
-    {
-        "Value": "cak",
-        "iciba": "cak"
-    },
-    {
-        "Value": "cha",
-        "iciba": "cha"
-    },
-    {
-        "Value": "chq",
-        "iciba": "chq"
-    },
-    {
-        "Value": "cjp",
-        "iciba": "cjp"
-    },
-    {
-        "Value": "cni",
-        "iciba": "cni"
-    },
-    {
-        "Value": "cop",
-        "iciba": "cop"
-    },
-    {
-        "Value": "crs",
-        "bing": "crs",
-        "google": "crs",
-        "iciba": "crs"
-    },
-    {
-        "Value": "dje",
-        "iciba": "dje"
-    },
-    {
-        "Value": "djk",
-        "iciba": "djk"
-    },
-    {
-        "Value": "dop",
-        "iciba": "dop"
-    },
-    {
-        "Value": "gbi",
-        "iciba": "gbi"
-    },
-    {
-        "Value": "jac",
-        "iciba": "jac"
-    },
-    {
-        "Value": "jiv",
-        "iciba": "jiv"
-    },
-    {
-        "Value": "kbh",
-        "iciba": "kbh"
-    },
-    {
-        "Value": "mam",
-        "google": "mam",
-        "iciba": "mam"
-    },
-    {
-        "Value": "me",
-        "iciba": "me",
-        "sysTran": "me"
-    },
-    {
-        "Value": "mhr",
-        "iciba": "mhr"
-    },
-    {
-        "Value": "mrj",
-        "iciba": "mrj"
-    },
-    {
-        "Value": "nhg",
-        "iciba": "nhg"
-    },
-    {
-        "Value": "ojb",
-        "iciba": "ojb"
-    },
-    {
-        "Value": "pck",
-        "iciba": "pck"
-    },
-    {
-        "Value": "ppk",
-        "iciba": "ppk"
-    },
-    {
-        "Value": "quw",
-        "iciba": "quw"
-    },
-    {
-        "Value": "rmn",
-        "iciba": "rmn"
-    },
-    {
-        "Value": "shi",
-        "iciba": "shi"
-    },
-    {
-        "Value": "syc",
-        "iciba": "syc"
-    },
-    {
-        "Value": "tig",
-        "iciba": "tig"
-    },
-    {
-        "Value": "tmh",
-        "iciba": "tmh"
-    },
-    {
-        "Value": "usp",
-        "iciba": "usp"
-    },
-    {
-        "Value": "wal",
-        "iciba": "wal"
-    },
-    {
         "Value": "aa",
         "google": "aa"
     },
@@ -3438,6 +3260,11 @@
         "google": "ce"
     },
     {
+        "Value": "cgg",
+        "google": "cgg",
+        "qqTranSmart": "cgg"
+    },
+    {
         "Value": "chk",
         "google": "chk"
     },
@@ -3448,6 +3275,12 @@
     {
         "Value": "crh-Latn",
         "google": "crh-Latn"
+    },
+    {
+        "Value": "crs",
+        "bing": "crs",
+        "google": "crs",
+        "iciba": "crs"
     },
     {
         "Value": "din",
@@ -3493,6 +3326,11 @@
     {
         "Value": "mak",
         "google": "mak"
+    },
+    {
+        "Value": "mam",
+        "google": "mam",
+        "iciba": "mam"
     },
     {
         "Value": "ms-Arab",
@@ -3548,24 +3386,29 @@
         "google": "zap"
     },
     {
-        "Value": "arb",
-        "bing": "arb"
+        "Value": "me",
+        "iciba": "me",
+        "sysTran": "me"
     },
     {
-        "Value": "ary",
-        "bing": "ary"
+        "Value": "en_AU",
+        "lingvanex": "en_AU"
     },
     {
-        "Value": "arz",
-        "bing": "arz"
+        "Value": "en_US",
+        "lingvanex": "en_US"
     },
     {
-        "Value": "pnb",
-        "bing": "pnb"
+        "Value": "es_MX",
+        "lingvanex": "es_MX"
     },
     {
-        "Value": "es-la",
-        "translateCom": "es-la"
+        "Value": "es_US",
+        "lingvanex": "es_US"
+    },
+    {
+        "Value": "pt_BR",
+        "lingvanex": "pt_BR"
     },
     {
         "Value": "ace-ID",
@@ -4260,23 +4103,205 @@
         "lara": "zu-ZA"
     },
     {
-        "Value": "en_AU",
-        "lingvanex": "en_AU"
+        "Value": "acu",
+        "iciba": "acu"
     },
     {
-        "Value": "en_US",
-        "lingvanex": "en_US"
+        "Value": "agr",
+        "iciba": "agr"
     },
     {
-        "Value": "es_MX",
-        "lingvanex": "es_MX"
+        "Value": "ake",
+        "iciba": "ake"
     },
     {
-        "Value": "es_US",
-        "lingvanex": "es_US"
+        "Value": "amu",
+        "iciba": "amu"
     },
     {
-        "Value": "pt_BR",
-        "lingvanex": "pt_BR"
+        "Value": "bsn",
+        "iciba": "bsn"
+    },
+    {
+        "Value": "cak",
+        "iciba": "cak"
+    },
+    {
+        "Value": "cha",
+        "iciba": "cha"
+    },
+    {
+        "Value": "chq",
+        "iciba": "chq"
+    },
+    {
+        "Value": "cjp",
+        "iciba": "cjp"
+    },
+    {
+        "Value": "cni",
+        "iciba": "cni"
+    },
+    {
+        "Value": "cop",
+        "iciba": "cop"
+    },
+    {
+        "Value": "dje",
+        "iciba": "dje"
+    },
+    {
+        "Value": "djk",
+        "iciba": "djk"
+    },
+    {
+        "Value": "dop",
+        "iciba": "dop"
+    },
+    {
+        "Value": "gbi",
+        "iciba": "gbi"
+    },
+    {
+        "Value": "jac",
+        "iciba": "jac"
+    },
+    {
+        "Value": "jiv",
+        "iciba": "jiv"
+    },
+    {
+        "Value": "jy",
+        "iciba": "jy",
+        "xunjie": "jy"
+    },
+    {
+        "Value": "kbh",
+        "iciba": "kbh"
+    },
+    {
+        "Value": "mhr",
+        "iciba": "mhr"
+    },
+    {
+        "Value": "mrj",
+        "iciba": "mrj"
+    },
+    {
+        "Value": "nhg",
+        "iciba": "nhg"
+    },
+    {
+        "Value": "ojb",
+        "iciba": "ojb"
+    },
+    {
+        "Value": "pck",
+        "iciba": "pck"
+    },
+    {
+        "Value": "ppk",
+        "iciba": "ppk"
+    },
+    {
+        "Value": "quw",
+        "iciba": "quw"
+    },
+    {
+        "Value": "rmn",
+        "iciba": "rmn"
+    },
+    {
+        "Value": "shi",
+        "iciba": "shi"
+    },
+    {
+        "Value": "syc",
+        "iciba": "syc"
+    },
+    {
+        "Value": "tig",
+        "iciba": "tig"
+    },
+    {
+        "Value": "tmh",
+        "iciba": "tmh"
+    },
+    {
+        "Value": "usp",
+        "iciba": "usp"
+    },
+    {
+        "Value": "uy",
+        "iciba": "uy",
+        "xunjie": "uy"
+    },
+    {
+        "Value": "wal",
+        "iciba": "wal"
+    },
+    {
+        "Value": "arb",
+        "bing": "arb"
+    },
+    {
+        "Value": "ary",
+        "bing": "ary"
+    },
+    {
+        "Value": "arz",
+        "bing": "arz"
+    },
+    {
+        "Value": "pnb",
+        "bing": "pnb"
+    },
+    {
+        "Value": "bui",
+        "baidu": "bui"
+    },
+    {
+        "Value": "che",
+        "baidu": "che"
+    },
+    {
+        "Value": "dzo",
+        "baidu": "dzo"
+    },
+    {
+        "Value": "moc",
+        "baidu": "moc"
+    },
+    {
+        "Value": "tib",
+        "baidu": "tib"
+    },
+    {
+        "Value": "bs-Latn",
+        "youdao": "bs-Latn"
+    },
+    {
+        "Value": "zh-CHT",
+        "youdao": "zh-CHT"
+    },
+    {
+        "Value": "zh-lzh",
+        "youdao": "zh-lzh"
+    },
+    {
+        "Value": "es-la",
+        "translateCom": "es-la"
+    },
+    {
+        "Value": "arn",
+        "qqTranSmart": "arn"
+    },
+    {
+        "Value": "nah",
+        "qqTranSmart": "nah"
+    },
+    {
+        "Value": "nap",
+        "qqTranSmart": "nap"
     }
 ]
