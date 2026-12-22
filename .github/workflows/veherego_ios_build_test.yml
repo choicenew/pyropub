@@ -1,0 +1,50 @@
+name: "[VehereGo] iOS Build Test (No Codesign)"
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build_ios:
+    name: Build iOS Release (No Codesign)
+    runs-on: macos-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout VehereGo repository
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/veherego
+          path: veherego
+          token: ${{ secrets.GH_PAT }}
+          fetch-depth: 1
+
+      - name: Checkout packages repository
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/packages
+          path: packages
+          token: ${{ secrets.GH_PAT }}
+          submodules: false
+          fetch-depth: 1
+
+      - name: Sync packages into veherego/packages
+        run: |
+          mkdir -p veherego/packages
+          cp -rn packages/* veherego/packages/ 2>/dev/null || true
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Resolve dependencies
+        working-directory: veherego
+        run: |
+          flutter --version
+          flutter pub get
+
+      - name: Build iOS (no codesign)
+        working-directory: veherego/veherego
+        run: |
+          flutter build ios --release --no-codesign
