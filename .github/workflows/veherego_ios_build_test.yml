@@ -14,6 +14,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: ${{ github.repository_owner }}/veherego
+          ref: PAK-DEV
           path: veherego
           token: ${{ secrets.GH_PAT }}
           fetch-depth: 1
@@ -25,6 +26,14 @@ jobs:
           path: packages
           token: ${{ secrets.GH_PAT }}
           submodules: false
+          fetch-depth: 1
+
+      - name: Checkout material_ui repository
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/material_ui
+          path: material_ui
+          token: ${{ secrets.GH_PAT }}
           fetch-depth: 1
 
       - name: Sync packages into veherego/packages
@@ -45,7 +54,7 @@ jobs:
                       m = re.match(r'^\s*([a-zA-Z0-9_]+):\s*\^?([0-9]+\.[0-9]+\.[0-9]+)', line)
                       if m:
                           dep_name, dep_ver = m.group(1), m.group(2)
-                          if dep_name in ('flutter', 'sdk', 'veherego', 'name', 'version', 'path'): continue
+                          if dep_name in ('flutter', 'sdk', 'veherego', 'name', 'version', 'path', 'material_ui'): continue
                           if dep_name not in dep_highest_versions:
                               dep_highest_versions[dep_name] = dep_ver
                           else:
@@ -53,7 +62,7 @@ jobs:
                               max_tuple = tuple(map(int, dep_highest_versions[dep_name].split('.')))
                               if curr_tuple > max_tuple:
                                   dep_highest_versions[dep_name] = dep_ver
-          overrides = ['dependency_overrides:']
+          overrides = ['dependency_overrides:', '  material_ui:', '    path: ../material_ui']
           for k, v in dep_highest_versions.items():
               overrides.append(f'  {k}: ^{v}')
           target_file = 'veherego/pubspec_overrides.yaml' if os.path.exists('veherego') else 'pubspec_overrides.yaml'
