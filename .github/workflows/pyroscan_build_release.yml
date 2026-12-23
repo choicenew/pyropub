@@ -43,6 +43,20 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
+      - name: Set up Rust for Android
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-linux-android,armv7-linux-androideabi,x86_64-linux-android
+
+      - name: Install cargo-ndk
+        run: cargo install cargo-ndk
+
+      - name: Build Rust PDF engine (Android)
+        working-directory: packages/pdf/pyro_pdf_rust/native
+        run: |
+          mkdir -p ../../../../pyroscan/android/app/src/main/jniLibs
+          cargo ndk -t arm64-v8a -t armeabi-v7a -t x86_64 -o ../../../../pyroscan/android/app/src/main/jniLibs build --release
+
       - name: Set up Flutter
         uses: subosito/flutter-action@v2
         with:
@@ -85,6 +99,15 @@ jobs:
           path: packages
           token: ${{ secrets.GH_PAT || github.token }}
 
+      - name: Set up Rust for iOS
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-ios
+
+      - name: Build Rust PDF engine (iOS)
+        working-directory: packages/pdf/pyro_pdf_rust/native
+        run: cargo build --release --target aarch64-apple-ios
+
       - name: Set up Flutter
         uses: subosito/flutter-action@v2
         with:
@@ -99,9 +122,11 @@ jobs:
         working-directory: pyroscan
         run: flutter build ios --release --no-codesign
 
-      - name: Package IPA
+      - name: Bundle Rust PDF dylib & Package IPA
         working-directory: pyroscan
         run: |
+          mkdir -p build/ios/iphoneos/Runner.app/Frameworks
+          cp ../packages/pdf/pyro_pdf_rust/native/target/aarch64-apple-ios/release/libpyro_pdf_rust.dylib build/ios/iphoneos/Runner.app/Frameworks/
           mkdir -p Payload
           cp -r build/ios/iphoneos/Runner.app Payload/
           zip -r pyroscan-ios-unsigned.ipa Payload
@@ -130,6 +155,13 @@ jobs:
           path: packages
           token: ${{ secrets.GH_PAT || github.token }}
 
+      - name: Set up Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Build Rust PDF engine (Windows)
+        working-directory: packages/pdf/pyro_pdf_rust/native
+        run: cargo build --release
+
       - name: Set up Flutter
         uses: subosito/flutter-action@v2
         with:
@@ -144,10 +176,12 @@ jobs:
         working-directory: pyroscan
         run: flutter build windows --release
 
-      - name: Package Windows ZIP
+      - name: Bundle Rust PDF DLL & Package Windows ZIP
         working-directory: pyroscan
         shell: pwsh
-        run: Compress-Archive -Path "build/windows/x64/runner/Release/*" -DestinationPath "pyroscan-windows-x64.zip"
+        run: |
+          Copy-Item "../packages/pdf/pyro_pdf_rust/native/target/release/pyro_pdf_rust.dll" -Destination "build/windows/x64/runner/Release/"
+          Compress-Archive -Path "build/windows/x64/runner/Release/*" -DestinationPath "pyroscan-windows-x64.zip"
 
       - name: Upload Windows artifact
         uses: actions/upload-artifact@v4
@@ -178,6 +212,13 @@ jobs:
           path: packages
           token: ${{ secrets.GH_PAT || github.token }}
 
+      - name: Set up Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Build Rust PDF engine (Linux)
+        working-directory: packages/pdf/pyro_pdf_rust/native
+        run: cargo build --release
+
       - name: Set up Flutter
         uses: subosito/flutter-action@v2
         with:
@@ -192,9 +233,12 @@ jobs:
         working-directory: pyroscan
         run: flutter build linux --release
 
-      - name: Package Linux tarball
+      - name: Bundle Rust PDF library & Package Linux tarball
         working-directory: pyroscan
-        run: tar -czvf pyroscan-linux-x64.tar.gz -C build/linux/x64/release/bundle .
+        run: |
+          mkdir -p build/linux/x64/release/bundle/lib
+          cp ../packages/pdf/pyro_pdf_rust/native/target/release/libpyro_pdf_rust.so build/linux/x64/release/bundle/lib/
+          tar -czvf pyroscan-linux-x64.tar.gz -C build/linux/x64/release/bundle .
 
       - name: Upload Linux artifact
         uses: actions/upload-artifact@v4
