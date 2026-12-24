@@ -195,6 +195,7 @@ jobs:
           flutter build windows "--$mode" --no-tree-shake-icons `
             --build-name="$appVer" `
             --build-number="${{ github.run_number }}"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           New-Item -ItemType Directory -Force -Path release_assets | Out-Null
           $outMode = if ($mode -eq "debug") { "Debug" } else { "Release" }
           $outZip = "release_assets/veherego-v$appVer-windows-x64-$mode.zip"
@@ -264,7 +265,6 @@ jobs:
         uses: subosito/flutter-action@v2
         with:
           channel: stable
-          architecture: arm64
           cache: true
 
       - name: Resolve dependencies
@@ -286,6 +286,7 @@ jobs:
           flutter build windows "--$mode" --no-tree-shake-icons `
             --build-name="$appVer" `
             --build-number="${{ github.run_number }}"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           New-Item -ItemType Directory -Force -Path release_assets | Out-Null
           $outMode = if ($mode -eq "debug") { "Debug" } else { "Release" }
           $outZip = "release_assets/veherego-v$appVer-windows-arm64-$mode.zip"
