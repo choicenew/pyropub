@@ -301,7 +301,7 @@ jobs:
           if (Test-Path "build/windows/arm64/runner/$outMode") {
             $bundleDir = "build/windows/arm64/runner/$outMode"
           } else {
-            $bundleDir = (Get-ChildItem -Path "build/windows" -Directory -Filter "$outMode" -Recurse | Select-Object -First 1).FullName
+            $bundleDir = "build/windows/x64/runner/$outMode"
           }
           Compress-Archive -Path "$bundleDir/*" -DestinationPath $outZip -Force
           Get-Item $outZip | Format-List Name, Length
