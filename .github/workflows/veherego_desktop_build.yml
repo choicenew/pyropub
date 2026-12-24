@@ -261,6 +261,13 @@ jobs:
               path: ../material_ui
           "@ | Set-Content -Path veherego/pubspec_overrides.yaml -Encoding UTF8
 
+      - name: Set up x64 JDK (for jni plugin compatibility)
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '21'
+          architecture: 'x64'
+
       - name: Set up Flutter
         uses: subosito/flutter-action@v2
         with:
