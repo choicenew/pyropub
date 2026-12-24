@@ -222,9 +222,11 @@ jobs:
         run: |
           Push-Location packages/pdf/pyro_pdf_rust/native
           cargo build --release
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           Pop-Location
           Push-Location packages/pdf/pyro_pdf_paperbat/native
           cargo build --release
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           Pop-Location
 
       - name: Set up Flutter
