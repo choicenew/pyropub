@@ -1,0 +1,393 @@
+name: "[VehereGo] Desktop Multi-Platform Build (Windows x64/ARM64 / macOS / Linux)"
+
+on:
+  workflow_dispatch:
+    inputs:
+      build_mode:
+        description: 'Flutter build mode'
+        type: choice
+        required: false
+        default: release
+        options:
+          - release
+          - debug
+      platforms:
+        description: 'Target platforms'
+        type: choice
+        required: false
+        default: all
+        options:
+          - all
+          - windows-x64
+          - windows-arm64
+          - macos
+          - linux-x64
+
+permissions:
+  contents: write
+
+concurrency:
+  group: veherego-desktop-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build_linux_x64:
+    name: Build Linux x64 (ZIP)
+    if: github.event.inputs.platforms == 'all' || github.event.inputs.platforms == 'linux-x64' || github.event.inputs.platforms == ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Install Linux desktop dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y clang cmake ninja-build pkg-config libgtk-3-dev liblzma-dev libstdc++-12-dev libsecret-1-dev libjsoncpp-dev zip
+
+      - name: Checkout VehereGo (PAK-DEV)
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/veherego
+          ref: PAK-DEV
+          path: veherego
+          token: ${{ secrets.GH_PAT }}
+          fetch-depth: 1
+
+      - name: Checkout packages
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/packages
+          path: packages
+          token: ${{ secrets.GH_PAT }}
+          submodules: false
+          fetch-depth: 1
+
+      - name: Checkout material_ui
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/material_ui
+          path: material_ui
+          token: ${{ secrets.GH_PAT }}
+          fetch-depth: 1
+
+      - name: Sync packages into veherego/packages
+        run: |
+          mkdir -p veherego/packages
+          cp -rn packages/* veherego/packages/ 2>/dev/null || true
+
+      - name: Write material_ui override
+        run: |
+          cat <<'EOF' > veherego/pubspec_overrides.yaml
+          dependency_overrides:
+            material_ui:
+              path: ../material_ui
+          EOF
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Resolve dependencies
+        working-directory: veherego
+        run: |
+          flutter --version
+          flutter pub get
+
+      - name: Build Linux x64 and package ZIP
+        working-directory: veherego/veherego
+        run: |
+          flutter config --enable-linux-desktop
+          MODE="${{ github.event.inputs.build_mode }}"
+          MODE="${MODE:-release}"
+          BASE_VER=$(grep '^version:' pubspec.yaml | sed -E 's/version:[[:space:]]*([0-9]+\.[0-9]+\.[0-9]+).*/\1/')
+          BASE_VER="${BASE_VER:-1.0.0}"
+          APP_VER="${BASE_VER}.${{ github.run_number }}"
+          flutter build linux "--${MODE}" --no-tree-shake-icons \
+            --build-name="${APP_VER}" \
+            --build-number="${{ github.run_number }}"
+          mkdir -p release_assets
+          BUNDLE_DIR="build/linux/x64/${MODE}/bundle"
+          OUT_ZIP="${GITHUB_WORKSPACE}/veherego/veherego/release_assets/veherego-v${APP_VER}-linux-x64-${MODE}.zip"
+          (cd "${BUNDLE_DIR}" && zip -qr "${OUT_ZIP}" .)
+          ls -lh "${OUT_ZIP}"
+
+      - name: Upload Linux x64 ZIP
+        uses: actions/upload-artifact@v4
+        with:
+          name: veherego-linux-x64-${{ github.event.inputs.build_mode || 'release' }}
+          path: veherego/veherego/release_assets/*.zip
+          retention-days: 14
+
+  build_windows_x64:
+    name: Build Windows x64 (ZIP)
+    if: github.event.inputs.platforms == 'all' || github.event.inputs.platforms == 'windows-x64' || github.event.inputs.platforms == ''
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout VehereGo (PAK-DEV)
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/veherego
+          ref: PAK-DEV
+          path: veherego
+          token: ${{ secrets.GH_PAT }}
+          fetch-depth: 1
+
+      - name: Checkout packages
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/packages
+          path: packages
+          token: ${{ secrets.GH_PAT }}
+          submodules: false
+          fetch-depth: 1
+
+      - name: Checkout material_ui
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/material_ui
+          path: material_ui
+          token: ${{ secrets.GH_PAT }}
+          fetch-depth: 1
+
+      - name: Sync packages into veherego/packages
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path veherego/packages | Out-Null
+          Get-ChildItem -Path packages -Force | ForEach-Object {
+            $dest = Join-Path "veherego/packages" $_.Name
+            if (-not (Test-Path $dest)) {
+              Copy-Item -Path $_.FullName -Destination $dest -Recurse -Force
+            }
+          }
+
+      - name: Write material_ui override
+        shell: pwsh
+        run: |
+          @"
+          dependency_overrides:
+            material_ui:
+              path: ../material_ui
+          "@ | Set-Content -Path veherego/pubspec_overrides.yaml -Encoding UTF8
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Resolve dependencies
+        working-directory: veherego
+        shell: pwsh
+        run: |
+          flutter --version
+          flutter pub get
+
+      - name: Build Windows x64 and package ZIP
+        working-directory: veherego/veherego
+        shell: pwsh
+        run: |
+          flutter config --enable-windows-desktop
+          $mode = if ("${{ github.event.inputs.build_mode }}") { "${{ github.event.inputs.build_mode }}" } else { "release" }
+          $line = Get-Content pubspec.yaml | Where-Object { $_ -match '^version:' } | Select-Object -First 1
+          $baseVer = if ($line -match 'version:\s*([0-9]+\.[0-9]+\.[0-9]+)') { $matches[1] } else { '1.0.0' }
+          $appVer = "$baseVer.${{ github.run_number }}"
+          flutter build windows "--$mode" --no-tree-shake-icons `
+            --build-name="$appVer" `
+            --build-number="${{ github.run_number }}"
+          New-Item -ItemType Directory -Force -Path release_assets | Out-Null
+          $outMode = if ($mode -eq "debug") { "Debug" } else { "Release" }
+          $outZip = "release_assets/veherego-v$appVer-windows-x64-$mode.zip"
+          Compress-Archive -Path "build/windows/x64/runner/$outMode/*" -DestinationPath $outZip -Force
+          Get-Item $outZip | Format-List Name, Length
+
+      - name: Upload Windows x64 ZIP
+        uses: actions/upload-artifact@v4
+        with:
+          name: veherego-windows-x64-${{ github.event.inputs.build_mode || 'release' }}
+          path: veherego/veherego/release_assets/*.zip
+          retention-days: 14
+
+  build_windows_arm64:
+    name: Build Windows ARM64 (ZIP)
+    if: github.event.inputs.platforms == 'all' || github.event.inputs.platforms == 'windows-arm64' || github.event.inputs.platforms == ''
+    runs-on: windows-11-arm
+    timeout-minutes: 45
+    steps:
+      - name: Checkout VehereGo (PAK-DEV)
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/veherego
+          ref: PAK-DEV
+          path: veherego
+          token: ${{ secrets.GH_PAT }}
+          fetch-depth: 1
+
+      - name: Checkout packages
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/packages
+          path: packages
+          token: ${{ secrets.GH_PAT }}
+          submodules: false
+          fetch-depth: 1
+
+      - name: Checkout material_ui
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/material_ui
+          path: material_ui
+          token: ${{ secrets.GH_PAT }}
+          fetch-depth: 1
+
+      - name: Sync packages into veherego/packages
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path veherego/packages | Out-Null
+          Get-ChildItem -Path packages -Force | ForEach-Object {
+            $dest = Join-Path "veherego/packages" $_.Name
+            if (-not (Test-Path $dest)) {
+              Copy-Item -Path $_.FullName -Destination $dest -Recurse -Force
+            }
+          }
+
+      - name: Write material_ui override
+        shell: pwsh
+        run: |
+          @"
+          dependency_overrides:
+            material_ui:
+              path: ../material_ui
+          "@ | Set-Content -Path veherego/pubspec_overrides.yaml -Encoding UTF8
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          architecture: arm64
+          cache: true
+
+      - name: Resolve dependencies
+        working-directory: veherego
+        shell: pwsh
+        run: |
+          flutter --version
+          flutter pub get
+
+      - name: Build Windows ARM64 and package ZIP
+        working-directory: veherego/veherego
+        shell: pwsh
+        run: |
+          flutter config --enable-windows-desktop
+          $mode = if ("${{ github.event.inputs.build_mode }}") { "${{ github.event.inputs.build_mode }}" } else { "release" }
+          $line = Get-Content pubspec.yaml | Where-Object { $_ -match '^version:' } | Select-Object -First 1
+          $baseVer = if ($line -match 'version:\s*([0-9]+\.[0-9]+\.[0-9]+)') { $matches[1] } else { '1.0.0' }
+          $appVer = "$baseVer.${{ github.run_number }}"
+          flutter build windows "--$mode" --no-tree-shake-icons `
+            --build-name="$appVer" `
+            --build-number="${{ github.run_number }}"
+          New-Item -ItemType Directory -Force -Path release_assets | Out-Null
+          $outMode = if ($mode -eq "debug") { "Debug" } else { "Release" }
+          $outZip = "release_assets/veherego-v$appVer-windows-arm64-$mode.zip"
+          if (Test-Path "build/windows/arm64/runner/$outMode") {
+            $bundleDir = "build/windows/arm64/runner/$outMode"
+          } else {
+            $bundleDir = (Get-ChildItem -Path "build/windows" -Directory -Filter "$outMode" -Recurse | Select-Object -First 1).FullName
+          }
+          Compress-Archive -Path "$bundleDir/*" -DestinationPath $outZip -Force
+          Get-Item $outZip | Format-List Name, Length
+
+      - name: Upload Windows ARM64 ZIP
+        uses: actions/upload-artifact@v4
+        with:
+          name: veherego-windows-arm64-${{ github.event.inputs.build_mode || 'release' }}
+          path: veherego/veherego/release_assets/*.zip
+          retention-days: 14
+
+  build_macos:
+    name: Build macOS (ZIP)
+    if: github.event.inputs.platforms == 'all' || github.event.inputs.platforms == 'macos' || github.event.inputs.platforms == ''
+    runs-on: macos-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout VehereGo (PAK-DEV)
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/veherego
+          ref: PAK-DEV
+          path: veherego
+          token: ${{ secrets.GH_PAT }}
+          fetch-depth: 1
+
+      - name: Checkout packages
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/packages
+          path: packages
+          token: ${{ secrets.GH_PAT }}
+          submodules: false
+          fetch-depth: 1
+
+      - name: Checkout material_ui
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/material_ui
+          path: material_ui
+          token: ${{ secrets.GH_PAT }}
+          fetch-depth: 1
+
+      - name: Sync packages into veherego/packages
+        run: |
+          mkdir -p veherego/packages
+          cp -rn packages/* veherego/packages/ 2>/dev/null || true
+
+      - name: Write material_ui override
+        run: |
+          cat <<'EOF' > veherego/pubspec_overrides.yaml
+          dependency_overrides:
+            material_ui:
+              path: ../material_ui
+          EOF
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Resolve dependencies
+        working-directory: veherego
+        run: |
+          flutter --version
+          flutter pub get
+
+      - name: Build macOS and package ZIP
+        working-directory: veherego/veherego
+        run: |
+          flutter config --enable-macos-desktop
+          MODE="${{ github.event.inputs.build_mode }}"
+          MODE="${MODE:-release}"
+          BASE_VER=$(grep '^version:' pubspec.yaml | sed -E 's/version:[[:space:]]*([0-9]+\.[0-9]+\.[0-9]+).*/\1/')
+          BASE_VER="${BASE_VER:-1.0.0}"
+          APP_VER="${BASE_VER}.${{ github.run_number }}"
+          flutter build macos "--${MODE}" --no-tree-shake-icons \
+            --build-name="${APP_VER}" \
+            --build-number="${{ github.run_number }}"
+          mkdir -p release_assets
+          PRODUCT_DIR="build/macos/Build/Products/$([ "$MODE" = "debug" ] && echo Debug || echo Release)"
+          APP_PATH=$(find "${PRODUCT_DIR}" -maxdepth 1 -name "*.app" | head -n 1)
+          if [ -z "${APP_PATH}" ]; then
+            echo "No .app found in ${PRODUCT_DIR}"
+            exit 1
+          fi
+          APP_NAME=$(basename "${APP_PATH}")
+          OUT_ZIP="${GITHUB_WORKSPACE}/veherego/veherego/release_assets/veherego-v${APP_VER}-macos-${MODE}.zip"
+          (cd "${PRODUCT_DIR}" && ditto -c -k --sequesterRsrc --keepParent "${APP_NAME}" "${OUT_ZIP}")
+          ls -lh "${OUT_ZIP}"
+
+      - name: Upload macOS ZIP
+        uses: actions/upload-artifact@v4
+        with:
+          name: veherego-macos-${{ github.event.inputs.build_mode || 'release' }}
+          path: veherego/veherego/release_assets/*.zip
+          retention-days: 14
