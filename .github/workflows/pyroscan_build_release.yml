@@ -51,11 +51,11 @@ jobs:
       - name: Install cargo-ndk
         run: cargo install cargo-ndk
 
-      - name: Build Rust PDF engine (Android)
-        working-directory: packages/pdf/pyro_pdf_rust/native
+      - name: Build Rust PDF engines (Android)
         run: |
-          mkdir -p ../../../../pyroscan/android/app/src/main/jniLibs
-          cargo ndk -t arm64-v8a -t armeabi-v7a -t x86_64 -o ../../../../pyroscan/android/app/src/main/jniLibs build --release
+          mkdir -p pyroscan/android/app/src/main/jniLibs
+          (cd packages/pdf/pyro_pdf_rust/native && cargo ndk -t arm64-v8a -t armeabi-v7a -t x86_64 -o ../../../../pyroscan/android/app/src/main/jniLibs build --release)
+          (cd packages/pdf/pyro_pdf_paperbat/native && cargo ndk -t arm64-v8a -t armeabi-v7a -t x86_64 -o ../../../../pyroscan/android/app/src/main/jniLibs build --release)
 
       - name: Set up Flutter
         uses: subosito/flutter-action@v2
@@ -104,9 +104,10 @@ jobs:
         with:
           targets: aarch64-apple-ios
 
-      - name: Build Rust PDF engine (iOS)
-        working-directory: packages/pdf/pyro_pdf_rust/native
-        run: cargo build --release --target aarch64-apple-ios
+      - name: Build Rust PDF engines (iOS)
+        run: |
+          (cd packages/pdf/pyro_pdf_rust/native && cargo build --release --target aarch64-apple-ios)
+          (cd packages/pdf/pyro_pdf_paperbat/native && cargo build --release --target aarch64-apple-ios)
 
       - name: Set up Flutter
         uses: subosito/flutter-action@v2
@@ -122,11 +123,12 @@ jobs:
         working-directory: pyroscan
         run: flutter build ios --release --no-codesign
 
-      - name: Bundle Rust PDF dylib & Package IPA
+      - name: Bundle Rust PDF dylibs & Package IPA
         working-directory: pyroscan
         run: |
           mkdir -p build/ios/iphoneos/Runner.app/Frameworks
           cp ../packages/pdf/pyro_pdf_rust/native/target/aarch64-apple-ios/release/libpyro_pdf_rust.dylib build/ios/iphoneos/Runner.app/Frameworks/
+          cp ../packages/pdf/pyro_pdf_paperbat/native/target/aarch64-apple-ios/release/libpyro_pdf_paperbat.dylib build/ios/iphoneos/Runner.app/Frameworks/
           mkdir -p Payload
           cp -r build/ios/iphoneos/Runner.app Payload/
           zip -r pyroscan-ios-unsigned.ipa Payload
@@ -136,6 +138,63 @@ jobs:
         with:
           name: pyroscan-ios
           path: pyroscan/pyroscan-ios-unsigned.ipa
+
+  build_macos:
+    name: Build macOS
+    runs-on: macos-latest
+    steps:
+      - name: Checkout pyroscan
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/pyroscan
+          path: pyroscan
+          token: ${{ secrets.GH_PAT || github.token }}
+
+      - name: Checkout packages
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/packages
+          path: packages
+          token: ${{ secrets.GH_PAT || github.token }}
+
+      - name: Set up Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Build Rust PDF engines (macOS)
+        run: |
+          (cd packages/pdf/pyro_pdf_rust/native && cargo build --release)
+          (cd packages/pdf/pyro_pdf_paperbat/native && cargo build --release)
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: 'stable'
+          cache: true
+
+      - name: Install dependencies
+        working-directory: pyroscan
+        run: flutter pub get
+
+      - name: Build macOS
+        working-directory: pyroscan
+        run: flutter build macos --release
+
+      - name: Bundle Rust PDF dylibs & Package macOS ZIP
+        working-directory: pyroscan
+        run: |
+          APP_PATH=$(find build/macos/Build/Products/Release -maxdepth 1 -name "*.app" | head -n 1)
+          mkdir -p "$APP_PATH/Contents/Frameworks"
+          cp ../packages/pdf/pyro_pdf_rust/native/target/release/libpyro_pdf_rust.dylib "$APP_PATH/Contents/Frameworks/"
+          cp ../packages/pdf/pyro_pdf_paperbat/native/target/release/libpyro_pdf_paperbat.dylib "$APP_PATH/Contents/Frameworks/"
+          APP_DIR=$(dirname "$APP_PATH")
+          APP_NAME=$(basename "$APP_PATH")
+          (cd "$APP_DIR" && zip -r "$GITHUB_WORKSPACE/pyroscan/pyroscan-macos.zip" "$APP_NAME")
+
+      - name: Upload macOS artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: pyroscan-macos
+          path: pyroscan/pyroscan-macos.zip
 
   build_windows:
     name: Build Windows (x64)
@@ -158,9 +217,15 @@ jobs:
       - name: Set up Rust
         uses: dtolnay/rust-toolchain@stable
 
-      - name: Build Rust PDF engine (Windows)
-        working-directory: packages/pdf/pyro_pdf_rust/native
-        run: cargo build --release
+      - name: Build Rust PDF engines (Windows)
+        shell: pwsh
+        run: |
+          Push-Location packages/pdf/pyro_pdf_rust/native
+          cargo build --release
+          Pop-Location
+          Push-Location packages/pdf/pyro_pdf_paperbat/native
+          cargo build --release
+          Pop-Location
 
       - name: Set up Flutter
         uses: subosito/flutter-action@v2
@@ -176,11 +241,12 @@ jobs:
         working-directory: pyroscan
         run: flutter build windows --release
 
-      - name: Bundle Rust PDF DLL & Package Windows ZIP
+      - name: Bundle Rust PDF DLLs & Package Windows ZIP
         working-directory: pyroscan
         shell: pwsh
         run: |
           Copy-Item "../packages/pdf/pyro_pdf_rust/native/target/release/pyro_pdf_rust.dll" -Destination "build/windows/x64/runner/Release/"
+          Copy-Item "../packages/pdf/pyro_pdf_paperbat/native/target/release/pyro_pdf_paperbat.dll" -Destination "build/windows/x64/runner/Release/"
           Compress-Archive -Path "build/windows/x64/runner/Release/*" -DestinationPath "pyroscan-windows-x64.zip"
 
       - name: Upload Windows artifact
@@ -215,9 +281,10 @@ jobs:
       - name: Set up Rust
         uses: dtolnay/rust-toolchain@stable
 
-      - name: Build Rust PDF engine (Linux)
-        working-directory: packages/pdf/pyro_pdf_rust/native
-        run: cargo build --release
+      - name: Build Rust PDF engines (Linux)
+        run: |
+          (cd packages/pdf/pyro_pdf_rust/native && cargo build --release)
+          (cd packages/pdf/pyro_pdf_paperbat/native && cargo build --release)
 
       - name: Set up Flutter
         uses: subosito/flutter-action@v2
@@ -233,11 +300,12 @@ jobs:
         working-directory: pyroscan
         run: flutter build linux --release
 
-      - name: Bundle Rust PDF library & Package Linux tarball
+      - name: Bundle Rust PDF libraries & Package Linux tarball
         working-directory: pyroscan
         run: |
           mkdir -p build/linux/x64/release/bundle/lib
           cp ../packages/pdf/pyro_pdf_rust/native/target/release/libpyro_pdf_rust.so build/linux/x64/release/bundle/lib/
+          cp ../packages/pdf/pyro_pdf_paperbat/native/target/release/libpyro_pdf_paperbat.so build/linux/x64/release/bundle/lib/
           tar -czvf pyroscan-linux-x64.tar.gz -C build/linux/x64/release/bundle .
 
       - name: Upload Linux artifact
@@ -248,7 +316,7 @@ jobs:
 
   release:
     name: Publish GitHub Release
-    needs: [build_android, build_ios, build_windows, build_linux]
+    needs: [build_android, build_ios, build_macos, build_windows, build_linux]
     runs-on: ubuntu-latest
     steps:
       - name: Download all artifacts
@@ -275,5 +343,6 @@ jobs:
           files: |
             artifacts/pyroscan-android.apk
             artifacts/pyroscan-ios-unsigned.ipa
+            artifacts/pyroscan-macos.zip
             artifacts/pyroscan-windows-x64.zip
             artifacts/pyroscan-linux-x64.tar.gz
