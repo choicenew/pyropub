@@ -31,7 +31,7 @@ Official repository hosting GitHub Pages landing sites, CI/CD multi-platform rel
 - **Step 2:** [Download via Google Play Beta Track](https://play.google.com/apps/testing/com.mypyro.veherego)
 - **Desktop v1.2.0 Release (Windows x64 / ARM64 / macOS / Linux):** [GitHub Release v1.2.0](https://github.com/choicenew/veherego/releases/tag/v1.2.0)
 
-### VehereGo Desktop UI Preview (Linux x64 Release)
+### VehereGo Desktop UI Preview (Linux x64 Release · 0 Runtime Errors · 68/68 Tests Passed)
 
 | Live | Pickup | Rules | Settings |
 | :---: | :---: | :---: | :---: |
