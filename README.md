@@ -29,6 +29,13 @@ Official repository hosting GitHub Pages landing sites, CI/CD multi-platform rel
 
 - **Step 1:** [Join Google Group Community](https://groups.google.com/g/pyroapp/members)
 - **Step 2:** [Download via Google Play Beta Track](https://play.google.com/apps/testing/com.mypyro.veherego)
+- **Desktop v1.2.0 Release (Windows x64 / ARM64 / macOS / Linux):** [GitHub Release v1.2.0](https://github.com/choicenew/veherego/releases/tag/v1.2.0)
+
+### VehereGo Desktop UI Preview (Linux x64 Release)
+
+| Live | Pickup | Rules | Settings |
+| :---: | :---: | :---: | :---: |
+| ![Live](veherego/screenshots/linux_tab_live.png) | ![Pickup](veherego/screenshots/linux_tab_pickup.png) | ![Rules](veherego/screenshots/linux_tab_rules.png) | ![Settings](veherego/screenshots/linux_tab_settings.png) |
 
 ---
 
