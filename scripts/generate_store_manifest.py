@@ -124,6 +124,10 @@ def count_items_in_json_file(abs_path):
                     return len(data['patterns'])
                 if 'apps' in data and isinstance(data['apps'], list):
                     return len(data['apps'])
+                if 'domains' in data and isinstance(data['domains'], list):
+                    return len(data['domains'])
+                if 'service_providers' in data and isinstance(data['service_providers'], dict):
+                    return len(data['service_providers'])
                 if 'manifest_files' in data and isinstance(data['manifest_files'], list):
                     country_dir = os.path.dirname(abs_path)
                     total_c = 0
