@@ -1,6 +1,6 @@
 # PyroPub - Pyro Studio App Portal & Distribution Hub
 
-Official repository hosting GitHub Pages landing sites, CI/CD release automation, and Store listing assets for Pyro Studio Android applications.
+Official repository hosting GitHub Pages landing sites, CI/CD multi-platform release automation, and Store listing assets for Pyro Studio applications.
 
 ---
 
@@ -9,10 +9,19 @@ Official repository hosting GitHub Pages landing sites, CI/CD release automation
 | Application | Live GitHub Pages Site | Description |
 | :--- | :--- | :--- |
 | **App Navigation Portal** | [Portal Web Link](https://choicenew.github.io/pyropub/nav/index.html) | Central Ecosystem Directory |
+| **PyroScan** | [PyroScan Web Link](https://choicenew.github.io/pyropub/pyroscan/index.html) | Cross-Platform Book & Document Scanner (`rustpdf` + `paperbat` Rust PDF Engines) |
 | **VehereGo** | [VehereGo Web Link](https://choicenew.github.io/pyropub/veherego/index.html) | Status Bar Island, Parcel OCR & PKPass Wallet |
 | **PyroMagma Academic** | [PyroMagma Academic Link](https://choicenew.github.io/pyropub/pyromagma/index.html) | AI Literature Reader & Paper RAG Q&A |
 | **PyroMagma Reader** | [PyroMagma Reader Link](https://choicenew.github.io/pyropub/pyromagma/reader.html) | Legado Alternative, Free Novel/Manga AI Reader |
 | **YourCallYourRule** | [YourCallYourRule Link](https://choicenew.github.io/pyropub/yourcallyourrule/index.html) | Smart Call & SMS Blocker Firewall |
+
+---
+
+## 📸 PyroScan Preview
+
+| Onboarding | Book Scanner (Double Page) | Settings |
+| :---: | :---: | :---: |
+| ![PyroScan Onboarding](pyroscan/screenshots/01_onboarding_step1.png) | ![PyroScan Home](pyroscan/screenshots/04_home_double_page.png) | ![PyroScan Settings](pyroscan/screenshots/07_settings.png) |
 
 ---
 
@@ -26,9 +35,10 @@ Official repository hosting GitHub Pages landing sites, CI/CD release automation
 ## ⚙️ Repository Structure
 
 - `nav/` - Ecosystem Directory landing page
+- `pyroscan/` - PyroScan landing site and real UI screenshots
 - `veherego/` - VehereGo landing site and privacy policy
 - `pyromagma/` - PyroMagma Academic and Reader landing sites
 - `yourcallyourrule/` - YourCallYourRule landing site
 - `llms.txt` & `llms-full.txt` - AI indexing specifications
 - `sitemap.xml` & `robots.txt` - Web search engine sitemap and directives
-- `.github/workflows/` - CI/CD release & store listing sync workflows
+- `.github/workflows/` - Multi-platform CI/CD release & store listing sync workflows
