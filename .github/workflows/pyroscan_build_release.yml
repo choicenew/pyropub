@@ -302,12 +302,14 @@ jobs:
         working-directory: pyroscan
         run: flutter build linux --release
 
-      - name: Bundle Rust PDF libraries & Package Linux tarball
+      - name: Bundle Rust PDF & Dewarp libraries & Package Linux tarball
         working-directory: pyroscan
         run: |
-          mkdir -p build/linux/x64/release/bundle/lib
+          mkdir -p build/linux/x64/release/bundle/lib build/linux/x64/release/bundle/data/flutter_assets/assets
           cp ../packages/pdf/pyro_pdf_rust/native/target/release/libpyro_pdf_rust.so build/linux/x64/release/bundle/lib/
           cp ../packages/pdf/pyro_pdf_paperbat/native/target/release/libpyro_pdf_paperbat.so build/linux/x64/release/bundle/lib/
+          cp -P ../packages/dewarp/pyro_dewarp_flattener_ffi/native/*.so* build/linux/x64/release/bundle/lib/
+          cp ../packages/dewarp/pyro_dewarp_flattener_ffi/assets/flattener_dewarp.onnx build/linux/x64/release/bundle/data/flutter_assets/assets/
           tar -czvf pyroscan-linux-x64.tar.gz -C build/linux/x64/release/bundle .
 
       - name: Upload Linux artifact
