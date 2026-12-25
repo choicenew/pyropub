@@ -19,9 +19,9 @@ Official repository hosting GitHub Pages landing sites, CI/CD multi-platform rel
 
 ## 📸 PyroScan Preview
 
-| Onboarding | Book Scanner (Double Page) | Settings |
+| Scanner Workspace | PDF Studio (Rust) | Settings &amp; Engine Status |
 | :---: | :---: | :---: |
-| ![PyroScan Onboarding](pyroscan/screenshots/01_onboarding_step1.png) | ![PyroScan Home](pyroscan/screenshots/04_home_double_page.png) | ![PyroScan Settings](pyroscan/screenshots/07_settings.png) |
+| ![PyroScan Scanner](pyroscan/screenshots/02_scanner_home.png) | ![PyroScan PDF Studio](pyroscan/screenshots/05_pdf_studio.png) | ![PyroScan Settings](pyroscan/screenshots/06_settings.png) |
 
 ---
 
