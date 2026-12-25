@@ -52,6 +52,12 @@ Official repository hosting GitHub Pages landing sites, CI/CD multi-platform rel
 
 ---
 
-## PyroMagma Linux Screenshot
+## PyroMagma Linux Screenshots
 
-![PyroMagma Linux Home](pyromagma/screenshots/linux_home.png)
+| Dynamic Feed | My Bookshelf | Explore |
+| :---: | :---: | :---: |
+| ![Feed](pyromagma/screenshots/linux_feed.png) | ![Shelf](pyromagma/screenshots/linux_shelf.png) | ![Explore](pyromagma/screenshots/linux_explore.png) |
+
+| Almanac | System Settings |
+| :---: | :---: |
+| ![Almanac](pyromagma/screenshots/linux_almanac.png) | ![Settings](pyromagma/screenshots/linux_settings.png) |
