@@ -42,3 +42,9 @@ Official repository hosting GitHub Pages landing sites, CI/CD multi-platform rel
 - `llms.txt` & `llms-full.txt` - AI indexing specifications
 - `sitemap.xml` & `robots.txt` - Web search engine sitemap and directives
 - `.github/workflows/` - Multi-platform CI/CD release & store listing sync workflows
+
+---
+
+## PyroMagma Linux Screenshot
+
+![PyroMagma Linux Home](pyromagma/screenshots/linux_home.png)
