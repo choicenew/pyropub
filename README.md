@@ -31,11 +31,27 @@ Official repository hosting GitHub Pages landing sites, CI/CD multi-platform rel
 - **Step 2:** [Download via Google Play Beta Track](https://play.google.com/apps/testing/com.mypyro.veherego)
 - **Desktop v1.2.0 Release (Windows x64 / ARM64 / macOS / Linux):** [GitHub Release v1.2.0](https://github.com/choicenew/veherego/releases/tag/v1.2.0)
 
-### VehereGo Desktop UI Preview (Linux x64 Release · 0 Runtime Errors · 68/68 Tests Passed)
+### VehereGo Desktop 5-Tab &amp; Subscription Store Preview (Linux x64 Release · 68/68 Tests Passed)
 
-| Live | Pickup | Rules | Settings |
-| :---: | :---: | :---: | :---: |
-| ![Live](veherego/screenshots/linux_tab_live.png) | ![Pickup](veherego/screenshots/linux_tab_pickup.png) | ![Rules](veherego/screenshots/linux_tab_rules.png) | ![Settings](veherego/screenshots/linux_tab_settings.png) |
+| Live | Pickup | Rules |
+| :---: | :---: | :---: |
+| ![Live](veherego/screenshots/linux_tab_live.png) | ![Pickup](veherego/screenshots/linux_tab_pickup.png) | ![Rules](veherego/screenshots/linux_tab_rules.png) |
+
+| Scan (AI) | Settings | Subscription Store |
+| :---: | :---: | :---: |
+| ![Scan](veherego/screenshots/linux_tab_engines.png) | ![Settings](veherego/screenshots/linux_tab_settings.png) | ![Store](veherego/screenshots/linux_store_loaded.png) |
+
+### VehereGo Mobile 5-Tab Preview (420&times;840)
+
+| Live | Pickup | Rules | Scan | Settings |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Mobile Live](veherego/screenshots/mobile_tab_live.png) | ![Mobile Pickup](veherego/screenshots/mobile_tab_pickup.png) | ![Mobile Rules](veherego/screenshots/mobile_tab_rules.png) | ![Mobile Scan](veherego/screenshots/mobile_tab_engines.png) | ![Mobile Settings](veherego/screenshots/mobile_tab_settings.png) |
+
+### VehereGo Standalone Ticket Passes &amp; Recap Poster (2x Golden Tests · 4/4 Passed)
+
+| Pickup Pass | 3D Flip QR | Picked Stamp | Recap Poster | Boarding Pass |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Pickup Pass](veherego/screenshots/ticketcher_pickup_pass_front.png) | ![QR Back](veherego/screenshots/ticketcher_pickup_pass_back.png) | ![Picked Stamp](veherego/screenshots/ticketcher_pickup_pass_used.png) | ![Recap Poster](veherego/screenshots/ticketcher_pickup_recap_poster.png) | ![Boarding Pass](veherego/screenshots/ticketcher_travel_boarding_pass.png) |
 
 ---
 
