@@ -58,6 +58,10 @@ Official repository hosting GitHub Pages landing sites, CI/CD multi-platform rel
 | :---: | :---: | :---: |
 | ![Feed](pyromagma/screenshots/linux_feed.png) | ![Shelf](pyromagma/screenshots/linux_shelf.png) | ![Explore](pyromagma/screenshots/linux_explore.png) |
 
-| Almanac | System Settings |
-| :---: | :---: |
-| ![Almanac](pyromagma/screenshots/linux_almanac.png) | ![Settings](pyromagma/screenshots/linux_settings.png) |
+| Almanac | System Settings | Pomodoro |
+| :---: | :---: | :---: |
+| ![Almanac](pyromagma/screenshots/linux_almanac.png) | ![Settings](pyromagma/screenshots/linux_settings.png) | ![Pomodoro](pyromagma/screenshots/linux_pomodoro.png) |
+
+| Collections (Desktop Adaptive) |
+| :---: |
+| ![Collections](pyromagma/screenshots/linux_shelf_collections.png) |
