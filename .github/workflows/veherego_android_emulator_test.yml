@@ -137,12 +137,10 @@ jobs:
             adb logcat -c
             adb shell monkey -p com.mypyro.veherego -c android.intent.category.LAUNCHER 1
             sleep 12
-            PID=$(adb shell pidof com.mypyro.veherego || true)
-            echo "Running PID: $PID"
             adb exec-out screencap -p > emulator_home.png || true
             adb logcat -d -s AndroidRuntime:E flutter:E > emulator_errors.log || true
             cat emulator_errors.log
-            test -n "$PID"
+            adb shell pidof com.mypyro.veherego | grep -q '[0-9]'
             ! grep -q "FATAL EXCEPTION" emulator_errors.log
 
       - name: Upload Emulator Artifacts
