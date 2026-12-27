@@ -19,9 +19,9 @@ Official repository hosting GitHub Pages landing sites, CI/CD multi-platform rel
 
 ## 📸 PyroScan Preview
 
-| Scanner Workspace | PDF Studio (Rust) | Settings &amp; Engine Status |
+| Scanner (Manual / Auto) | Archival Receipt Card | PDF Studio (Rust) |
 | :---: | :---: | :---: |
-| ![PyroScan Scanner](pyroscan/screenshots/02_scanner_home.png) | ![PyroScan PDF Studio](pyroscan/screenshots/05_pdf_studio.png) | ![PyroScan Settings](pyroscan/screenshots/06_settings.png) |
+| ![PyroScan Scanner](pyroscan/screenshots/02_scanner_manual.png) | ![PyroScan Receipt Card](pyroscan/screenshots/05_receipt_share_card.png) | ![PyroScan PDF Studio](pyroscan/screenshots/06_pdf_studio.png) |
 
 ---
 
