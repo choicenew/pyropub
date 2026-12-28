@@ -142,6 +142,13 @@ jobs:
             cat emulator_errors.log
             adb shell pidof com.mypyro.veherego | grep -q '[0-9]'
             ! grep -q "FATAL EXCEPTION" emulator_errors.log
+            echo "=== meminfo ===" > emulator_perf.log
+            adb shell dumpsys meminfo com.mypyro.veherego >> emulator_perf.log || true
+            echo "=== gfxinfo ===" >> emulator_perf.log
+            adb shell dumpsys gfxinfo com.mypyro.veherego >> emulator_perf.log || true
+            echo "=== top ===" >> emulator_perf.log
+            adb shell top -n 1 -b | grep -i veherego >> emulator_perf.log || true
+            head -n 80 emulator_perf.log || true
 
       - name: Upload Emulator Artifacts
         if: always()
@@ -151,3 +158,4 @@ jobs:
           path: |
             emulator_home.png
             emulator_errors.log
+            emulator_perf.log
