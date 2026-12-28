@@ -1,6 +1,6 @@
 # 🌐 多源翻译语言 Difference 差异比对报告 (Autonym 母语版)
 
-- **比对时间**: `2026-12-21 04:49:33`
+- **比对时间**: `2026-12-28 05:31:23`
 - **合并总语言条目**: `609` 种
 
 ### 各翻译源 Difference 明细表
@@ -10,8 +10,8 @@
 | `alibaba` | 221 | 221 | 221 | `100.0%` | ✓ 完全一致 (100% 重合) | - | - |
 | `apertium` | 46 | 46 | 46 | `100.0%` | ✓ 完全一致 (100% 重合) | - | - |
 | `argos` | 51 | 51 | 51 | `100.0%` | ✓ 完全一致 (100% 重合) | - | - |
-| `baidu` | 0 | 210 | 0 | `100.0%` | ✨ 新增扩展 (+210) | `+ach`, `+afr`, `+aka`, `+alb`, `+amh`, `+ara` 等 210 个 | - |
-| `bing` | 179 | 0 | 0 | `0.0%` | ✕ 抓取异常 (401 Client Error: Unauthorized for url: https://www.bing.com/ttranslatev3?isVertical=1&&IG=5D56AF5D7F6C4B31B8450FADAC80F55E&IID=translator.5026) | - | `-ace`, `-af`, `-am`, `-ar`, `-arb`, `-ary` 等 179 个 |
+| `baidu` | 210 | 0 | 0 | `0.0%` | ✕ 抓取异常 (The function baidu() has been not certified yet. Please read for details: Status of Translator on this webpage(https://github.com/UlionTse/translators#supported-translation-services).) | - | `-ach`, `-afr`, `-aka`, `-alb`, `-amh`, `-ara` 等 210 个 |
+| `bing` | 179 | 179 | 179 | `100.0%` | ✓ 完全一致 (100% 重合) | - | - |
 | `caiyun` | 20 | 20 | 20 | `100.0%` | ✓ 完全一致 (100% 重合) | - | - |
 | `cloudTranslation` | 37 | 37 | 37 | `100.0%` | ✓ 完全一致 (100% 重合) | - | - |
 | `deepl` | 33 | 3 | 3 | `9.1%` | ⚠️ 差异突变(相似度 9.1% < 40%，触发保护) | - | `-ar`, `-bg`, `-cs`, `-da`, `-de`, `-el` 等 30 个 |
@@ -29,11 +29,11 @@
 | `mglip` | 3 | 3 | 3 | `100.0%` | ✓ 完全一致 (100% 重合) | - | - |
 | `mirai` | 0 | 0 | 0 | `0.0%` | ✕ 抓取异常 (The function mirai() has been not certified yet. Please read for details: Status of Translator on this webpage(https://github.com/UlionTse/translators#supported-translation-services).) | - | - |
 | `modernMt` | 200 | 0 | 0 | `0.0%` | ✕ 抓取异常 (403 Client Error: Forbidden for url: https://webapi.modernmt.com/translate) | - | `-ace`, `-af`, `-ak`, `-als`, `-am`, `-ar` 等 200 个 |
-| `myMemory` | 0 | 0 | 0 | `0.0%` | ✕ 抓取异常 (403 Client Error: Forbidden for url: https://mymemory.translated.net/api/ajaxfetch?q=%E4%BD%A0%E5%A5%BD%E3%80%82%0A%E6%AC%A2%E8%BF%8E%E4%BD%A0%EF%BC%81&langpair=zh-CN%7Cen-GB&mtonly=1) | - | - |
+| `myMemory` | 0 | 0 | 0 | `0.0%` | ✕ 抓取异常 (Unsupported to_language[en-GB] in ['auto', 'en', 'zh-CN'].) | - | - |
 | `niutrans` | 0 | 0 | 0 | `0.0%` | ✕ 抓取异常 (The function niutrans() has been not certified yet. Please read for details: Status of Translator on this webpage(https://github.com/UlionTse/translators#supported-translation-services).) | - | - |
 | `papago` | 0 | 0 | 0 | `0.0%` | ✕ 抓取异常 ('NoneType' object has no attribute 'group') | - | - |
 | `qqFanyi` | 0 | 0 | 0 | `0.0%` | ✕ 抓取异常 (The function qqFanyi() has been not certified yet. Please read for details: Status of Translator on this webpage(https://github.com/UlionTse/translators#supported-translation-services).) | - | - |
-| `qqTranSmart` | 135 | 0 | 0 | `0.0%` | ✕ 抓取异常 (HTTPSConnectionPool(host='transmart.qq.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7f7bf46824d0>, 'Connection to transmart.qq.com timed out. (connect timeout=None)'))) | - | `-ach`, `-af`, `-ak`, `-am`, `-an`, `-ar` 等 135 个 |
+| `qqTranSmart` | 135 | 0 | 0 | `0.0%` | ✕ 抓取异常 (HTTPSConnectionPool(host='transmart.qq.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7f4ddc97a560>, 'Connection to transmart.qq.com timed out. (connect timeout=None)'))) | - | `-ach`, `-af`, `-ak`, `-am`, `-an`, `-ar` 等 135 个 |
 | `reverso` | 43 | 43 | 43 | `100.0%` | ✓ 完全一致 (100% 重合) | - | - |
 | `sogou` | 20 | 20 | 20 | `100.0%` | ✓ 完全一致 (100% 重合) | - | - |
 | `sysTran` | 70 | 70 | 70 | `100.0%` | ✓ 完全一致 (100% 重合) | - | - |
