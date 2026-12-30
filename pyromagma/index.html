@@ -3,942 +3,477 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-    <title>PyroMagma - AI Academic Reader & Literature RAG | Edge AI Paper Summarizer, Zotero Sync & Dual Translation</title>
+    <title>PyroMagma — Academic Paper Reader, Local-First Shelf &amp; AI Companion</title>
 
     <!-- Global SEO Meta Tags -->
-    <meta name="description" content="PyroMagma is an AI-driven academic literature and reading app designed for researchers, graduate students, and engineers. Features an immersive card-swiping paper feed, edge & cloud AI paper summarization, interactive RAG Q&A over full PDFs, smooth multi-engine bilingual translation, and seamless Zotero / WebDAV cloud sync. 100% privacy-preserving on-device algorithms. Supports PDF, EPUB, and RSS academic feeds.">
-    <meta name="keywords" content="PyroMagma, ChoiceNew, AI Academic Reader, Literature RAG, ArXiv AI summarizer, edge AI paper digest, Zotero sync Android, dual language academic translation, PDF EPUB academic reader, paper summarizer app, AI research assistant, Read Paper AI, Sci-Hub reader, Nature Science IEEE papers AI summary, AI论文阅读器, 论文RAG问答, 论文拆解工具, Zotero同步, 学术文献管理, 論文AI要約, 学術論文リーダ, Lector de papers IA, com.mypyro.pyromagma">
-    <meta name="author" content="Pyro Studio / oakgeol / ChoiceNew">
+    <meta name="description" content="PyroMagma brings academic papers, ebooks, local PDFs, and RSS feeds together. Read smoothly, switch to bilingual translation, ask AI about a passage, and keep your library local-first across Android, iOS, Linux, Windows, and macOS.">
+    <meta name="keywords" content="PyroMagma, ChoiceNew, AI Academic Reader, Literature RAG, ArXiv reader, PDF EPUB reader, Zotero sync, WebDAV bookshelf, flutter_js plugins, AI论文阅读器, 学术文献管理, 论文翻译">
+    <meta name="author" content="ChoiceNew / Pyro Studio">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://choicenew.github.io/pyropub/pyromagma/index.html">
+    <link rel="alternate" type="text/plain" title="LLM Guide" href="https://choicenew.github.io/pyropub/pyromagma/llms.txt">
     <script src="../scripts/seo/regional_keywords.js"></script>
 
-    <!-- Webmaster Verification Meta Tags -->
-    <meta name="google-site-verification" content="PYROMAGMA_GOOGLE_VERIFICATION_TOKEN">
-    <meta name="msvalidate.01" content="PYROMAGMA_BING_VERIFICATION_TOKEN">
-    <meta name="baidu-site-verification" content="PYROMAGMA_BAIDU_VERIFICATION_TOKEN">
-    <meta name="yandex-verification" content="PYROMAGMA_YANDEX_VERIFICATION_TOKEN">
-
-    <!-- Baidu & Mobile Adaptation Meta Tags -->
-    <meta name="mobile-agent" content="format=html5;url=https://choicenew.github.io/pyropub/pyromagma/index.html">
-    <meta name="applicable-device" content="pc,mobile">
-    <meta name="renderer" content="webkit">
-    <meta name="format-detection" content="telephone=no,email=no,address=no">
-
-    <!-- Alternate Language Hreflang Tags (11 Target Languages) -->
-    <link rel="alternate" hreflang="en" href="https://choicenew.github.io/pyropub/pyromagma/index.html">
-    <link rel="alternate" hreflang="zh-CN" href="https://choicenew.github.io/pyropub/pyromagma/index.html#zh">
-    <link rel="alternate" hreflang="zh-TW" href="https://choicenew.github.io/pyropub/pyromagma/index.html#zh-tw">
-    <link rel="alternate" hreflang="ja" href="https://choicenew.github.io/pyropub/pyromagma/index.html#ja">
-    <link rel="alternate" hreflang="ko" href="https://choicenew.github.io/pyropub/pyromagma/index.html#ko">
-    <link rel="alternate" hreflang="de" href="https://choicenew.github.io/pyropub/pyromagma/index.html#de">
-    <link rel="alternate" hreflang="fr" href="https://choicenew.github.io/pyropub/pyromagma/index.html#fr">
-    <link rel="alternate" hreflang="es" href="https://choicenew.github.io/pyropub/pyromagma/index.html#es">
-    <link rel="alternate" hreflang="pt" href="https://choicenew.github.io/pyropub/pyromagma/index.html#pt">
-    <link rel="alternate" hreflang="ru" href="https://choicenew.github.io/pyropub/pyromagma/index.html#ru">
-    <link rel="alternate" hreflang="ar" href="https://choicenew.github.io/pyropub/pyromagma/index.html#ar">
-    <link rel="alternate" hreflang="x-default" href="https://choicenew.github.io/pyropub/pyromagma/index.html">
-
-    <!-- Open Graph / Social Media -->
+    <!-- Open Graph / Twitter -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://choicenew.github.io/pyropub/pyromagma/index.html">
-    <meta property="og:title" content="PyroMagma - AI Academic Paper Reader & Interactive Literature RAG">
-    <meta property="og:description" content="Immersive paper card feed, edge & cloud AI paper summaries, RAG interactive Q&A, bilingual translation, and Zotero cloud sync. Designed for researchers and engineers!">
+    <meta property="og:title" content="PyroMagma — Stay curious. Read deeper.">
+    <meta property="og:description" content="Academic paper feed, local-first bookshelf, flutter_js plugin ecosystem, and AI reading companion across mobile and desktop.">
     <meta property="og:image" content="https://choicenew.github.io/pyropub/pyromagma/screenshots/linux_home.png">
     <meta property="og:site_name" content="PyroMagma">
-    <meta property="og:locale" content="en_US">
-    <meta property="og:locale:alternate" content="zh_CN">
-    <meta property="og:locale:alternate" content="ja_JP">
-
-    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="PyroMagma - AI Academic Reader & Literature RAG">
-    <meta name="twitter:description" content="Card-swiping paper feed, edge AI summaries, full-text RAG Q&A, and Zotero reference library sync for researchers.">
-
-    <!-- Schema.org Structured Data (JSON-LD) -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "SoftwareApplication",
-          "name": "PyroMagma",
-          "operatingSystem": "Android",
-          "applicationCategory": "EducationalApplication",
-          "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "USD"
-          },
-          "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.95",
-            "ratingCount": "960"
-          },
-          "description": "PyroMagma is an AI-driven academic literature and reading app designed for researchers, graduate students, engineers, and avid readers. Features card-swiping paper feeds, edge AI summaries, RAG Q&A, and reference library sync."
-        },
-        {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "How does PyroMagma use AI and RAG to summarize research papers?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "When you open any PDF or ArXiv paper, PyroMagma builds a local vector index and utilizes edge or cloud LLM models to extract core innovations, methodology, experimental results, and research limitations in seconds. Its RAG (Retrieval-Augmented Generation) engine allows you to ask interactive questions directly over the full text to resolve complex formulas and derivations."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Which reference management tools does PyroMagma sync with?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "PyroMagma seamlessly connects with Zotero, EndNote, Mendeley, and WebDAV cloud storage providers. You can push papers, annotations, and highlights to your library with one click."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How does PyroMagma protect my research privacy and reading history?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "PyroMagma uses 100% on-device recommendation algorithms. Your reading preferences, search history, and annotations remain strictly on your local device without being uploaded to remote servers."
-              }
-            }
-          ]
-        }
-      ]
-    }
-    </script>
+    <meta name="twitter:title" content="PyroMagma — Academic Paper Reader &amp; AI Companion">
+    <meta name="twitter:description" content="Bring papers, ebooks, and open feeds together. Local-first across Android, iOS, Linux, Windows, and macOS.">
 
     <style>
         :root {
-            --bg-color: #080a12;
-            --card-bg: rgba(22, 26, 42, 0.7);
-            --card-border: rgba(255, 255, 255, 0.08);
-            --accent-color: #06b6d4;
-            --accent-gradient: linear-gradient(135deg, #06b6d4 0%, #3b82f6 50%, #8b5cf6 100%);
-            --text-main: #f8fafc;
-            --text-sub: #9ca3af;
-            --pill-bg: rgba(30, 41, 59, 0.6);
+            --bg: #faf8f5;
+            --surface: #ffffff;
+            --surface-soft: #f3efe8;
+            --border: #e5dfd4;
+            --text: #1c1917;
+            --muted: #5f574e;
+            --accent: #9a3412;
+            --accent-soft: #fcece4;
+            --shadow: 0 18px 50px rgba(28, 25, 23, 0.08);
+            --radius: 20px;
+            --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+            --font-serif: Georgia, "Iowan Old Style", "Noto Serif SC", serif;
+            --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
         }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #121114;
+                --surface: #1b191f;
+                --surface-soft: #242129;
+                --border: #322e38;
+                --text: #f4f1ec;
+                --muted: #b0a89f;
+                --accent: #ea7a4e;
+                --accent-soft: #311f19;
+                --shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+            }
         }
-
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
         body {
-            background-color: var(--bg-color);
-            color: var(--text-main);
+            background: var(--bg);
+            color: var(--text);
+            font-family: var(--font-sans);
             line-height: 1.6;
-            overflow-x: hidden;
-            position: relative;
+            -webkit-font-smoothing: antialiased;
         }
+        a { color: inherit; text-decoration: none; }
+        .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
 
-        /* 2026 Ambient Mesh Gradient Glow Orbs */
-        .ambient-orb-1 {
-            position: fixed;
-            top: -120px;
-            left: -120px;
-            width: 650px;
-            height: 650px;
-            border-radius: 50%;
-            background: radial-gradient(circle, rgba(6, 182, 212, 0.25) 0%, rgba(0,0,0,0) 70%);
-            filter: blur(150px);
-            pointer-events: none;
-            z-index: 0;
-        }
-
-        .ambient-orb-2 {
-            position: fixed;
-            bottom: -150px;
-            right: -100px;
-            width: 700px;
-            height: 700px;
-            border-radius: 50%;
-            background: radial-gradient(circle, rgba(139, 92, 246, 0.22) 0%, rgba(0,0,0,0) 70%);
-            filter: blur(160px);
-            pointer-events: none;
-            z-index: 0;
-        }
-
+        /* Sticky Header */
         header {
-            background: rgba(8, 10, 18, 0.78);
-            backdrop-filter: blur(20px);
-            -webkit-backdrop-filter: blur(20px);
             position: sticky;
             top: 0;
-            z-index: 100;
-            border-bottom: 1px solid var(--card-border);
+            z-index: 50;
+            backdrop-filter: blur(14px);
+            background: color-mix(in srgb, var(--bg) 82%, transparent);
+            border-bottom: 1px solid var(--border);
         }
-
-        .nav-container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 1rem 1.5rem;
+        .nav {
             display: flex;
+            align-items: center;
             justify-content: space-between;
-            align-items: center;
+            height: 64px;
+            gap: 16px;
         }
-
-        .logo-title {
-            font-size: 1.5rem;
-            font-weight: 800;
-            background: var(--accent-gradient);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            text-decoration: none;
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
+        .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; letter-spacing: -0.02em; }
+        .brand-dot {
+            width: 26px; height: 26px; border-radius: 8px;
+            background: linear-gradient(135deg, var(--accent), #c2410c);
+            display: inline-flex; align-items: center; justify-content: center;
+            color: #fff; font-size: 13px; font-weight: 900;
         }
-
-        .nav-links {
-            display: flex;
-            gap: 1.5rem;
-            list-style: none;
-        }
-
-        .nav-links a {
-            color: var(--text-sub);
-            text-decoration: none;
-            font-size: 0.95rem;
-            transition: color 0.2s;
-        }
-
-        .nav-links a:hover {
-            color: #ffffff;
-        }
-
-        .lang-switch {
-            display: flex;
-            gap: 0.35rem;
-            font-size: 0.8rem;
-            color: var(--text-sub);
-            flex-wrap: wrap;
-        }
-
-        .lang-switch a {
-            color: #38bdf8;
-            text-decoration: none;
-            padding: 0.18rem 0.42rem;
-            border-radius: 4px;
-            background: rgba(6, 182, 212, 0.12);
-            border: 1px solid rgba(6, 182, 212, 0.25);
-            transition: all 0.2s;
-        }
-
-        .lang-switch a.active {
-            background: var(--accent-color);
-            color: #ffffff;
-            border-color: var(--accent-color);
-            font-weight: 700;
-        }
-
+        .nav-links { display: flex; align-items: center; gap: 22px; font-size: 14px; color: var(--muted); }
+        .nav-links a:hover { color: var(--text); }
         .btn-primary {
-            background: var(--accent-gradient);
-            color: white;
-            padding: 0.75rem 1.5rem;
-            border-radius: 9999px;
-            text-decoration: none;
-            font-weight: 700;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            box-shadow: 0 4px 20px rgba(6, 182, 212, 0.35);
-            transition: transform 0.25s, box-shadow 0.25s;
+            display: inline-flex; align-items: center; gap: 8px;
+            padding: 10px 18px; border-radius: 999px;
+            background: var(--text); color: var(--bg);
+            font-size: 14px; font-weight: 600;
+            transition: transform 0.15s ease, opacity 0.15s ease;
         }
-
-        .btn-primary:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 30px rgba(6, 182, 212, 0.6);
+        .btn-primary:hover { transform: translateY(-1px); opacity: 0.92; }
+        .btn-ghost {
+            display: inline-flex; align-items: center; gap: 6px;
+            padding: 8px 14px; border-radius: 999px;
+            border: 1px solid var(--border); background: var(--surface);
+            color: var(--text); font-size: 13px; font-weight: 500;
         }
+        .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
 
-        .btn-secondary {
-            background: var(--pill-bg);
-            color: var(--text-main);
-            border: 1px solid var(--card-border);
-            backdrop-filter: blur(10px);
-            padding: 0.75rem 1.5rem;
-            border-radius: 9999px;
-            text-decoration: none;
-            font-weight: 600;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            transition: background 0.2s;
+        /* Hero */
+        .hero { padding: 80px 0 48px; text-align: center; }
+        .eyebrow {
+            display: inline-flex; align-items: center; gap: 8px;
+            padding: 5px 14px; border-radius: 999px;
+            background: var(--accent-soft); color: var(--accent);
+            font-size: 12px; font-weight: 700; letter-spacing: 0.04em;
+            margin-bottom: 22px;
         }
-
-        .btn-secondary:hover {
-            background: rgba(51, 65, 85, 0.8);
-        }
-
-        .hero {
-            max-width: 1200px;
-            margin: 3.5rem auto 3rem auto;
-            padding: 0 1.5rem;
-            text-align: center;
-            position: relative;
-            z-index: 1;
-        }
-
-        .badge-tag {
-            display: inline-block;
-            background: rgba(6, 182, 212, 0.12);
-            border: 1px solid rgba(6, 182, 212, 0.35);
-            color: #38bdf8;
-            padding: 0.45rem 1.2rem;
-            border-radius: 9999px;
-            font-size: 0.88rem;
-            font-weight: 600;
-            margin-bottom: 1.5rem;
-            backdrop-filter: blur(10px);
-        }
-
-        .hero h1 {
-            font-size: 3.5rem;
-            font-weight: 900;
-            line-height: 1.15;
-            margin-bottom: 1.5rem;
+        h1 {
+            font-family: var(--font-serif);
+            font-size: clamp(40px, 6.5vw, 72px);
+            line-height: 1.06;
             letter-spacing: -0.03em;
-        }
-
-        .hero h1 span {
-            background: var(--accent-gradient);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
-        .hero p {
-            font-size: 1.22rem;
-            color: var(--text-sub);
+            font-weight: 700;
             max-width: 820px;
-            margin: 0 auto 2.5rem auto;
+            margin: 0 auto 20px;
         }
-
-        /* 2026 CSS AI Paper RAG Dialog Simulation Mockup */
-        .rag-mockup-wrapper {
-            display: flex;
-            justify-content: center;
-            margin: 3rem auto 4rem auto;
+        .lead {
+            font-size: clamp(16px, 2vw, 19px);
+            color: var(--muted);
+            max-width: 640px;
+            margin: 0 auto 34px;
         }
-
-        .rag-chat-mockup {
-            width: 100%;
-            max-width: 580px;
-            background: rgba(14, 18, 30, 0.85);
-            border: 1px solid rgba(6, 182, 212, 0.35);
-            backdrop-filter: blur(20px);
-            border-radius: 20px;
-            padding: 20px;
-            box-shadow: 0 20px 60px rgba(0,0,0,0.8), 0 0 40px rgba(6, 182, 212, 0.2);
-            text-align: left;
+        .dl-matrix {
+            display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;
+            max-width: 780px; margin: 0 auto 18px;
         }
+        .dl-meta { font-size: 13px; color: var(--muted); margin-bottom: 36px; }
+        .dl-meta a { text-decoration: underline; text-underline-offset: 3px; }
 
-        .chat-bubble-user {
-            background: rgba(30, 41, 59, 0.8);
-            border: 1px solid rgba(255,255,255,0.08);
-            padding: 10px 14px;
-            border-radius: 12px 12px 2px 12px;
-            margin-bottom: 12px;
-            font-size: 0.88rem;
-            color: #f1f5f9;
-            width: fit-content;
-            margin-left: auto;
+        /* Guide jump bar */
+        .guide-bar {
+            display: flex; flex-wrap: wrap; justify-content: center; gap: 8px;
+            padding: 14px 16px; border-radius: 999px;
+            border: 1px solid var(--border); background: var(--surface);
+            max-width: 720px; margin: 0 auto 56px;
         }
-
-        .chat-bubble-ai {
-            background: rgba(6, 182, 212, 0.12);
-            border: 1px solid rgba(6, 182, 212, 0.3);
-            padding: 12px 16px;
-            border-radius: 12px 12px 12px 2px;
-            font-size: 0.88rem;
-            color: #e2e8f0;
-            line-height: 1.6;
+        .guide-bar a {
+            padding: 6px 14px; border-radius: 999px;
+            font-size: 13px; color: var(--muted); font-weight: 500;
         }
+        .guide-bar a:hover { background: var(--surface-soft); color: var(--text); }
 
-        .hero-cta {
-            display: flex;
-            justify-content: center;
-            gap: 1rem;
-            flex-wrap: wrap;
-            margin-bottom: 4rem;
-        }
-
-        .section-title {
-            text-align: center;
-            font-size: 2.3rem;
-            font-weight: 800;
-            margin-bottom: 1rem;
-        }
-
-        .section-subtitle {
-            text-align: center;
-            color: var(--text-sub);
-            font-size: 1.1rem;
-            margin-bottom: 3.5rem;
-            max-width: 720px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-
-        .grid-features {
-            max-width: 1200px;
-            margin: 0 auto 5rem auto;
-            padding: 0 1.5rem;
+        /* Numbered Chapters */
+        .chapter {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
-            gap: 1.5rem;
-            position: relative;
-            z-index: 1;
+            grid-template-columns: 1fr 1.15fr;
+            gap: 48px;
+            align-items: center;
+            padding: 56px 0;
+            border-top: 1px solid var(--border);
+        }
+        .chapter.reverse { grid-template-columns: 1.15fr 1fr; }
+        .chapter.reverse .chapter-media { order: -1; }
+        .chapter-num {
+            font-family: var(--font-mono);
+            font-size: 12px; font-weight: 700;
+            color: var(--accent); letter-spacing: 0.08em;
+            margin-bottom: 12px;
+        }
+        .chapter h2 {
+            font-family: var(--font-serif);
+            font-size: clamp(28px, 3.8vw, 42px);
+            line-height: 1.14; letter-spacing: -0.02em;
+            margin-bottom: 14px;
+        }
+        .chapter p { color: var(--muted); font-size: 16px; margin-bottom: 20px; max-width: 440px; }
+        .chapter-media {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 12px;
+            box-shadow: var(--shadow);
+        }
+        .chapter-media img {
+            width: 100%; height: auto; display: block;
+            border-radius: 12px;
         }
 
-        .feature-card {
-            background: var(--card-bg);
-            border: 1px solid var(--card-border);
-            backdrop-filter: blur(16px);
-            border-radius: 1.25rem;
-            padding: 2rem;
-            transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+        /* Interactive mini caption preview */
+        .caption-demo {
+            margin-top: 18px;
+            padding: 14px 16px;
+            border-radius: 14px;
+            background: var(--surface-soft);
+            border: 1px solid var(--border);
+            max-width: 440px;
+        }
+        .caption-row {
+            padding: 6px 8px;
+            border-radius: 8px;
+            font-size: 13px;
+            color: var(--muted);
+            transition: background 0.2s ease, color 0.2s ease;
+        }
+        .caption-row.active { background: var(--surface); color: var(--text); font-weight: 600; }
+        .caption-time { font-family: var(--font-mono); font-size: 11px; color: var(--accent); margin-right: 8px; }
+        .replay-btn {
+            margin-top: 10px;
+            background: none; border: none; color: var(--accent);
+            font-size: 12px; font-weight: 600; cursor: pointer; padding: 0;
         }
 
-        .feature-card:hover {
-            transform: translateY(-6px);
-            border-color: rgba(6, 182, 212, 0.6);
-            box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+        /* Trust 4-card strip */
+        .trust-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+            padding: 48px 0;
+            border-top: 1px solid var(--border);
+        }
+        .trust-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 20px;
+        }
+        .trust-card h3 { font-size: 15px; font-weight: 700; margin-bottom: 6px; }
+        .trust-card p { font-size: 13px; color: var(--muted); }
+
+        /* Agent install box */
+        .agent-box {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 28px;
+            margin: 16px 0 64px;
+        }
+        .agent-box h3 { font-size: 18px; margin-bottom: 8px; }
+        .agent-box p { font-size: 14px; color: var(--muted); margin-bottom: 14px; }
+        .agent-box pre {
+            background: var(--surface-soft);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 14px 16px;
+            font-family: var(--font-mono);
+            font-size: 12px;
+            overflow-x: auto;
+            white-space: pre-wrap;
+            color: var(--text);
+            margin-bottom: 12px;
         }
 
-        .feature-icon {
-            font-size: 2.5rem;
-            margin-bottom: 1rem;
+        /* FAQ */
+        .faq { padding: 48px 0; border-top: 1px solid var(--border); }
+        .faq h2 { font-family: var(--font-serif); font-size: 32px; margin-bottom: 24px; }
+        .faq details {
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            background: var(--surface);
+            padding: 16px 20px;
+            margin-bottom: 12px;
         }
-
-        .feature-card h3 {
-            font-size: 1.3rem;
-            margin-bottom: 0.75rem;
-            color: #ffffff;
-        }
-
-        .feature-card p {
-            color: var(--text-sub);
-            font-size: 0.98rem;
-            line-height: 1.6;
-        }
-
-        .faq-section {
-            max-width: 900px;
-            margin: 0 auto 5rem auto;
-            padding: 0 1.5rem;
-            position: relative;
-            z-index: 1;
-        }
-
-        .faq-item {
-            background: var(--card-bg);
-            border: 1px solid var(--card-border);
-            backdrop-filter: blur(16px);
-            border-radius: 1rem;
-            padding: 1.5rem;
-            margin-bottom: 1rem;
-        }
-
-        .faq-item h3 {
-            font-size: 1.15rem;
-            margin-bottom: 0.5rem;
-            color: #38bdf8;
-        }
-
-        .faq-item p {
-            color: var(--text-sub);
-            font-size: 0.98rem;
-        }
-
-        .seo-keywords-box {
-            max-width: 1200px;
-            margin: 0 auto 4rem auto;
-            padding: 1.5rem;
-            background: rgba(10, 15, 26, 0.4);
-            border: 1px solid rgba(255, 255, 255, 0.05);
-            border-radius: 1rem;
-            font-size: 0.85rem;
-            color: #6b7280;
-            line-height: 1.8;
-            position: relative;
-            z-index: 1;
-        }
+        .faq summary { font-weight: 600; cursor: pointer; font-size: 15px; }
+        .faq details p { margin-top: 10px; font-size: 14px; color: var(--muted); }
 
         footer {
-            border-top: 1px solid var(--card-border);
-            padding: 3rem 1.5rem;
-            text-align: center;
-            color: var(--text-sub);
-            font-size: 0.9rem;
-            background: #04060a;
-            position: relative;
-            z-index: 1;
+            border-top: 1px solid var(--border);
+            padding: 36px 0 56px;
+            font-size: 13px;
+            color: var(--muted);
+            display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
         }
 
-        footer a {
-            color: var(--accent-color);
-            text-decoration: none;
-        }
-
-        @media (max-width: 768px) {
-            .hero h1 { font-size: 2.2rem; }
+        @media (max-width: 860px) {
+            .chapter, .chapter.reverse { grid-template-columns: 1fr; gap: 28px; }
+            .chapter.reverse .chapter-media { order: 0; }
+            .trust-grid { grid-template-columns: repeat(2, 1fr); }
             .nav-links { display: none; }
+        }
+        @media (max-width: 520px) {
+            .trust-grid { grid-template-columns: 1fr; }
         }
     </style>
 </head>
 <body>
-
-    <!-- Ambient Mesh Glow Orbs -->
-    <div class="ambient-orb-1"></div>
-    <div class="ambient-orb-2"></div>
-
-    <!-- Header & Navigation -->
     <header>
-        <div class="nav-container">
-            <a href="#" class="logo-title">
-                🔥 PyroMagma
+        <div class="container nav">
+            <a class="brand" href="#">
+                <span class="brand-dot">P</span>
+                <span>PyroMagma</span>
             </a>
-            <ul class="nav-links">
-                <li><a href="#features" data-i18n="nav_features">Features</a></li>
-                <li><a href="#ai" data-i18n="nav_ai">AI & RAG Engine</a></li>
-                <li><a href="#faq" data-i18n="nav_faq">FAQ</a></li>
-            </ul>
-            <div style="display: flex; gap: 0.75rem; align-items: center;">
-                <div class="lang-switch">
-                    <a href="#en">EN</a>
-                    <a href="#zh">中文</a>
-                    <a href="#zh-tw">繁體</a>
-                    <a href="#ja">日本語</a>
-                    <a href="#ko">한국어</a>
-                    <a href="#de">DE</a>
-                    <a href="#fr">FR</a>
-                    <a href="#es">ES</a>
-                    <a href="#pt">PT</a>
-                    <a href="#ru">RU</a>
-                    <a href="#ar">AR</a>
-                </div>
-                <a href="https://groups.google.com/g/pyroapp/members" target="_blank" rel="noopener" class="btn-primary" data-i18n="btn_try">
-                    🚀 Try PyroMagma
-                </a>
-            </div>
+            <nav class="nav-links" aria-label="Primary">
+                <a href="#feed">Feed</a>
+                <a href="#shelf">Shelf</a>
+                <a href="#explore">Explore</a>
+                <a href="#almanac">Almanac</a>
+                <a href="#faq">FAQ</a>
+                <a href="https://github.com/choicenew/pyro_magma" target="_blank" rel="noopener">GitHub</a>
+            </nav>
+            <a class="btn-primary" href="https://github.com/choicenew/pyro_magma/releases" target="_blank" rel="noopener">Download</a>
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="hero" id="en">
-        <div class="badge-tag" data-i18n="hero_badge">🧠 AI-Driven Academic Paper Reader & Interactive RAG Hub</div>
-        <h1 data-i18n="hero_title">Next-Gen <span>PyroMagma</span><br>AI Paper Summaries · Immersive Feed · Interactive RAG</h1>
-        <p data-i18n="hero_pitch">
-            PyroMagma combines an immersive card-swiping literature feed, edge & cloud LLM paper breakdowns, interactive full-text RAG Q&A, and smooth multi-engine bilingual translation to supercharge your academic research workflow.
-        </p>
+    <main class="container">
+        <section class="hero" id="download">
+            <div class="eyebrow">Local-First · flutter_js Plugins · Multi-Platform</div>
+            <h1>Stay curious.<br>Read deeper.</h1>
+            <p class="lead">Bring academic papers, ebooks, local PDFs, and open feeds together. Read smoothly, translate inline, and keep your entire research library on your own device.</p>
 
-        <!-- CSS AI RAG Chat Dialog Simulation -->
-        <div class="rag-mockup-wrapper" dir="ltr">
-            <div class="rag-chat-mockup">
-                <div class="chat-bubble-user" data-i18n="mockup_user">
-                    💬 "Explain Equation (4) in this ArXiv paper."
+            <div class="dl-matrix">
+                <a class="btn-primary" href="https://github.com/choicenew/pyro_magma/releases" target="_blank" rel="noopener">Android · APK</a>
+                <a class="btn-ghost" href="https://github.com/choicenew/pyro_magma/releases" target="_blank" rel="noopener">iOS · IPA</a>
+                <a class="btn-ghost" href="https://github.com/choicenew/pyro_magma/releases" target="_blank" rel="noopener">Linux · x64</a>
+                <a class="btn-ghost" href="https://github.com/choicenew/pyro_magma/releases" target="_blank" rel="noopener">Windows · x64</a>
+                <a class="btn-ghost" href="https://github.com/choicenew/pyro_magma/releases" target="_blank" rel="noopener">macOS · Universal</a>
+                <a class="btn-ghost" href="./reader.html">Web Reader</a>
+            </div>
+            <p class="dl-meta">
+                <a href="https://github.com/choicenew/pyro_magma/releases" target="_blank" rel="noopener">All releases &amp; checksums</a>
+                ·
+                <a href="./llms.txt">Agent Guide /llms.txt</a>
+                ·
+                <a href="./privacy.html">Privacy</a>
+            </p>
+
+            <div class="guide-bar" aria-label="Chapter Guide">
+                <a href="#feed">01 Feed</a>
+                <a href="#shelf">02 Shelf</a>
+                <a href="#explore">03 Explore</a>
+                <a href="#almanac">04 Almanac</a>
+                <a href="#focus">05 Focus</a>
+            </div>
+        </section>
+
+        <section class="chapter" id="feed">
+            <div>
+                <div class="chapter-num">01 · DYNAMIC FEED</div>
+                <h2>What's new in your field today?</h2>
+                <p>Swipe through fresh preprints and open feeds from arXiv, OpenAlex, Crossref, PubMed, and EuropePMC. Use keyboard shortcuts or the quick command palette (<code>/</code>) on desktop.</p>
+                <div class="caption-demo" aria-live="polite">
+                    <div class="caption-row active" data-step="0"><span class="caption-time">01</span>Scaling laws hold for compact edge readers.</div>
+                    <div class="caption-row" data-step="1"><span class="caption-time">02</span>Select any sentence to look up, translate, or ask AI.</div>
+                    <div class="caption-row" data-step="2"><span class="caption-time">03</span>Save straight to a collection or Magic Shelf.</div>
+                    <button class="replay-btn" id="replayBtn" type="button">↻ Replay preview</button>
                 </div>
-                <div class="chat-bubble-ai" data-i18n="mockup_ai">
-                    🤖 <strong>PyroMagma RAG:</strong> Equation (4) computes multi-head self-attention weights $W_q, W_k$. The key innovation is scaling dot-products by $\frac{1}{\sqrt{d_k}}$ to prevent gradient vanishing during backpropagation.
-                </div>
             </div>
-        </div>
-
-        <div class="hero-cta">
-            <a href="https://groups.google.com/g/pyroapp/members" target="_blank" rel="noopener" class="btn-primary" data-i18n="btn_community">
-                👥 Join Pyro Community & Get Access
-            </a>
-            <a href="privacy.html" class="btn-secondary" data-i18n="btn_privacy">
-                📄 View Privacy Policy (100% On-Device)
-            </a>
-        </div>
-    </section>
-
-    <!-- Core Features Grid -->
-    <section id="features">
-        <h2 class="section-title" id="ai" data-i18n="features_title">⚡ Six Core Research Breakthroughs</h2>
-        <p class="section-subtitle" data-i18n="features_subtitle">From paper scanning and AI summarization to reference sync, empowering your entire research lifecycle</p>
-
-        <div class="grid-features">
-            <div class="feature-card">
-                <div class="feature-icon">🔥</div>
-                <h3 data-i18n="f1_title">Immersive Academic Card Feed</h3>
-                <p data-i18n="f1_desc">Browse cutting-edge research papers from ArXiv, Nature, Science, IEEE, and PubMed in a card-swiping format. Effortlessly scan figures, abstracts, and key findings during your spare time.</p>
+            <div class="chapter-media">
+                <img src="./screenshots/linux_feed.png" alt="PyroMagma Dynamic Feed on Linux desktop" loading="lazy">
             </div>
+        </section>
 
-            <div class="feature-card">
-                <div class="feature-icon">🤖</div>
-                <h3 data-i18n="f2_title">Online & Edge AI Paper Summaries</h3>
-                <p data-i18n="f2_desc">Built-in LLMs extract core innovations, methodology, and limitations in seconds. Conduct interactive RAG Q&A over full papers to easily resolve complex equations and proofs.</p>
+        <section class="chapter reverse" id="shelf">
+            <div>
+                <div class="chapter-num">02 · LOCAL-FIRST SHELF</div>
+                <h2>A shelf for every paper and book.</h2>
+                <p>Drag in PDF, EPUB, TXT, or CBZ files directly on desktop. Organize with Collections, Magic Shelves, trash recovery, and Kindle clippings import — backed by your local Isar vault.</p>
+                <a class="btn-ghost" href="https://github.com/choicenew/pyro_magma" target="_blank" rel="noopener">Explore source →</a>
             </div>
-
-            <div class="feature-card">
-                <div class="feature-icon">🧠</div>
-                <h3 data-i18n="f3_title">On-Device Recommendation & Privacy</h3>
-                <p data-i18n="f3_desc">Reading preferences and history remain strictly processed on your device's hardware. Smart recommendations suggest adjacent cross-disciplinary research to break filter bubbles safely.</p>
+            <div class="chapter-media">
+                <img src="./screenshots/linux_shelf.png" alt="PyroMagma Bookshelf view" loading="lazy">
             </div>
+        </section>
 
-            <div class="feature-card">
-                <div class="feature-icon">🌐</div>
-                <h3 data-i18n="f4_title">Multi-Engine Smooth Translation</h3>
-                <p data-i18n="f4_desc">Local and cloud translation engines provide side-by-side bilingual reading with precise technical terminology mapping, eliminating language barriers when reading international journals.</p>
+        <section class="chapter" id="explore">
+            <div>
+                <div class="chapter-num">03 · EXPLORE &amp; PLUGINS</div>
+                <h2>Follow topics with modular JS sources.</h2>
+                <p>Discover papers, books, comics, and wallpapers through the lightweight <code>flutter_js</code> plugin runtime. Switch seamlessly between waterfall grid and immersive reading views.</p>
             </div>
-
-            <div class="feature-card">
-                <div class="feature-icon">📚</div>
-                <h3 data-i18n="f5_title">Reference Library & Cloud Sync</h3>
-                <p data-i18n="f5_desc">Seamlessly integrates with Zotero, EndNote, Mendeley, and WebDAV / Cloud storage. Push paper cards, highlights, and notes to your personal library with a single tap.</p>
+            <div class="chapter-media">
+                <img src="./screenshots/linux_explore.png" alt="PyroMagma Explore page" loading="lazy">
             </div>
+        </section>
 
-            <div class="feature-card">
-                <div class="feature-icon">📖</div>
-                <h3 data-i18n="f6_title">Full-Format Immersive Reader</h3>
-                <p data-i18n="f6_desc">Native rendering for PDF, EPUB, and RSS academic feeds. Multi-color highlighting, note-taking, and annotation export tools provide a focused, distraction-free reading space.</p>
+        <section class="chapter reverse" id="almanac">
+            <div>
+                <div class="chapter-num">04 · ACADEMIC ALMANAC</div>
+                <h2>Daily rhythm, zero hardcoded rules.</h2>
+                <p>Switch between Academic and Traditional almanac views driven 100% by JSON localization assets, with holiday countdowns and a clean 30-day calendar grid.</p>
             </div>
-        </div>
-    </section>
+            <div class="chapter-media">
+                <img src="./screenshots/linux_almanac.png" alt="PyroMagma Academic Almanac" loading="lazy">
+            </div>
+        </section>
 
-    <!-- FAQ Section -->
-    <section class="faq-section" id="faq">
-        <h2 class="section-title" data-i18n="faq_title">❓ Frequently Asked Questions (FAQ)</h2>
-        <p class="section-subtitle" data-i18n="faq_subtitle">Key questions and answers regarding PyroMagma AI Academic Reader</p>
+        <section class="chapter" id="focus">
+            <div>
+                <div class="chapter-num">05 · FOCUS &amp; SHARE</div>
+                <h2>Read deeply, then share beautifully.</h2>
+                <p>Pair a built-in Pomodoro timer with reading statistics and 4 editorial share poster styles — Academic Receipt, Forest Studio, Ink Scroll, and Vermilion Card.</p>
+            </div>
+            <div class="chapter-media">
+                <img src="./screenshots/linux_pomodoro.png" alt="PyroMagma Pomodoro focus timer" loading="lazy">
+            </div>
+        </section>
 
-        <div class="faq-item">
-            <h3 data-i18n="q1_title">Q: How do PyroMagma's AI paper breakdowns and RAG Q&A work?</h3>
-            <p data-i18n="q1_desc">When opening a paper, PyroMagma builds a local vector index of the text. The LLM extracts key innovations and enables interactive RAG Q&A pinned directly to exact paper sections and mathematical equations.</p>
-        </div>
+        <section class="trust-grid" aria-label="Architecture principles">
+            <div class="trust-card">
+                <h3>Local-First &amp; Offline</h3>
+                <p>Isar database keeps your library, collections, and reading preferences on your own device.</p>
+            </div>
+            <div class="trust-card">
+                <h3>Adaptive Multi-Platform</h3>
+                <p>Tuned for both compact mobile screens and wide desktop windows with keyboard shortcuts.</p>
+            </div>
+            <div class="trust-card">
+                <h3>flutter_js Runtime</h3>
+                <p>Isolated JavaScript plugin execution with clean protocol-hub-driver decoupling.</p>
+            </div>
+            <div class="trust-card">
+                <h3>System Theme Native</h3>
+                <p>Built on the standalone <code>material_ui</code> design package with light and dark adaptation.</p>
+            </div>
+        </section>
 
-        <div class="faq-item">
-            <h3 data-i18n="q2_title">Q: Will PyroMagma expose my research direction or history?</h3>
-            <p data-i18n="q2_desc">Absolutely not. PyroMagma uses 100% on-device algorithms for recommendations and processing. Your reading history, bookmarks, and search terms stay strictly on your device.</p>
-        </div>
+        <section class="agent-box">
+            <h3>Install or inspect with an AI assistant</h3>
+            <p>Share the machine-readable guide with Claude Code, Codex, or Antigravity to check the latest verified release metadata.</p>
+            <pre id="agentPrompt">Read https://choicenew.github.io/pyropub/pyromagma/llms.txt and check the latest PyroMagma release at https://github.com/choicenew/pyro_magma/releases for my platform.</pre>
+            <button class="btn-ghost" id="copyAgentBtn" type="button">Copy prompt</button>
+            <a class="btn-ghost" href="./llms.txt">Open /llms.txt</a>
+        </section>
 
-        <div class="faq-item">
-            <h3 data-i18n="q3_title">Q: Which document formats are supported?</h3>
-            <p data-i18n="q3_desc">Native support for PDF papers, EPUB ebooks, and RSS academic subscription feeds, with direct searching and reading from ArXiv and bioRxiv.</p>
-        </div>
-    </section>
+        <section class="faq" id="faq">
+            <h2>FAQ</h2>
+            <details>
+                <summary>Does PyroMagma work offline?</summary>
+                <p>Yes. Local PDFs, EPUBs, collections, almanac data, and your Isar database work completely offline. Remote feeds only require network access when refreshing.</p>
+            </details>
+            <details>
+                <summary>Which plugin runtime does PyroMagma use?</summary>
+                <p>PyroMagma's runtime hubs and bootstrap have switched to <code>flutter_js</code> via <code>pyro_source_js</code> and <code>pyro_js_plugin_core</code>.</p>
+            </details>
+            <details>
+                <summary>Where do my reading data and cloud backups go?</summary>
+                <p>Everything stays on your device by default. Optional sync connects directly to your configured WebDAV, OneDrive, or Google Drive account.</p>
+            </details>
+        </section>
 
-    <!-- Global Multilingual SEO Long-tail Keywords Cloud -->
-    <section class="seo-keywords-box">
-        <strong>Global SEO Search Keywords & Index Tags (11 Languages Covered):</strong><br>
-        PyroMagma, AI Academic Reader, Literature RAG, ArXiv AI summarizer, edge AI paper digest, Zotero sync Android, dual language academic translation, PDF EPUB academic reader, paper summarizer app, AI research assistant, Read Paper AI, Sci-Hub reader, Nature Science IEEE papers AI summary, AI论文阅读器, 论文RAG问答, 论文拆解工具, Zotero同步, 学术文献管理, 論文AI要約, 学術論文リーダ, Lector de papers IA, com.mypyro.pyromagma, AI-gestützte akademische Leser, lecteur académique IA, leitor acadêmico IA.
-    </section>
+        <footer>
+            <span>PyroMagma · ChoiceNew · 2026</span>
+            <span>
+                <a href="https://github.com/choicenew/pyro_magma" target="_blank" rel="noopener">GitHub</a> ·
+                <a href="./llms.txt">/llms.txt</a> ·
+                <a href="./privacy.html">Privacy</a>
+            </span>
+        </footer>
+    </main>
 
-    <!-- Client-Side Auto Language Engine & Multilingual Dictionaries -->
     <script>
-    var i18nDict = {
-        'en': {
-            nav_features: 'Features', nav_ai: 'AI & RAG Engine', nav_faq: 'FAQ', btn_try: '🚀 Try PyroMagma',
-            hero_badge: '🧠 AI-Driven Academic Paper Reader & Interactive RAG Hub',
-            hero_title: 'Next-Gen <span>PyroMagma</span><br>AI Paper Summaries · Immersive Feed · Interactive RAG',
-            hero_pitch: 'PyroMagma combines an immersive card-swiping literature feed, edge & cloud LLM paper breakdowns, interactive full-text RAG Q&A, and smooth multi-engine bilingual translation to supercharge your academic research workflow.',
-            mockup_user: '💬 "Explain Equation (4) in this ArXiv paper."',
-            mockup_ai: '🤖 <strong>PyroMagma RAG:</strong> Equation (4) computes multi-head self-attention weights $W_q, W_k$. The key innovation is scaling dot-products by $\\frac{1}{\\sqrt{d_k}}$ to prevent gradient vanishing during backpropagation.',
-            btn_community: '👥 Join Pyro Community & Get Access', btn_privacy: '📄 View Privacy Policy (100% On-Device)',
-            features_title: '⚡ Six Core Research Breakthroughs', features_subtitle: 'From paper scanning and AI summarization to reference sync, empowering your entire research lifecycle',
-            f1_title: 'Immersive Academic Card Feed', f1_desc: 'Browse cutting-edge research papers from ArXiv, Nature, Science, IEEE, and PubMed in a card-swiping format.',
-            f2_title: 'Online & Edge AI Paper Summaries', f2_desc: 'Built-in LLMs extract core innovations, methodology, and limitations in seconds. Conduct interactive RAG Q&A over full papers.',
-            f3_title: 'On-Device Recommendation & Privacy', f3_desc: 'Reading preferences remain strictly processed on-device. Smart recommendations suggest adjacent cross-disciplinary research.',
-            f4_title: 'Multi-Engine Smooth Translation', f4_desc: 'Local and cloud translation engines provide side-by-side bilingual reading with precise technical terminology mapping.',
-            f5_title: 'Reference Library & Cloud Sync', f5_desc: 'Seamlessly integrates with Zotero, EndNote, Mendeley, and WebDAV / Cloud storage.',
-            f6_title: 'Full-Format Immersive Reader', f6_desc: 'Native rendering for PDF, EPUB, and RSS academic feeds with multi-color highlighting and note-taking.',
-            faq_title: '❓ Frequently Asked Questions (FAQ)', faq_subtitle: 'Key questions and answers regarding PyroMagma AI Academic Reader',
-            q1_title: 'Q: How do PyroMagma\'s AI paper breakdowns and RAG Q&A work?', q1_desc: 'When opening a paper, PyroMagma builds a local vector index. The LLM extracts key innovations and enables interactive RAG Q&A.',
-            q2_title: 'Q: Will PyroMagma expose my research direction or history?', q2_desc: 'Absolutely not. PyroMagma uses 100% on-device algorithms. Your reading history stays strictly on your device.',
-            q3_title: 'Q: Which document formats are supported?', q3_desc: 'Native support for PDF papers, EPUB ebooks, and RSS academic subscription feeds.'
-        },
-        'zh': {
-            nav_features: '核心亮点', nav_ai: 'AI 拆解与 RAG', nav_faq: '常见问题', btn_try: '🚀 体验 PyroMagma',
-            hero_badge: '🧠 专为科研人员与工程师打造的 AI 驱动学术阅读器',
-            hero_title: '新一代 <span>PyroMagma</span><br>AI 拆解论文 · 沉浸卡片流 · RAG 极速交互',
-            hero_pitch: '告别传统 PDF 的枯燥繁重！PyroMagma 融合碎片化沉浸卡片流、云端与端侧大模型核心贡献拆解、论文 RAG 对话问答与多源平滑对比翻译，让科研文献阅读效率提升 10 倍！',
-            mockup_user: '💬 "请解释这篇 ArXiv 论文中的公式 (4)"',
-            mockup_ai: '🤖 <strong>PyroMagma RAG：</strong>公式 (4) 用于计算多头自注意力权重 $W_q, W_k$，核心创新是通过 $\\frac{1}{\\sqrt{d_k}}$ 缩放点积，防止反向传播时梯度消失。',
-            btn_community: '👥 加入 Pyro 社区获取体验', btn_privacy: '📄 查阅隐私政策 (100% 本地算法)',
-            features_title: '⚡ 六大核心维度 重塑科研阅读体验', features_subtitle: '从文献扫视、核心拆解到云端协同，全链路赋能您的学术研究',
-            f1_title: '沉浸式学术卡片流', f1_desc: '利用碎片化时间扫视 ArXiv、Nature、Science、IEEE、PubMed 等全球顶刊最新论文图表与摘要。',
-            f2_title: '在线与端侧大模型拆解', f2_desc: '内置 LLM 大模型，一键提炼论文核心创新点。支持基于全文的 RAG 深度问答，推导公式毫无压力。',
-            f3_title: '纯本地隐私算法 & 破除茧房', f3_desc: '阅读偏好与历史记录纯本地处理。精准推荐喜好文献的同时，智能推荐周边交叉学科前沿。',
-            f4_title: '多源平滑对比翻译', f4_desc: '内置多源本地与云端平滑翻译引擎，支持逐句双语对照阅读。专业学术术语精准匹配。',
-            f5_title: '知识库协同与多端云同步', f5_desc: '无缝整合 Zotero、EndNote、Mendeley 及 WebDAV/云盘。一键推送论文与笔记。',
-            f6_title: '全格式沉浸阅读引擎', f6_desc: '原生支持 PDF、EPUB 图书以及 RSS 学术订阅流。内置多色高亮与划线摘录。',
-            faq_title: '❓ 常见问题 (FAQ)', faq_subtitle: '关于 PyroMagma AI 论文阅读器的核心疑问解析',
-            q1_title: 'Q: AI 拆解和 RAG 问答是如何工作的？', q1_desc: '应用在打开论文时会建立向量索引，大模型一键提炼创新点，并支持基于 RAG 技术进行论文全文问答。',
-            q2_title: 'Q: 会暴露我的课题与阅读方向隐私吗？', q2_desc: '绝不会。阅读偏好与标注历史纯本地算法处理，零上传，彻底保障您的科研隐私。',
-            q3_title: 'Q: 支持哪些文献格式？', q3_desc: '原生支持 PDF 论文、EPUB 电子书与 RSS 学术资讯流。'
-        },
-        'zh-tw': {
-            nav_features: '核心亮點', nav_ai: 'AI 拆解與 RAG', nav_faq: '常見問題', btn_try: '🚀 體驗 PyroMagma',
-            hero_badge: '🧠 專為科研人員與工程師打造的 AI 驅動學術閱讀器',
-            hero_title: '新一代 <span>PyroMagma</span><br>AI 拆解論文 · 沉浸卡片流 · RAG 極速交互',
-            hero_pitch: '告別傳統 PDF 的枯燥繁重！PyroMagma 融合碎片化沉浸卡片流、雲端與端側大模型核心貢獻拆解、論文 RAG 對話問答與多源平滑對比翻譯，讓科研文獻閱讀效率提升 10 倍！',
-            mockup_user: '💬 "請解釋這篇 ArXiv 論文中的公式 (4)"',
-            mockup_ai: '🤖 <strong>PyroMagma RAG：</strong>公式 (4) 用於計算多頭自注意力權重 $W_q, W_k$，核心創新是透過 $\\frac{1}{\\sqrt{d_k}}$ 縮放點積，防止反向傳播時梯度消失。',
-            btn_community: '👥 加入 Pyro 社群獲取體驗', btn_privacy: '📄 查閱隱私政策 (100% 本地演算法)',
-            features_title: '⚡ 六大核心維度 重塑科研閱讀體驗', features_subtitle: '從文獻掃視、核心拆解到雲端協同，全鏈路賦能您的學術研究',
-            f1_title: '沉浸式學術卡片流', f1_desc: '利用碎片化時間掃視 ArXiv、Nature、Science、IEEE、PubMed 等全球頂刊最新論文圖表與摘要。',
-            f2_title: '在線與端側大模型拆解', f2_desc: '內建 LLM 大模型，一鍵提煉論文核心創新點。支援基於全文的 RAG 深度問答。',
-            f3_title: '純本地隱私演算法 & 破除繭房', f3_desc: '閱讀偏好與歷史記錄純本地處理。精準推薦喜好文獻的同時，智能推薦周邊交叉學科前沿。',
-            f4_title: '多源平滑對比翻譯', f4_desc: '內建多源本地與雲端平滑翻譯引擎，支援逐句雙語對照閱讀。專業學術術語精準匹配。',
-            f5_title: '知識庫協同與多端雲同步', f5_desc: '無縫整合 Zotero、EndNote、Mendeley 及 WebDAV/雲盤。一鍵推送論文與筆記。',
-            f6_title: '全格式沉浸閱讀引擎', f6_desc: '原生支援 PDF、EPUB 圖書以及 RSS 學術訂閱流。內建多色高亮與劃線摘錄。',
-            faq_title: '❓ 常見問題 (FAQ)', faq_subtitle: '關於 PyroMagma AI 論文閱讀器的核心疑問解析',
-            q1_title: 'Q: AI 拆解和 RAG 問答是如何工作的？', q1_desc: '應用在打開論文時會建立向量索引，大模型一鍵提煉創新點，並支援基於 RAG 技術進行論文全文問答。',
-            q2_title: 'Q: 會暴露我的課題與閱讀方向隱私嗎？', q2_desc: '絕不會。閱讀偏好與標註歷史純本地演算法處理，零上傳，徹底保障您的科研隱私。',
-            q3_title: 'Q: 支援哪些文獻格式？', q3_desc: '原生支援 PDF 論文、EPUB 電子書與 RSS 學術資訊流。'
-        },
-        'ja': {
-            nav_features: '機能', nav_ai: 'AI & RAGエンジン', nav_faq: 'FAQ', btn_try: '🚀 PyroMagmaを試す',
-            hero_badge: '🧠 研究者とエンジニアのためのAI駆動型学術論文リーダー',
-            hero_title: '新世代 <span>PyroMagma</span><br>AI要約 · カードフィード · RAG対話',
-            hero_pitch: 'ArXiv、Nature、IEEE論文をカードスワイプで速読。オンデバイスAI論文要約とRAG質疑応答で研究効率を飛躍的に向上。',
-            mockup_user: '💬 「このArXiv論文の式(4)を説明してください」',
-            mockup_ai: '🤖 <strong>PyroMagma RAG:</strong> 式(4)はマルチヘッド自己アテンション重みを計算します。',
-            btn_community: '👥 Pyroコミュニティに参加', btn_privacy: '📄 プライバシーポリシーを表示',
-            features_title: '⚡ 6つの研究イノベーション', features_subtitle: '論文スキャンからAI要約、Zotero同期まで研究ライフサイクルをサポート',
-            f1_title: '没入型学術カードフィード', f1_desc: 'ArXiv、Nature、Science、IEEE論文の図表とアブストラクトをスワイプで速読。',
-            f2_title: 'オンデバイスAI論文要約', f2_desc: 'LLMがイノベーションと結論をミリ秒単位で抽出。RAGで数式や推導を対話形式で解説。',
-            f3_title: 'プライバシー重視ローカルアルゴリズム', f3_desc: '閲覧履歴や好みのアルゴリズム計算は100%デバイス上で処理。',
-            f4_title: 'マルチエンジン対訳翻訳', f4_desc: 'ローカルおよびクラウド翻訳エンジンで専門用語を正確にマッピング。',
-            f5_title: '文献管理＆クラウド同期', f5_desc: 'Zotero、EndNote、Mendeley、WebDAVと1タップで同期。',
-            f6_title: '全フォーマット対応リーダー', f6_desc: 'PDF、EPUB、RSSに対応。ハイライトやメモ書き出し機能を搭載。',
-            faq_title: '❓ よくある質問 (FAQ)', faq_subtitle: 'PyroMagma AIリーダーの利用ガイド',
-            q1_title: 'Q: AI要約とRAG質疑応答の仕組みは？', q1_desc: '論文テキストのローカルベクトルインデックスを作成し、RAGで高精度な回答を生成します。',
-            q2_title: 'Q: 研究テーマのプライバシーは守られますか？', q2_desc: '100%オンデバイス処理のため、履歴や検索ワードが外部に送信されることはありません。',
-            q3_title: 'Q: 対応しているドキュメントフォーマットは？', q3_desc: 'PDF論文、EPUB電子書籍、RSSフィードに対応しています。'
-        },
-        'ko': {
-            nav_features: '기능', nav_ai: 'AI & RAG 엔진', nav_faq: '자주 묻는 질문', btn_try: '🚀 PyroMagma 체험',
-            hero_badge: '🧠 연구자와 엔지니어를 위한 AI 기반 학술 논문 리더',
-            hero_title: '차세대 <span>PyroMagma</span><br>AI 논문 요약 · 카카오 피드 · RAG 질의응답',
-            hero_pitch: 'ArXiv, Nature, IEEE 논문을 카드 피드로 빠르게 탐색하세요. 온디바이스 AI 논문 요약 및 RAG 질의응답을 지원합니다.',
-            mockup_user: '💬 "이 ArXiv 논문의 수식 (4)를 설명해주세요."',
-            mockup_ai: '🤖 <strong>PyroMagma RAG:</strong> 수식 (4)는 멀티헤드 어텐션 가중치를 계산합니다.',
-            btn_community: '👥 Pyro 커뮤니티 참여', btn_privacy: '📄 개인정보 처리방침 보기',
-            features_title: '⚡ 6가지 혁신 기능', features_subtitle: '논문 피드부터 AI 요약, Zotero 동기화까지',
-            f1_title: '몰입형 학술 카드 피드', f1_desc: 'ArXiv, Nature, Science, IEEE 논문의 초록과 그림을 카드로 빠르게 탐색.',
-            f2_title: '온디바이스 AI 논문 요약', f2_desc: 'LLM이 핵심 혁신과 결과를 몇 초 만에 추출하고 RAG로 수식을 해설.',
-            f3_title: '온디바이스 추천 & 개인정보 보호', f3_desc: '읽기 선호도와 기록은 기기 내에서만 처리되어 연구 보안 유지.',
-            f4_title: '다중 엔진 번역', f4_desc: '학술 용어를 정확하게 매핑하여 나란히 번역글 제공.',
-            f5_title: 'Zotero & WebDAV 클라우드 동기화', f5_desc: 'Zotero, EndNote, Mendeley 및 WebDAV와 1클릭 동기화.',
-            f6_title: '전체 포맷 지원 리더', f6_desc: 'PDF, EPUB, RSS 논문 피드 원본 렌더링 및 하이라이트 기능 지원.',
-            faq_title: '❓ 자주 묻는 질문 (FAQ)', faq_subtitle: 'PyroMagma AI 리더 사용 안내',
-            q1_title: 'Q: AI 논문 요약과 RAG 작동 방식은?', q1_desc: '논문 로컬 벡터 인덱스를 생성하여 질문에 정확히 답변합니다.',
-            q2_title: 'Q: 연구 기록이 외부로 유출되나요?', q2_desc: '아닙니다. 100% 기기 내에서만 알고리즘이 동작합니다.',
-            q3_title: 'Q: 지원하는 문서 형식은?', q3_desc: 'PDF 논문, EPUB 전자책, RSS 피드를 지원합니다.'
-        },
-        'de': {
-            nav_features: 'Funktionen', nav_ai: 'KI & RAG Engine', nav_faq: 'FAQ', btn_try: '🚀 PyroMagma Testen',
-            hero_badge: '🧠 KI-gestützter wissenschaftlicher Paper-Reader & RAG Hub',
-            hero_title: 'Next-Gen <span>PyroMagma</span><br>KI-Zusammenfassungen · Karten-Feed · RAG-Chat',
-            hero_pitch: 'Kombiniert wissenschaftliche Karten-Feeds, On-Device KI-Zusammenfassungen und interaktiven RAG-Chat über vollständige PDF-Dateien mit Zotero-Synchronisation.',
-            mockup_user: '💬 "Erkläre Gleichung (4) in diesem ArXiv-Paper."',
-            mockup_ai: '🤖 <strong>PyroMagma RAG:</strong> Gleichung (4) berechnet die Multi-Head Self-Attention Gewichte.',
-            btn_community: '👥 Pyro Community Beitreten', btn_privacy: '📄 Datenschutzrichtlinie',
-            features_title: '⚡ Sechs Forschungs-Durchbrüche', features_subtitle: 'Vom Paper-Scanning bis zur Zotero-Synchronisation',
-            f1_title: 'Immersiver Karten-Feed', f1_desc: 'Durchsuchen Sie aktuelle Paper von ArXiv, Nature und IEEE im Kartenformat.',
-            f2_title: 'KI-Zusammenfassungen & RAG', f2_desc: 'Extrahiert Innovationen in Sekunden und beantwortet Fragen zum Volltext.',
-            f3_title: 'Lokale Privatsphäre', f3_desc: 'Lesevorlieben bleiben zu 100% lokal auf Ihrem Gerät verarbeitet.',
-            f4_title: 'Zweisprachige Übersetzung', f4_desc: 'Präzise Fachbegriffe-Zuordnung für wissenschaftliche Zeitschriften.',
-            f5_title: 'Zotero & Cloud Sync', f5_desc: 'Synchronisieren Sie Paper und Notizen mit Zotero und WebDAV.',
-            f6_title: 'Vollformat-Reader', f6_desc: 'Natives Rendering für PDF, EPUB und RSS-Feeds mit Hervorhebungen.',
-            faq_title: '❓ Häufig gestellte Fragen (FAQ)', faq_subtitle: 'Wichtige Fragen zu PyroMagma AI Academic Reader',
-            q1_title: 'Q: Wie funktioniert RAG Q&A?', q1_desc: 'Erstellt einen lokalen Vektorindex für Antworten auf mathematische Fragen.',
-            q2_title: 'Q: Bleiben meine Forschungsdaten privat?', q2_desc: 'Ja, 100% On-Device-Verarbeitung schützt Ihre Forschungshistorie.',
-            q3_title: 'Q: Welche Formate werden unterstützt?', q3_desc: 'PDF-Paper, EPUB-E-Books und RSS-Feeds.'
-        },
-        'fr': {
-            nav_features: 'Fonctions', nav_ai: 'IA & Moteur RAG', nav_faq: 'FAQ', btn_try: '🚀 Essayer PyroMagma',
-            hero_badge: '🧠 Lecteur Académique Propulsé par l\'IA & Hub RAG',
-            hero_title: 'Next-Gen <span>PyroMagma</span><br>Résumés IA · Fil Immersif · RAG Interactif',
-            hero_pitch: 'Combinez un fil d\'actualités scientifiques interactif, des résumés IA sur appareil et un moteur RAG pour dialoguer avec vos PDFs et synchroniser avec Zotero.',
-            mockup_user: '💬 "Expliquez l\'équation (4) de cet article ArXiv."',
-            mockup_ai: '🤖 <strong>PyroMagma RAG:</strong> L\'équation (4) calcule les poids d\'attention.',
-            btn_community: '👥 Rejoindre la Communauté Pyro', btn_privacy: '📄 Politique de Confidentialité',
-            features_title: '⚡ Six Innovations Majeures', features_subtitle: 'Accélérez votre recherche scientifique de A à Z',
-            f1_title: 'Fil d\'Articles Interactif', f1_desc: 'Parcourez les publications d\'ArXiv, Nature et IEEE sous forme de cartes.',
-            f2_title: 'Résumés IA et RAG', f2_desc: 'Extrayez les innovations en secondes et posez des questions sur les équations.',
-            f3_title: 'Confidentialité Locale', f3_desc: 'Historique et préférences traités à 100% sur votre appareil.',
-            f4_title: 'Traduction Bilingue', f4_desc: 'Mappage précis des termes techniques pour la lecture d\'articles.',
-            f5_title: 'Synchronisation Zotero', f5_desc: 'Synchronisez vos notes et références avec Zotero et WebDAV.',
-            f6_title: 'Lecteur Multiformat', f6_desc: 'Rendu natif pour PDF, EPUB et flux RSS avec annotations.',
-            faq_title: '❓ Foire Aux Questions (FAQ)', faq_subtitle: 'Réponses sur PyroMagma AI Academic Reader',
-            q1_title: 'Q: Comment fonctionne le RAG ?', q1_desc: 'Crée un index vectoriel local pour répondre à vos questions scientifiques.',
-            q2_title: 'Q: Mes recherches sont-elles privées ?', q2_desc: 'Oui, tout le traitement s\'effectue localement sans envoi sur serveur.',
-            q3_title: 'Q: Quels sont les formats supportés ?', q3_desc: 'PDFs académiques, e-books EPUB et flux RSS.'
-        },
-        'es': {
-            nav_features: 'Funciones', nav_ai: 'Motor IA y RAG', nav_faq: 'Preguntas', btn_try: '🚀 Probar PyroMagma',
-            hero_badge: '🧠 Lector Académico de Artículos Científicos con IA',
-            hero_title: 'Nueva Era <span>PyroMagma</span><br>Resúmenes IA · Feed Inmersivo · RAG Interactivo',
-            hero_pitch: 'Combine un feed de artículos científicos en formato de tarjetas, resúmenes IA en el dispositivo y preguntas RAG interactivas sobre archivos PDF completos con sincronización Zotero.',
-            mockup_user: '💬 "Explica la Ecuación (4) en este artículo de ArXiv."',
-            mockup_ai: '🤖 <strong>PyroMagma RAG:</strong> La Ecuación (4) calcula los pesos de atención.',
-            btn_community: '👥 Únete a la Comunidad Pyro', btn_privacy: '📄 Ver Política de Privacidad',
-            features_title: '⚡ Seis Innovaciones Clave', features_subtitle: 'Potenciando todo su ciclo de investigación académica',
-            f1_title: 'Feed Inmersivo de Tarjetas Académicas', f1_desc: 'Explore artículos de ArXiv, Nature, Science e IEEE deslizando tarjetas.',
-            f2_title: 'Resúmenes IA en el Dispositivo', f2_desc: 'Extraiga innovaciones clave en segundos e interactúe con RAG sobre el texto completo.',
-            f3_title: 'Recomendación y Privacidad Local', f3_desc: 'Sus preferencias permanecen 100% procesadas en su dispositivo.',
-            f4_title: 'Traducción Multimotor Fluida', f4_desc: 'Lectura bilingüe en paralelo con mapeo preciso de términos técnicos.',
-            f5_title: 'Sincronización Zotero y WebDAV', f5_desc: 'Conéctelo con un clic a Zotero, EndNote y almacenamiento WebDAV.',
-            f6_title: 'Lector Inmersivo Multiformato', f6_desc: 'Soporte nativo para archivos PDF, EPUB y fuentes RSS académicas.',
-            faq_title: '❓ Preguntas Frecuentes (FAQ)', faq_subtitle: 'Todo sobre PyroMagma AI Academic Reader',
-            q1_title: '¿Cómo funciona el resumen IA y RAG?', q1_desc: 'Crea un índice vectorial local y responde preguntas sobre el texto completo.',
-            q2_title: '¿Se expone mi historial de investigación?', q2_desc: 'No, todo el procesamiento es 100% en el dispositivo.',
-            q3_title: '¿Qué formatos son compatibles?', q3_desc: 'Soporta PDFs académicos, EPUBs y fuentes RSS.'
-        },
-        'pt': {
-            nav_features: 'Recursos', nav_ai: 'IA e RAG Engine', nav_faq: 'FAQ', btn_try: '🚀 Experimentar PyroMagma',
-            hero_badge: '🧠 Leitor Acadêmico com IA e Hub RAG Interativo',
-            hero_title: 'Nova Geração <span>PyroMagma</span><br>Resumos IA · Feed de Cartões · RAG Interativo',
-            hero_pitch: 'Combine um feed interativo de artigos científicos, resumos com IA no dispositivo e perguntas RAG sobre PDFs completos com sincronização Zotero.',
-            mockup_user: '💬 "Explique a Equação (4) deste artigo do ArXiv."',
-            mockup_ai: '🤖 <strong>PyroMagma RAG:</strong> A Equação (4) calcula os pesos de atenção.',
-            btn_community: '👥 Junte-se à Comunidade Pyro', btn_privacy: '📄 Política de Privacidade',
-            features_title: '⚡ Seis Avanços Científicos', features_subtitle: 'Potencializando todo o seu ciclo de pesquisa',
-            f1_title: 'Feed de Cartões Científicos', f1_desc: 'Navegue por artigos do ArXiv, Nature e IEEE em formato de cartões.',
-            f2_title: 'Resumos com IA e RAG', f2_desc: 'Extraia inovações em segundos e tire dúvidas sobre o texto completo.',
-            f3_title: 'Privacidade Local 100%', f3_desc: 'Histórico de leitura processado estritamente no seu dispositivo.',
-            f4_title: 'Tradução Bilingue Precisa', f4_desc: 'Mapeamento de termos técnicos para periódicos internacionais.',
-            f5_title: 'Sincronização Zotero e Nuvem', f5_desc: 'Sincronize artigos e anotações com Zotero e WebDAV.',
-            f6_title: 'Leitor Multiformato', f6_desc: 'Suporte nativo para PDFs, EPUBs e feeds RSS com destaques.',
-            faq_title: '❓ Perguntas Frequentes (FAQ)', faq_subtitle: 'Dúvidas sobre o PyroMagma AI Academic Reader',
-            q1_title: 'Q: Como funciona o RAG?', q1_desc: 'Cria um índice vetorial local para responder perguntas sobre o texto.',
-            q2_title: 'Q: Meus dados de pesquisa ficam protegidos?', q2_desc: 'Sim, 100% de processamento no dispositivo sem uploads.',
-            q3_title: 'Q: Quais formatos são suportados?', q3_desc: 'PDFs, e-books EPUB e feeds RSS.'
-        },
-        'ru': {
-            nav_features: 'Функции', nav_ai: 'ИИ и RAG Движок', nav_faq: 'FAQ', btn_try: '🚀 Попробовать PyroMagma',
-            hero_badge: '🧠 ИИ-Ридер Научных Статей и Интерактивный RAG Hub',
-            hero_title: 'Новое Поколение <span>PyroMagma</span><br>ИИ-Саммари · Карточный Фид · RAG-Чат',
-            hero_pitch: 'Сочетает карточный фид публикаций ArXiv, Nature и IEEE, локальные ИИ-саммари, RAG-чат по полным PDF-файлам и синхронизацию с Zotero.',
-            mockup_user: '💬 «Объясни уравнение (4) в этой статье ArXiv.»',
-            mockup_ai: '🤖 <strong>PyroMagma RAG:</strong> Уравнение (4) вычисляет веса внимания.',
-            btn_community: '👥 Присоединиться к Сообществу', btn_privacy: '📄 Политика Конфиденциальности',
-            features_title: '⚡ Шесть Научных Прорывов', features_subtitle: 'Ускорение всех этапов вашей научной работы',
-            f1_title: 'Карточный Фид Статей', f1_desc: 'Просматривайте свежие статьи ArXiv, Nature и IEEE свипом карт.',
-            f2_title: 'ИИ-Саммари и RAG-Чат', f2_desc: 'Извлекает ключевые идеи за секунды и отвечает на вопросы по формулам.',
-            f3_title: '100% Локальная Приватность', f3_desc: 'История чтения обрабатывается строго на вашем устройстве.',
-            f4_title: 'Двуязычный Перевод', f4_desc: 'Точный перевод научных терминов для чтения международных журналов.',
-            f5_title: 'Синхронизация с Zotero', f5_desc: 'Синхронизируйте статьи и заметки с Zotero и WebDAV.',
-            f6_title: 'Мультиформатный Ридер', f6_desc: 'Поддержка PDF, EPUB и RSS с выделением текста и заметок.',
-            faq_title: '❓ Часто задаваемые вопросы (FAQ)', faq_subtitle: 'Ответы о PyroMagma AI Academic Reader',
-            q1_title: 'Q: Как работает RAG-чат?', q1_desc: 'Создает локальный векторный индекс для ответов на вопросы по файлу.',
-            q2_title: 'Q: Защищены ли мои исследования?', q2_desc: 'Да, 100% алгоритмов работают офлайн на устройстве.',
-            q3_title: 'Q: Какие форматы поддерживаются?', q3_desc: 'PDF-статьи, EPUB-книги и RSS-ленты.'
-        },
-        'ar': {
-            nav_features: 'الميزات', nav_ai: 'محرك AI و RAG', nav_faq: 'أسئلة شائعة', btn_try: '🚀 تجربة PyroMagma',
-            hero_badge: '🧠 قارئ الأوراق الأكاديمية المدعوم بالذكاء الاصطناعي',
-            hero_title: 'الجيل القادم <span>PyroMagma</span><br>ملخصات AI · تغذية بطاقات · أسئلة RAG',
-            hero_pitch: 'يجمع بين تغذية بطاقات الأوراق العلمية، ملخصات الذكاء الاصطناعي على الجهاز، والدردشة التفاعلية RAG مع مزامنة Zotero.',
-            mockup_user: '💬 "اشرح المعادلة (4) في هذه الورقة من ArXiv."',
-            mockup_ai: '🤖 <strong>PyroMagma RAG:</strong> تحسب المعادلة (4) أوزان الانتباه الذاتي.',
-            btn_community: '👥 الانضمام لمجتمع Pyro', btn_privacy: '📄 سياسة الخصوصية (100% على الجهاز)',
-            features_title: '⚡ ستة ابتكارات بحثية', features_subtitle: 'من مسح الأوراق الأكاديمية إلى مزامنة Zotero',
-            f1_title: 'تغذية البطاقات الأكاديمية', f1_desc: 'تصفح أحدث الأوراق البحثية من ArXiv و Nature و IEEE.',
-            f2_title: 'ملخصات AI وحوار RAG', f2_desc: 'يستخرج الابتكارات في ثوانٍ ويجيب على الأسئلة حول المعادلات.',
-            f3_title: 'خصوصية محلية 100%', f3_desc: 'تتم معالجة تفضيلات القراءة والسجل على جهازك تماماً.',
-            f4_title: 'ترجمة مزدوجة دقيقة', f4_desc: 'مطابقة المصطلحات التقنية بدقة لقراءة المجلات الدولية.',
-            f5_title: 'مزامنة Zotero والسحابة', f5_desc: 'زامن الأوراق والملاحظات مع Zotero و WebDAV بنقرة واحدة.',
-            f6_title: 'قارئ متعدد التنسيقات', f6_desc: 'عرض أصلي لملفات PDF و EPUB وتغذية RSS مع التظليل.',
-            faq_title: '❓ أسئلة شائعة (FAQ)', faq_subtitle: 'إجابات حول قارئ PyroMagma الأكاديمي',
-            q1_title: 'Q: كيف يعمل RAG؟', q1_desc: 'ينشئ فهرساً متجهياً محلياً للإجابة على الأسئلة المعقدة.',
-            q2_title: 'Q: هل أبحاثي محمية؟', q2_desc: 'نعم، معالجة على الجهاز 100% بدون أي رفع للسحابة.',
-            q3_title: 'Q: ما هي التنسيقات المدعومة؟', q3_desc: 'أوراق PDF، كتب EPUB، وتغذية RSS.'
-        }
-    };
-
-    function detectLanguage() {
-        var hash = window.location.hash.replace('#', '').toLowerCase();
-        if (hash && i18nDict[hash]) return hash;
-        var saved = localStorage.getItem('pyro_lang');
-        if (saved && i18nDict[saved]) return saved;
-        var sys = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
-        if (sys.startsWith('zh-tw') || sys.startsWith('zh-hk') || sys.startsWith('zh-mo')) return 'zh-tw';
-        if (sys.startsWith('zh')) return 'zh';
-        if (sys.startsWith('ja')) return 'ja';
-        if (sys.startsWith('ko')) return 'ko';
-        if (sys.startsWith('es')) return 'es';
-        if (sys.startsWith('de')) return 'de';
-        if (sys.startsWith('fr')) return 'fr';
-        if (sys.startsWith('pt')) return 'pt';
-        if (sys.startsWith('ru')) return 'ru';
-        if (sys.startsWith('ar')) return 'ar';
-        return 'en';
-    }
-
-    function setLanguage(lang) {
-        if (!i18nDict[lang]) lang = 'en';
-        var isRtl = (lang === 'ar');
-        document.documentElement.lang = lang;
-        document.documentElement.dir = isRtl ? 'rtl' : 'ltr';
-        localStorage.setItem('pyro_lang', lang);
-
-        var dict = i18nDict[lang] || i18nDict['en'];
-        document.querySelectorAll('[data-i18n]').forEach(function(el) {
-            var key = el.getAttribute('data-i18n');
-            if (dict[key]) el.innerHTML = dict[key];
-        });
-        document.querySelectorAll('.lang-switch a').forEach(function(btn) {
-            var href = btn.getAttribute('href').replace('#', '').toLowerCase();
-            if (href === lang) btn.classList.add('active');
-            else btn.classList.remove('active');
-        });
-    }
-
-    window.addEventListener('hashchange', function() {
-        setLanguage(detectLanguage());
-    });
-
-    document.addEventListener('DOMContentLoaded', function() {
-        setLanguage(detectLanguage());
-    });
-
-    // Instant IndexNow Protocol
-    (function(){
-        var indexNowUrl = 'https://api.indexnow.org/indexnow?url=' + encodeURIComponent(window.location.href) + '&key=pyroapp2026indexnowkey';
-        if (navigator.sendBeacon) {
-            navigator.sendBeacon(indexNowUrl);
-            navigator.sendBeacon('https://www.google.com/ping?sitemap=https://choicenew.github.io/pyropub/sitemap.xml');
-            navigator.sendBeacon('https://www.bing.com/ping?sitemap=https://choicenew.github.io/pyropub/sitemap.xml');
-        }
-
-        // Baidu Auto Push
-        var canonicalURL, bp = document.createElement('script');
-        var curProtocol = window.location.protocol.split(':')[0];
-        if (curProtocol === 'https') {
-            bp.src = 'https://zz.bdstatic.com/linksubmit/push.js';
-        } else {
-            bp.src = 'http://push.zhanzhang.baidu.com/push.js';
-        }
-        var s = document.getElementsByTagName("script")[0];
-        if (s && s.parentNode) {
-            s.parentNode.insertBefore(bp, s);
-        }
-    })();
+        (function () {
+            const rows = Array.from(document.querySelectorAll('.caption-row'));
+            const replayBtn = document.getElementById('replayBtn');
+            let idx = 0;
+            function showStep(n) {
+                rows.forEach((r, i) => r.classList.toggle('active', i === n));
+            }
+            if (replayBtn && rows.length) {
+                replayBtn.addEventListener('click', function () {
+                    idx = (idx + 1) % rows.length;
+                    showStep(idx);
+                });
+            }
+            const copyBtn = document.getElementById('copyAgentBtn');
+            const promptEl = document.getElementById('agentPrompt');
+            if (copyBtn && promptEl && navigator.clipboard) {
+                copyBtn.addEventListener('click', function () {
+                    navigator.clipboard.writeText(promptEl.textContent.trim()).then(function () {
+                        const prev = copyBtn.textContent;
+                        copyBtn.textContent = 'Copied!';
+                        setTimeout(() => { copyBtn.textContent = prev; }, 1500);
+                    });
+                });
+            }
+        })();
     </script>
-
-    <!-- Footer -->
-    <footer dir="ltr">
-        <p>&copy; 2026 Pyro Studio / oakgeol. All Rights Reserved.</p>
-        <p style="margin-top: 0.5rem;">
-            <a href="../nav/index.html">Apps Hub Directory</a> |
-            <a href="reader.html">Legado Reader Alternative</a> |
-            <a href="../veherego/index.html">VehereGo Island</a> |
-            <a href="../yourcallyourrule/index.html">YourCallYourRule Blocker</a> |
-            <a href="../llms.txt">AI Index (llms.txt)</a> |
-            <a href="privacy.html">Privacy Policy</a> |
-            <a href="https://groups.google.com/g/pyroapp/members">Google Group Community</a> |
-            Email: <a href="mailto:OAKGEOL@GMAIL.COM">OAKGEOL@GMAIL.COM</a>
-        </p>
-    </footer>
-
 </body>
 </html>

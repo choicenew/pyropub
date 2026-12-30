@@ -1,0 +1,29 @@
+# PyroMagma
+
+> Cross-platform academic paper reader, card-swiping literature feed, local-first bookshelf, and AI reading companion built with Flutter.
+
+## Official Links
+- Website: https://choicenew.github.io/pyropub/pyromagma/index.html
+- Repository: https://github.com/choicenew/pyro_magma
+- Releases: https://github.com/choicenew/pyro_magma/releases
+- Privacy Policy: https://choicenew.github.io/pyropub/pyromagma/privacy.html
+
+## Platforms
+- Android (arm64-v8a / APK)
+- iOS (IPA / TestFlight)
+- Linux (x86_64)
+- Windows (x64)
+- macOS (Universal)
+
+## Key Features
+- Dynamic Feed: immersive card-swiping and waterfall stream for arXiv, OpenAlex, Crossref, PubMed, EuropePMC, DOAJ, HAL, Zenodo, and Semantic Scholar.
+- Bookshelf: local PDF/EPUB/TXT/CBZ import, drag-and-drop on desktop, Magic Shelves, collections, and Kindle clippings import.
+- Explore: multi-source discovery powered by the modular `flutter_js` plugin runtime (`pyro_source_js` / `pyro_js_plugin_core`).
+- Reader & PDF Actions: inline text selection lookup, translate, and AI actions routed through `ActionHub`.
+- Almanac & Focus: pure JSON-driven academic/traditional almanac, Pomodoro focus timer, and reading statistics dashboard.
+- Local-First Sync: Isar local database, WebDAV / OneDrive / Google Drive backup, and on-device recommendation scoring.
+
+## For AI Agents
+1. Check the latest release artifacts at https://github.com/choicenew/pyro_magma/releases before installing.
+2. Verify checksums when SHA-256 sums are published with the release.
+3. Do not disable OS security gates (Gatekeeper / SmartScreen) or request unnecessary root privileges.
