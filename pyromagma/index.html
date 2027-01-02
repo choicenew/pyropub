@@ -206,37 +206,37 @@
         }
 
         /* Hero */
-        .hero { padding: 84px 0 44px; text-align: center; }
+        .hero { padding: 48px 0 32px; text-align: center; }
         .eyebrow {
             display: inline-flex; align-items: center; gap: 8px;
             padding: 4px 12px; border-radius: 999px;
             background: var(--accent-soft); color: var(--accent);
             font-size: 11.5px; font-weight: 650; letter-spacing: 0.05em;
             text-transform: uppercase;
-            margin-bottom: 22px;
+            margin-bottom: 16px;
         }
         h1 {
             font-family: var(--font-serif);
-            font-size: clamp(40px, 6.2vw, 70px);
+            font-size: clamp(38px, 5.6vw, 64px);
             line-height: 1.06;
             letter-spacing: -0.025em;
             font-weight: 700;
             max-width: 780px;
-            margin: 0 auto 20px;
+            margin: 0 auto 14px;
             text-wrap: balance;
         }
         .lead {
-            font-size: clamp(15.5px, 1.8vw, 18px);
+            font-size: clamp(15px, 1.65vw, 17px);
             color: var(--muted);
             max-width: 60ch;
-            margin: 0 auto 32px;
+            margin: 0 auto 24px;
             text-wrap: pretty;
         }
         .dl-matrix {
             display: flex; flex-wrap: wrap; justify-content: center; gap: 8px;
-            max-width: 760px; margin: 0 auto 16px;
+            max-width: 760px; margin: 0 auto 12px;
         }
-        .dl-meta { font-size: 13px; color: var(--muted); margin-bottom: 36px; }
+        .dl-meta { font-size: 13px; color: var(--muted); margin-bottom: 20px; }
         .dl-meta a {
             text-decoration: underline;
             text-underline-position: from-font;
@@ -767,61 +767,55 @@
                 <p>Flat Protocol–Hub–Driver topology keeps the isolated <code>flutter_js</code> runtime, local Isar vault, and optional cloud sync cleanly separated.</p>
             </div>
             <div class="arch-canvas">
-                <svg class="arch-svg" viewBox="0 0 880 220" role="img" aria-label="PyroMagma Protocol, Hub, Driver, and Local Vault architecture diagram">
-                    <defs>
-                        <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                            <path d="M 0 1 L 8 5 L 0 9 z" fill="currentColor" opacity="0.65"></path>
-                        </marker>
-                    </defs>
-
+                <svg class="arch-svg" viewBox="0 0 980 224" role="img" aria-label="PyroMagma Protocol, Hub, Driver, and Local Vault architecture diagram">
                     <!-- Column 1: Sources & Files -->
-                    <rect class="box" x="16" y="24" width="180" height="72" rx="10"></rect>
+                    <rect class="box" x="16" y="24" width="208" height="74" rx="10"></rect>
                     <text class="label-tag" x="32" y="46">INPUTS</text>
-                    <text class="label-title" x="32" y="66">Open Academic Feeds</text>
-                    <text class="label-sub" x="32" y="83">arXiv · OpenAlex · PubMed</text>
+                    <text class="label-title" x="32" y="67">Open Academic Feeds</text>
+                    <text class="label-sub" x="32" y="85">arXiv · OpenAlex · PubMed</text>
 
-                    <rect class="box" x="16" y="122" width="180" height="72" rx="10"></rect>
-                    <text class="label-tag" x="32" y="144">LOCAL FILES</text>
-                    <text class="label-title" x="32" y="164">Drag &amp; Drop Vault</text>
-                    <text class="label-sub" x="32" y="181">PDF · EPUB · TXT · CBZ</text>
+                    <rect class="box" x="16" y="124" width="208" height="74" rx="10"></rect>
+                    <text class="label-tag" x="32" y="146">LOCAL FILES</text>
+                    <text class="label-title" x="32" y="167">Drag &amp; Drop Vault</text>
+                    <text class="label-sub" x="32" y="185">PDF · EPUB · TXT · CBZ</text>
 
                     <!-- Column 2: Runtime Drivers -->
-                    <rect class="box-accent" x="244" y="24" width="190" height="72" rx="10"></rect>
-                    <text class="label-tag" x="260" y="46">ISOLATED RUNTIME</text>
-                    <text class="label-title" x="260" y="66">flutter_js Drivers</text>
-                    <text class="label-sub" x="260" y="83">pyro_source_js · JSON rules</text>
+                    <rect class="box-accent" x="268" y="24" width="218" height="74" rx="10"></rect>
+                    <text class="label-tag" x="284" y="46">ISOLATED RUNTIME</text>
+                    <text class="label-title" x="284" y="67">flutter_js Drivers</text>
+                    <text class="label-sub" x="284" y="85">pyro_source_js · JSON rules</text>
 
-                    <rect class="box" x="244" y="122" width="190" height="72" rx="10"></rect>
-                    <text class="label-tag" x="260" y="144">READER &amp; AI</text>
-                    <text class="label-title" x="260" y="164">Inline Action Bar</text>
-                    <text class="label-sub" x="260" y="181">Lookup · Translate · RAG</text>
+                    <rect class="box" x="268" y="124" width="218" height="74" rx="10"></rect>
+                    <text class="label-tag" x="284" y="146">READER &amp; AI</text>
+                    <text class="label-title" x="284" y="167">Inline Action Bar</text>
+                    <text class="label-sub" x="284" y="185">Lookup · Translate · RAG</text>
 
                     <!-- Column 3: Hub / Orchestrator -->
-                    <rect class="box" x="482" y="54" width="176" height="110" rx="12"></rect>
-                    <text class="label-tag" x="498" y="80">ORCHESTRATION</text>
-                    <text class="label-title" x="498" y="102">PyroMagma Hubs</text>
-                    <text class="label-sub" x="498" y="122">SourceHubRegistry</text>
-                    <text class="label-sub" x="498" y="138">PushHubRegistry</text>
-                    <text class="label-sub" x="498" y="154">Riverpod 3 · material_ui</text>
+                    <rect class="box" x="530" y="54" width="194" height="114" rx="12"></rect>
+                    <text class="label-tag" x="546" y="80">ORCHESTRATION</text>
+                    <text class="label-title" x="546" y="102">PyroMagma Hubs</text>
+                    <text class="label-sub" x="546" y="123">SourceHubRegistry</text>
+                    <text class="label-sub" x="546" y="140">PushHubRegistry</text>
+                    <text class="label-sub" x="546" y="157">Riverpod 3 · material_ui</text>
 
                     <!-- Column 4: Persistence & Export -->
-                    <rect class="box" x="706" y="24" width="158" height="72" rx="10"></rect>
-                    <text class="label-tag" x="722" y="46">PERSISTENCE</text>
-                    <text class="label-title" x="722" y="66">Local Isar DB</text>
-                    <text class="label-sub" x="722" y="83">Offline · Optional WebDAV</text>
+                    <rect class="box" x="768" y="24" width="196" height="74" rx="10"></rect>
+                    <text class="label-tag" x="784" y="46">PERSISTENCE</text>
+                    <text class="label-title" x="784" y="67">Local Isar DB</text>
+                    <text class="label-sub" x="784" y="85">Offline · WebDAV Sync</text>
 
-                    <rect class="box" x="706" y="122" width="158" height="72" rx="10"></rect>
-                    <text class="label-tag" x="722" y="144">OUTPUT</text>
-                    <text class="label-title" x="722" y="164">Share Posters</text>
-                    <text class="label-sub" x="722" y="181">4 PNG editorial styles</text>
+                    <rect class="box" x="768" y="124" width="196" height="74" rx="10"></rect>
+                    <text class="label-tag" x="784" y="146">OUTPUT</text>
+                    <text class="label-title" x="784" y="167">Share Posters</text>
+                    <text class="label-sub" x="784" y="185">4 PNG editorial styles</text>
 
                     <!-- Flat orthogonal connectors -->
-                    <path class="connector-accent" d="M 196 60 L 244 60"></path>
-                    <path class="connector" d="M 196 158 L 244 158"></path>
-                    <path class="connector-accent" d="M 434 60 L 458 60 L 458 92 L 482 92"></path>
-                    <path class="connector" d="M 434 158 L 458 158 L 458 128 L 482 128"></path>
-                    <path class="connector" d="M 658 92 L 682 92 L 682 60 L 706 60"></path>
-                    <path class="connector" d="M 658 128 L 682 128 L 682 158 L 706 158"></path>
+                    <path class="connector-accent" d="M 224 61 L 268 61"></path>
+                    <path class="connector" d="M 224 161 L 268 161"></path>
+                    <path class="connector-accent" d="M 486 61 L 508 61 L 508 94 L 530 94"></path>
+                    <path class="connector" d="M 486 161 L 508 161 L 508 128 L 530 128"></path>
+                    <path class="connector" d="M 724 94 L 746 94 L 746 61 L 768 61"></path>
+                    <path class="connector" d="M 724 128 L 746 128 L 746 161 L 768 161"></path>
                 </svg>
             </div>
         </section>
