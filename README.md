@@ -9,7 +9,7 @@ Official repository hosting GitHub Pages landing sites, CI/CD multi-platform rel
 | Application | Live GitHub Pages Site | Description |
 | :--- | :--- | :--- |
 | **App Navigation Portal** | [Portal Web Link](https://choicenew.github.io/pyropub/nav/index.html) | Central Ecosystem Directory |
-| **PyroScan** | [PyroScan Web Link](https://choicenew.github.io/pyropub/pyroscan/index.html) | Cross-Platform Book & Document Scanner (`rustpdf` + `paperbat` Rust PDF Engines) |
+| **PyroScan** | [PyroScan Web Link](https://choicenew.github.io/pyropub/pyroscan/index.html) | Cross-Platform Book & Document Scanner (Live Preview, OpenScanner GPL-3.0 Filters, `rustpdf` + `paperbat` MIT Rust PDF Engines) |
 | **VehereGo** | [VehereGo Web Link](https://choicenew.github.io/pyropub/veherego/index.html) | Status Bar Island, Parcel OCR & PKPass Wallet |
 | **PyroMagma Academic** | [PyroMagma Academic Link](https://choicenew.github.io/pyropub/pyromagma/index.html) | AI Literature Reader & Paper RAG Q&A |
 | **PyroMagma Reader** | [PyroMagma Reader Link](https://choicenew.github.io/pyropub/pyromagma/reader.html) | Legado Alternative, Free Novel/Manga AI Reader |

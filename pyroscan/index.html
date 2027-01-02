@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-    <title>PyroScan - Cross-Platform Book & Document Scanner with Pure-Rust PDF Engines</title>
+    <title>PyroScan - Offline Book &amp; Document Scanner with OpenScanner Filters &amp; Pure-Rust PDF Engines</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="PyroScan is a privacy-first, cross-platform book and document scanner powered by Flutter and pure-Rust PDF engines (rustpdf & paperbat pdf-core). Features single/double-page spread splitting, offline AI curve flattening, shadow removal, PaddleOCR dual-layer searchable PDFs, and 40+ local PDF studio tools across Android, iOS, macOS, Windows, and Linux.">
-    <meta name="keywords" content="PyroScan, book scanner, document scanner, PDF scanner, offline OCR, dual-layer PDF, PaddleOCR, Rust PDF, rustpdf, paperbat, pdf-core, cross-platform scanner, Android, iOS, macOS, Windows, Linux, Pyro Studio, ChoiceNew, 书籍扫描仪, 文档扫描, 双层PDF, 离线OCR, 曲面展平, 去阴影">
+    <meta name="description" content="PyroScan is an open-source, privacy-first cross-platform book and document scanner powered by Flutter, OpenScanner-inspired enhancement filters (GPL-3.0), and pure-Rust PDF engines (rustpdf &amp; paperbat pdf-core). Features live camera preview, highlight-safe Original/Document/Gray/B&amp;W filters, single/double-page spread splitting, offline AI curve flattening, PaddleOCR dual-layer searchable PDFs, and 11+ local PDF studio tools across Android, iOS, macOS, Windows, and Linux.">
+    <meta name="keywords" content="PyroScan, OpenScanner, book scanner, document scanner, open source PDF scanner, live camera preview, offline OCR, dual-layer PDF, PaddleOCR, Rust PDF, rustpdf, paperbat, pdf-core, cross-platform scanner, GPL-3.0, MIT, Android, iOS, macOS, Windows, Linux, Pyro Studio, ChoiceNew, 书籍扫描仪, 文档扫描, 双层PDF, 离线OCR, 曲面展平, 开源扫描">
     <meta name="author" content="Pyro Studio / ChoiceNew">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://choicenew.github.io/pyropub/pyroscan/index.html">
@@ -15,16 +15,16 @@
     <!-- Open Graph / Social -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://choicenew.github.io/pyropub/pyroscan/index.html">
-    <meta property="og:title" content="PyroScan - Cross-Platform Book & Document Scanner">
-    <meta property="og:description" content="Offline AI curve flattening, shadow cleanup, PaddleOCR dual-layer PDF export, and pure-Rust PDF engines for Android, iOS, macOS, Windows, and Linux.">
-    <meta property="og:image" content="https://choicenew.github.io/pyropub/pyroscan/screenshots/05_pdf_studio.png">
+    <meta property="og:title" content="PyroScan - Open-Source Book &amp; Document Scanner (OpenScanner + Rust PDF)">
+    <meta property="og:description" content="Live camera preview, OpenScanner-inspired highlight-safe document filters (GPL-3.0), offline AI curve flattening, PaddleOCR dual-layer PDF export, and pure-Rust PDF engines across 5 platforms.">
+    <meta property="og:image" content="https://choicenew.github.io/pyropub/pyroscan/screenshots/06_pdf_studio.png">
     <meta property="og:site_name" content="Pyro Studio Hub">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="PyroScan - Pure-Rust PDF & Book Scanner">
-    <meta name="twitter:description" content="Scan curved books, flatten pages offline, and export searchable dual-layer PDFs on Android, iOS, macOS, Windows, and Linux.">
-    <meta name="twitter:image" content="https://choicenew.github.io/pyropub/pyroscan/screenshots/05_pdf_studio.png">
+    <meta name="twitter:title" content="PyroScan - OpenScanner Filters &amp; Pure-Rust PDF Studio">
+    <meta name="twitter:description" content="Scan books with live preview, apply highlight-safe Original/Document/Gray/B&amp;W filters, flatten curved pages offline, and export searchable dual-layer PDFs on Android, iOS, macOS, Windows, and Linux.">
+    <meta name="twitter:image" content="https://choicenew.github.io/pyropub/pyroscan/screenshots/06_pdf_studio.png">
 
     <!-- JSON-LD Structured Data -->
     <script type="application/ld+json">
@@ -34,10 +34,19 @@
       "name": "PyroScan",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Android, iOS, macOS, Windows, Linux",
-      "description": "Privacy-first cross-platform book and document scanner powered by Flutter, Riverpod 3, and pure-Rust PDF engines (rustpdf & paperbat pdf-core).",
+      "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+      "description": "Privacy-first cross-platform book and document scanner powered by Flutter, Riverpod 3, OpenScanner-inspired enhancement filters (GPL-3.0), and pure-Rust PDF engines (rustpdf & paperbat pdf-core, MIT).",
       "url": "https://choicenew.github.io/pyropub/pyroscan/index.html",
       "downloadUrl": "https://github.com/choicenew/pyropub/releases/tag/pyroscan-latest",
-      "screenshot": "https://choicenew.github.io/pyropub/pyroscan/screenshots/05_pdf_studio.png",
+      "screenshot": "https://choicenew.github.io/pyropub/pyroscan/screenshots/06_pdf_studio.png",
+      "featureList": [
+        "Live camera viewfinder preview (Android, iOS, Windows)",
+        "OpenScanner-inspired Original, Document, Grayscale, and B&W filters",
+        "Single & Double-page spread splitting with manual/auto trigger control",
+        "Offline AI curve flattening (Flattener ONNX)",
+        "Searchable dual-layer PDF export with PaddleOCR",
+        "Pure-Rust PDF Studio powered by rustpdf and paperbat pdf-core"
+      ],
       "author": {
         "@type": "Organization",
         "name": "Pyro Studio / ChoiceNew",
@@ -222,11 +231,29 @@
                 <div class="plat"><strong>Linux</strong><span>tar.gz x64 · Rust .so (camera TBD)</span></div>
             </div>
         </section>
+        <section>
+            <h2>Open-Source Licenses &amp; Credits</h2>
+            <p class="sub">PyroScan preserves upstream open-source attribution and licenses.</p>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>OpenScanner (GPL-3.0)</h3>
+                    <p>Document enhancement filter preset design (<code>Original</code>, <code>Document</code>, <code>Gray</code>, <code>B&amp;W</code>) inspired by and attributed to <a href="https://github.com/chayanforyou/OpenScanner" style="color:#a5b4fc;">chayanforyou/OpenScanner</a> under the <a href="https://www.gnu.org/licenses/gpl-3.0.html" style="color:#a5b4fc;">GNU GPLv3</a>.</p>
+                </div>
+                <div class="card">
+                    <h3>rustpdf (MIT)</h3>
+                    <p>Pure-Rust PDF editing engine wrapped in <code>pyro_pdf_rust</code>, upstream at <a href="https://github.com/badgujarkunal93-blip/rustpdf" style="color:#a5b4fc;">badgujarkunal93-blip/rustpdf</a>.</p>
+                </div>
+                <div class="card">
+                    <h3>paperbat pdf-core (MIT)</h3>
+                    <p>Pure-Rust PDF studio, preflight audit, and export engine wrapped in <code>pyro_pdf_paperbat</code>, upstream at <a href="https://github.com/TargetZero1/paperbat" style="color:#a5b4fc;">TargetZero1/paperbat</a>.</p>
+                </div>
+            </div>
+        </section>
     </main>
 
     <footer>
         <div class="container">
-            <p>© 2026 <a href="../nav/index.html">Pyro Studio / ChoiceNew</a> · <a href="https://github.com/choicenew/pyropub">PyroPub</a> · <a href="../llms.txt">llms.txt</a></p>
+            <p>© 2027 <a href="../nav/index.html">Pyro Studio / ChoiceNew</a> · <a href="https://github.com/choicenew/pyropub">PyroPub</a> · <a href="https://github.com/choicenew/pyroscan/blob/main/THIRD_PARTY_LICENSES.md">Third-Party Licenses</a> · <a href="../llms.txt">llms.txt</a></p>
         </div>
     </footer>
 </body>
