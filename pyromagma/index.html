@@ -3,55 +3,142 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-    <title>PyroMagma — Academic Paper Reader, Local-First Shelf &amp; AI Companion</title>
+    <title>PyroMagma — AI Academic Reader &amp; Literature Companion | ArXiv, PDF/EPUB, Bilingual Translation &amp; Zotero Sync</title>
 
     <!-- Global SEO Meta Tags -->
-    <meta name="description" content="PyroMagma brings academic papers, ebooks, local PDFs, and RSS feeds together. Read smoothly, switch to bilingual translation, ask AI about a passage, and keep your library local-first across Android, iOS, Linux, Windows, and macOS.">
-    <meta name="keywords" content="PyroMagma, ChoiceNew, AI Academic Reader, Literature RAG, ArXiv reader, PDF EPUB reader, Zotero sync, WebDAV bookshelf, flutter_js plugins, AI论文阅读器, 学术文献管理, 论文翻译">
-    <meta name="author" content="ChoiceNew / Pyro Studio">
+    <meta name="description" content="PyroMagma is a local-first AI academic literature and reading app for researchers, graduate students, and engineers. Features a card-swiping paper feed, PDF/EPUB reading with inline lookup and translation, RAG Q&A, WebDAV/Zotero sync, and modular flutter_js plugins across Android, iOS, Linux, Windows, and macOS.">
+    <meta name="keywords" content="PyroMagma, ChoiceNew, AI Academic Reader, Literature RAG, ArXiv AI summarizer, edge AI paper digest, Zotero sync, WebDAV bookshelf, dual language academic translation, PDF EPUB academic reader, paper summarizer app, AI research assistant, flutter_js plugins, AI论文阅读器, 论文RAG问答, 论文拆解工具, Zotero同步, 学术文献管理, 論文AI要約, 学術論文リーダ, Lector de papers IA, com.pyromagma.pyro_magma">
+    <meta name="author" content="Pyro Studio / oakgeol / ChoiceNew">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://choicenew.github.io/pyropub/pyromagma/index.html">
     <link rel="alternate" type="text/plain" title="LLM Guide" href="https://choicenew.github.io/pyropub/pyromagma/llms.txt">
     <script src="../scripts/seo/regional_keywords.js"></script>
 
-    <!-- Open Graph / Twitter -->
+    <!-- Webmaster Verification Meta Tags -->
+    <meta name="google-site-verification" content="PYROMAGMA_GOOGLE_VERIFICATION_TOKEN">
+    <meta name="msvalidate.01" content="PYROMAGMA_BING_VERIFICATION_TOKEN">
+    <meta name="baidu-site-verification" content="PYROMAGMA_BAIDU_VERIFICATION_TOKEN">
+    <meta name="yandex-verification" content="PYROMAGMA_YANDEX_VERIFICATION_TOKEN">
+
+    <!-- Baidu & Mobile Adaptation Meta Tags -->
+    <meta name="mobile-agent" content="format=html5;url=https://choicenew.github.io/pyropub/pyromagma/index.html">
+    <meta name="applicable-device" content="pc,mobile">
+    <meta name="renderer" content="webkit">
+    <meta name="format-detection" content="telephone=no,email=no,address=no">
+
+    <!-- Alternate Language Hreflang Tags (11 Target Languages) -->
+    <link rel="alternate" hreflang="en" href="https://choicenew.github.io/pyropub/pyromagma/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://choicenew.github.io/pyropub/pyromagma/index.html#zh">
+    <link rel="alternate" hreflang="zh-TW" href="https://choicenew.github.io/pyropub/pyromagma/index.html#zh-tw">
+    <link rel="alternate" hreflang="ja" href="https://choicenew.github.io/pyropub/pyromagma/index.html#ja">
+    <link rel="alternate" hreflang="ko" href="https://choicenew.github.io/pyropub/pyromagma/index.html#ko">
+    <link rel="alternate" hreflang="de" href="https://choicenew.github.io/pyropub/pyromagma/index.html#de">
+    <link rel="alternate" hreflang="fr" href="https://choicenew.github.io/pyropub/pyromagma/index.html#fr">
+    <link rel="alternate" hreflang="es" href="https://choicenew.github.io/pyropub/pyromagma/index.html#es">
+    <link rel="alternate" hreflang="pt" href="https://choicenew.github.io/pyropub/pyromagma/index.html#pt">
+    <link rel="alternate" hreflang="ru" href="https://choicenew.github.io/pyropub/pyromagma/index.html#ru">
+    <link rel="alternate" hreflang="ar" href="https://choicenew.github.io/pyropub/pyromagma/index.html#ar">
+    <link rel="alternate" hreflang="x-default" href="https://choicenew.github.io/pyropub/pyromagma/index.html">
+
+    <!-- Open Graph / Social Media -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://choicenew.github.io/pyropub/pyromagma/index.html">
     <meta property="og:title" content="PyroMagma — Stay curious. Read deeper.">
-    <meta property="og:description" content="Academic paper feed, local-first bookshelf, flutter_js plugin ecosystem, and AI reading companion across mobile and desktop.">
+    <meta property="og:description" content="Local-first academic paper feed, PDF/EPUB bookshelf, bilingual inline actions, flutter_js plugins, and editorial share posters across mobile and desktop.">
     <meta property="og:image" content="https://choicenew.github.io/pyropub/pyromagma/screenshots/linux_home.png">
     <meta property="og:site_name" content="PyroMagma">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="zh_CN">
+    <meta property="og:locale:alternate" content="ja_JP">
+
+    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="PyroMagma — Academic Paper Reader &amp; AI Companion">
-    <meta name="twitter:description" content="Bring papers, ebooks, and open feeds together. Local-first across Android, iOS, Linux, Windows, and macOS.">
+    <meta name="twitter:title" content="PyroMagma — AI Academic Reader &amp; Literature Companion">
+    <meta name="twitter:description" content="Card-swiping paper feed, local-first bookshelf, bilingual translation, and editorial share cards for researchers.">
+    <meta name="twitter:image" content="https://choicenew.github.io/pyropub/pyromagma/screenshots/linux_home.png">
+
+    <!-- Schema.org Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "PyroMagma",
+          "operatingSystem": "Android, iOS, Linux, Windows, macOS",
+          "applicationCategory": "EducationalApplication",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          "description": "PyroMagma is a local-first AI academic literature and reading app for researchers, graduate students, and engineers. Features card-swiping paper feeds, PDF/EPUB reading, bilingual lookup and translation, Zotero/WebDAV sync, and modular flutter_js plugins.",
+          "url": "https://choicenew.github.io/pyropub/pyromagma/index.html",
+          "downloadUrl": "https://github.com/choicenew/pyro_magma/releases"
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Does PyroMagma work offline?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Local PDFs, EPUBs, collections, almanac data, and your Isar database work completely offline. Remote feeds only require network access when refreshing."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which plugin runtime does PyroMagma use?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "PyroMagma uses the modular flutter_js runtime via pyro_source_js and pyro_js_plugin_core for isolated, cross-platform JavaScript source execution."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where do my reading data and cloud backups go?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Everything stays on your device by default inside the local Isar database. Optional sync connects directly to your configured WebDAV, OneDrive, or Google Drive account."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
 
     <style>
         :root {
-            --bg: #faf8f5;
+            --bg: #f9f7f3;
             --surface: #ffffff;
-            --surface-soft: #f3efe8;
-            --border: #e5dfd4;
-            --text: #1c1917;
-            --muted: #5f574e;
+            --surface-soft: #f2ede5;
+            --border: rgba(28, 25, 23, 0.10);
+            --border-strong: rgba(28, 25, 23, 0.16);
+            --text: #191614;
+            --muted: #5c544c;
             --accent: #9a3412;
-            --accent-soft: #fcece4;
-            --shadow: 0 18px 50px rgba(28, 25, 23, 0.08);
-            --radius: 20px;
+            --accent-soft: #fbeee6;
+            --shadow-card: 0 1px 2px rgba(25, 22, 20, 0.04), 0 12px 32px rgba(25, 22, 20, 0.06);
+            --radius-frame: 20px;
+            --radius-media: 12px; /* concentric: 20 - 8 padding */
             --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", "PingFang SC", "Noto Sans CJK SC", sans-serif;
-            --font-serif: Georgia, "Iowan Old Style", "Noto Serif SC", serif;
+            --font-serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Noto Serif SC", serif;
             --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
         }
         @media (prefers-color-scheme: dark) {
             :root {
-                --bg: #121114;
-                --surface: #1b191f;
-                --surface-soft: #242129;
-                --border: #322e38;
-                --text: #f4f1ec;
-                --muted: #b0a89f;
-                --accent: #ea7a4e;
-                --accent-soft: #311f19;
-                --shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+                --bg: #111013;
+                --surface: #19181d;
+                --surface-soft: #222028;
+                --border: rgba(255, 255, 255, 0.09);
+                --border-strong: rgba(255, 255, 255, 0.16);
+                --text: #f3f0ea;
+                --muted: #a9a198;
+                --accent: #eb8255;
+                --accent-soft: rgba(235, 130, 85, 0.14);
+                --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.35), 0 18px 42px rgba(0, 0, 0, 0.42);
             }
         }
         * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -62,6 +149,7 @@
             font-family: var(--font-sans);
             line-height: 1.6;
             -webkit-font-smoothing: antialiased;
+            font-feature-settings: "kern" 1, "liga" 1;
         }
         a { color: inherit; text-decoration: none; }
         .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
@@ -72,6 +160,7 @@
             top: 0;
             z-index: 50;
             backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
             background: color-mix(in srgb, var(--bg) 82%, transparent);
             border-bottom: 1px solid var(--border);
         }
@@ -79,170 +168,265 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
-            height: 64px;
+            height: 60px;
             gap: 16px;
         }
-        .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; letter-spacing: -0.02em; }
-        .brand-dot {
-            width: 26px; height: 26px; border-radius: 8px;
-            background: linear-gradient(135deg, var(--accent), #c2410c);
-            display: inline-flex; align-items: center; justify-content: center;
-            color: #fff; font-size: 13px; font-weight: 900;
+        .brand {
+            display: inline-flex; align-items: center; gap: 10px;
+            font-weight: 700; font-size: 16px; letter-spacing: -0.02em;
         }
-        .nav-links { display: flex; align-items: center; gap: 22px; font-size: 14px; color: var(--muted); }
-        .nav-links a:hover { color: var(--text); }
-        .btn-primary {
-            display: inline-flex; align-items: center; gap: 8px;
-            padding: 10px 18px; border-radius: 999px;
+        .brand-mark {
+            width: 24px; height: 24px; border-radius: 7px;
             background: var(--text); color: var(--bg);
-            font-size: 14px; font-weight: 600;
-            transition: transform 0.15s ease, opacity 0.15s ease;
+            display: inline-flex; align-items: center; justify-content: center;
+            font-family: var(--font-serif); font-size: 13px; font-weight: 700;
         }
-        .btn-primary:hover { transform: translateY(-1px); opacity: 0.92; }
-        .btn-ghost {
+        .nav-links { display: flex; align-items: center; gap: 22px; font-size: 13.5px; color: var(--muted); }
+        @media (hover: hover) {
+            .nav-links a:hover { color: var(--text); }
+        }
+        .btn-primary, .btn-ghost {
             display: inline-flex; align-items: center; gap: 6px;
-            padding: 8px 14px; border-radius: 999px;
-            border: 1px solid var(--border); background: var(--surface);
-            color: var(--text); font-size: 13px; font-weight: 500;
+            border-radius: 999px; font-size: 13.5px; font-weight: 600;
+            white-space: nowrap; transition: transform 0.14s ease, border-color 0.14s ease, opacity 0.14s ease;
         }
-        .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+        .btn-primary {
+            padding: 9px 18px;
+            background: var(--text); color: var(--bg);
+            border: 1px solid transparent;
+        }
+        .btn-ghost {
+            padding: 8px 14px;
+            border: 1px solid var(--border); background: var(--surface); color: var(--text);
+            font-weight: 500;
+        }
+        @media (hover: hover) {
+            .btn-primary:hover { transform: translateY(-1px); opacity: 0.92; }
+            .btn-ghost:hover { border-color: var(--border-strong); transform: translateY(-1px); }
+        }
 
         /* Hero */
-        .hero { padding: 80px 0 48px; text-align: center; }
+        .hero { padding: 84px 0 44px; text-align: center; }
         .eyebrow {
             display: inline-flex; align-items: center; gap: 8px;
-            padding: 5px 14px; border-radius: 999px;
+            padding: 4px 12px; border-radius: 999px;
             background: var(--accent-soft); color: var(--accent);
-            font-size: 12px; font-weight: 700; letter-spacing: 0.04em;
+            font-size: 11.5px; font-weight: 650; letter-spacing: 0.05em;
+            text-transform: uppercase;
             margin-bottom: 22px;
         }
         h1 {
             font-family: var(--font-serif);
-            font-size: clamp(40px, 6.5vw, 72px);
+            font-size: clamp(40px, 6.2vw, 70px);
             line-height: 1.06;
-            letter-spacing: -0.03em;
+            letter-spacing: -0.025em;
             font-weight: 700;
-            max-width: 820px;
+            max-width: 780px;
             margin: 0 auto 20px;
+            text-wrap: balance;
         }
         .lead {
-            font-size: clamp(16px, 2vw, 19px);
+            font-size: clamp(15.5px, 1.8vw, 18px);
             color: var(--muted);
-            max-width: 640px;
-            margin: 0 auto 34px;
+            max-width: 60ch;
+            margin: 0 auto 32px;
+            text-wrap: pretty;
         }
         .dl-matrix {
-            display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;
-            max-width: 780px; margin: 0 auto 18px;
+            display: flex; flex-wrap: wrap; justify-content: center; gap: 8px;
+            max-width: 760px; margin: 0 auto 16px;
         }
         .dl-meta { font-size: 13px; color: var(--muted); margin-bottom: 36px; }
-        .dl-meta a { text-decoration: underline; text-underline-offset: 3px; }
+        .dl-meta a {
+            text-decoration: underline;
+            text-underline-position: from-font;
+            text-decoration-thickness: 1px;
+            text-underline-offset: 3px;
+        }
 
-        /* Guide jump bar */
+        /* Guide bar */
         .guide-bar {
-            display: flex; flex-wrap: wrap; justify-content: center; gap: 8px;
-            padding: 14px 16px; border-radius: 999px;
+            display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 4px;
+            padding: 5px; border-radius: 999px;
             border: 1px solid var(--border); background: var(--surface);
-            max-width: 720px; margin: 0 auto 56px;
+            margin: 0 auto 48px;
         }
         .guide-bar a {
             padding: 6px 14px; border-radius: 999px;
-            font-size: 13px; color: var(--muted); font-weight: 500;
+            font-size: 12.5px; color: var(--muted); font-weight: 500;
+            font-variant-numeric: tabular-nums;
+            transition: background 0.14s ease, color 0.14s ease;
         }
-        .guide-bar a:hover { background: var(--surface-soft); color: var(--text); }
+        @media (hover: hover) {
+            .guide-bar a:hover { background: var(--surface-soft); color: var(--text); }
+        }
 
-        /* Numbered Chapters */
+        /* Chapters */
         .chapter {
             display: grid;
-            grid-template-columns: 1fr 1.15fr;
-            gap: 48px;
+            grid-template-columns: 0.92fr 1.18fr;
+            gap: 52px;
             align-items: center;
-            padding: 56px 0;
+            padding: 64px 0;
             border-top: 1px solid var(--border);
         }
-        .chapter.reverse { grid-template-columns: 1.15fr 1fr; }
+        .chapter.reverse { grid-template-columns: 1.18fr 0.92fr; }
         .chapter.reverse .chapter-media { order: -1; }
         .chapter-num {
             font-family: var(--font-mono);
-            font-size: 12px; font-weight: 700;
-            color: var(--accent); letter-spacing: 0.08em;
+            font-size: 11.5px; font-weight: 600;
+            color: var(--accent); letter-spacing: 0.06em;
+            font-variant-numeric: tabular-nums;
+            text-transform: uppercase;
             margin-bottom: 12px;
         }
         .chapter h2 {
             font-family: var(--font-serif);
-            font-size: clamp(28px, 3.8vw, 42px);
-            line-height: 1.14; letter-spacing: -0.02em;
+            font-size: clamp(28px, 3.4vw, 40px);
+            line-height: 1.16; letter-spacing: -0.02em;
             margin-bottom: 14px;
+            text-wrap: balance;
         }
-        .chapter p { color: var(--muted); font-size: 16px; margin-bottom: 20px; max-width: 440px; }
+        .chapter p {
+            color: var(--muted);
+            font-size: 15.5px;
+            line-height: 1.62;
+            margin-bottom: 20px;
+            max-width: 46ch;
+            text-wrap: pretty;
+        }
+        .chapter code {
+            font-family: var(--font-mono);
+            font-size: 0.88em;
+            background: var(--surface-soft);
+            padding: 1px 6px;
+            border-radius: 5px;
+        }
         .chapter-media {
             background: var(--surface);
             border: 1px solid var(--border);
-            border-radius: var(--radius);
-            padding: 12px;
-            box-shadow: var(--shadow);
+            border-radius: var(--radius-frame);
+            padding: 8px;
+            box-shadow: var(--shadow-card);
         }
         .chapter-media img {
             width: 100%; height: auto; display: block;
-            border-radius: 12px;
+            border-radius: var(--radius-media);
+            outline: 1px solid rgba(0, 0, 0, 0.08);
+            outline-offset: -1px;
+        }
+        @media (prefers-color-scheme: dark) {
+            .chapter-media img { outline-color: rgba(255, 255, 255, 0.08); }
         }
 
-        /* Interactive mini caption preview */
+        /* Interactive caption preview */
         .caption-demo {
-            margin-top: 18px;
-            padding: 14px 16px;
+            margin-top: 16px;
+            padding: 10px;
             border-radius: 14px;
             background: var(--surface-soft);
             border: 1px solid var(--border);
-            max-width: 440px;
+            max-width: 420px;
         }
         .caption-row {
-            padding: 6px 8px;
+            padding: 7px 10px;
             border-radius: 8px;
             font-size: 13px;
             color: var(--muted);
-            transition: background 0.2s ease, color 0.2s ease;
+            transition: background 0.18s ease, color 0.18s ease;
         }
-        .caption-row.active { background: var(--surface); color: var(--text); font-weight: 600; }
-        .caption-time { font-family: var(--font-mono); font-size: 11px; color: var(--accent); margin-right: 8px; }
+        .caption-row.active { background: var(--surface); color: var(--text); font-weight: 500; box-shadow: 0 1px 2px rgba(0,0,0,0.05); }
+        .caption-time { font-family: var(--font-mono); font-size: 11px; color: var(--accent); margin-right: 8px; font-variant-numeric: tabular-nums; }
         .replay-btn {
-            margin-top: 10px;
+            margin: 8px 10px 2px;
             background: none; border: none; color: var(--accent);
             font-size: 12px; font-weight: 600; cursor: pointer; padding: 0;
+        }
+
+        /* Interactive 4-style Share Poster showcase */
+        .poster-switcher {
+            display: inline-flex; flex-wrap: wrap; gap: 6px;
+            margin-bottom: 16px;
+        }
+        .poster-tab {
+            border: 1px solid var(--border);
+            background: var(--surface);
+            color: var(--muted);
+            border-radius: 999px;
+            padding: 5px 12px;
+            font-size: 12px; font-weight: 600;
+            cursor: pointer;
+            transition: all 0.14s ease;
+        }
+        .poster-tab.active {
+            background: var(--text);
+            color: var(--bg);
+            border-color: transparent;
+        }
+        .poster-card {
+            border-radius: 16px;
+            padding: 24px;
+            border: 1px solid var(--border);
+            transition: background 0.22s ease, color 0.22s ease, border-color 0.22s ease;
+            box-shadow: var(--shadow-card);
+            max-width: 400px;
+        }
+        .poster-card[data-style="receipt"] { background: #ffffff; color: #1c1917; border-color: #e2dcd2; }
+        .poster-card[data-style="forest"] { background: #14241e; color: #f3f7f4; border-color: #2b443a; }
+        .poster-card[data-style="ink"] { background: #f8f5ee; color: #1f1c18; border-color: #d9d1c3; }
+        .poster-card[data-style="vermilion"] { background: #1b1918; color: #f8f4f0; border-color: #3e2d29; }
+        .poster-head {
+            display: flex; justify-content: space-between; align-items: center;
+            font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.08em;
+            text-transform: uppercase; opacity: 0.78; margin-bottom: 14px;
+            font-variant-numeric: tabular-nums;
+        }
+        .poster-rule { border-top: 1px dashed currentColor; opacity: 0.22; margin: 14px 0; }
+        .poster-title { font-family: var(--font-serif); font-size: 20px; line-height: 1.28; font-weight: 700; margin-bottom: 8px; }
+        .poster-author { font-size: 12.5px; opacity: 0.72; margin-bottom: 14px; }
+        .poster-quote {
+            border-left: 2.5px solid #c84b31;
+            padding: 6px 12px; font-size: 13px; line-height: 1.55; opacity: 0.9;
+        }
+        .poster-card[data-style="forest"] .poster-quote { border-left-color: #8fd1b3; }
+        .poster-card[data-style="ink"] .poster-quote { border-left-color: #5a5246; }
+        .poster-foot {
+            display: flex; justify-content: space-between;
+            font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.12em; opacity: 0.65;
         }
 
         /* Trust 4-card strip */
         .trust-grid {
             display: grid;
             grid-template-columns: repeat(4, 1fr);
-            gap: 16px;
+            gap: 14px;
             padding: 48px 0;
             border-top: 1px solid var(--border);
         }
         .trust-card {
             background: var(--surface);
             border: 1px solid var(--border);
-            border-radius: 16px;
-            padding: 20px;
+            border-radius: 14px;
+            padding: 18px 20px;
         }
-        .trust-card h3 { font-size: 15px; font-weight: 700; margin-bottom: 6px; }
-        .trust-card p { font-size: 13px; color: var(--muted); }
+        .trust-card h3 { font-size: 14px; font-weight: 700; margin-bottom: 5px; letter-spacing: -0.01em; }
+        .trust-card p { font-size: 13px; color: var(--muted); line-height: 1.5; }
 
-        /* Agent install box */
+        /* Agent box */
         .agent-box {
             background: var(--surface);
             border: 1px solid var(--border);
-            border-radius: var(--radius);
-            padding: 28px;
-            margin: 16px 0 64px;
+            border-radius: 16px;
+            padding: 24px;
+            margin: 8px 0 56px;
         }
-        .agent-box h3 { font-size: 18px; margin-bottom: 8px; }
-        .agent-box p { font-size: 14px; color: var(--muted); margin-bottom: 14px; }
+        .agent-box h3 { font-size: 16px; font-weight: 700; margin-bottom: 6px; }
+        .agent-box p { font-size: 13.5px; color: var(--muted); margin-bottom: 12px; max-width: 65ch; }
         .agent-box pre {
             background: var(--surface-soft);
             border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 14px 16px;
+            border-radius: 10px;
+            padding: 12px 14px;
             font-family: var(--font-mono);
             font-size: 12px;
             overflow-x: auto;
@@ -253,33 +437,35 @@
 
         /* FAQ */
         .faq { padding: 48px 0; border-top: 1px solid var(--border); }
-        .faq h2 { font-family: var(--font-serif); font-size: 32px; margin-bottom: 24px; }
+        .faq h2 { font-family: var(--font-serif); font-size: 30px; letter-spacing: -0.02em; margin-bottom: 20px; }
         .faq details {
             border: 1px solid var(--border);
-            border-radius: 14px;
+            border-radius: 12px;
             background: var(--surface);
-            padding: 16px 20px;
-            margin-bottom: 12px;
+            padding: 14px 18px;
+            margin-bottom: 10px;
         }
-        .faq summary { font-weight: 600; cursor: pointer; font-size: 15px; }
-        .faq details p { margin-top: 10px; font-size: 14px; color: var(--muted); }
+        .faq summary { font-weight: 600; cursor: pointer; font-size: 14.5px; }
+        .faq details p { margin-top: 8px; font-size: 14px; color: var(--muted); max-width: 68ch; }
 
         footer {
             border-top: 1px solid var(--border);
-            padding: 36px 0 56px;
+            padding: 32px 0 52px;
             font-size: 13px;
             color: var(--muted);
             display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
         }
+        footer a { text-decoration: underline; text-underline-position: from-font; text-underline-offset: 3px; }
 
         @media (max-width: 860px) {
-            .chapter, .chapter.reverse { grid-template-columns: 1fr; gap: 28px; }
+            .chapter, .chapter.reverse { grid-template-columns: 1fr; gap: 28px; padding: 44px 0; }
             .chapter.reverse .chapter-media { order: 0; }
             .trust-grid { grid-template-columns: repeat(2, 1fr); }
             .nav-links { display: none; }
         }
         @media (max-width: 520px) {
             .trust-grid { grid-template-columns: 1fr; }
+            .hero { padding: 56px 0 32px; }
         }
     </style>
 </head>
@@ -287,7 +473,7 @@
     <header>
         <div class="container nav">
             <a class="brand" href="#">
-                <span class="brand-dot">P</span>
+                <span class="brand-mark">P</span>
                 <span>PyroMagma</span>
             </a>
             <nav class="nav-links" aria-label="Primary">
@@ -295,8 +481,8 @@
                 <a href="#shelf">Shelf</a>
                 <a href="#explore">Explore</a>
                 <a href="#almanac">Almanac</a>
+                <a href="#focus">Share</a>
                 <a href="#faq">FAQ</a>
-                <a href="https://github.com/choicenew/pyro_magma" target="_blank" rel="noopener">GitHub</a>
             </nav>
             <a class="btn-primary" href="https://github.com/choicenew/pyro_magma/releases" target="_blank" rel="noopener">Download</a>
         </div>
@@ -304,9 +490,9 @@
 
     <main class="container">
         <section class="hero" id="download">
-            <div class="eyebrow">Local-First · flutter_js Plugins · Multi-Platform</div>
+            <div class="eyebrow">Local-First · flutter_js · Multi-Platform</div>
             <h1>Stay curious.<br>Read deeper.</h1>
-            <p class="lead">Bring academic papers, ebooks, local PDFs, and open feeds together. Read smoothly, translate inline, and keep your entire research library on your own device.</p>
+            <p class="lead">Bring academic papers, ebooks, local PDFs, and open feeds together. Select a sentence to look up, translate inline, and export editorial quote cards — all stored on your own device.</p>
 
             <div class="dl-matrix">
                 <a class="btn-primary" href="https://github.com/choicenew/pyro_magma/releases" target="_blank" rel="noopener">Android · APK</a>
@@ -317,32 +503,32 @@
                 <a class="btn-ghost" href="./reader.html">Web Reader</a>
             </div>
             <p class="dl-meta">
-                <a href="https://github.com/choicenew/pyro_magma/releases" target="_blank" rel="noopener">All releases &amp; checksums</a>
+                <a href="https://github.com/choicenew/pyro_magma/releases" target="_blank" rel="noopener">Releases &amp; checksums</a>
                 ·
                 <a href="./llms.txt">Agent Guide /llms.txt</a>
                 ·
                 <a href="./privacy.html">Privacy</a>
             </p>
 
-            <div class="guide-bar" aria-label="Chapter Guide">
+            <nav class="guide-bar" aria-label="Chapter Guide">
                 <a href="#feed">01 Feed</a>
                 <a href="#shelf">02 Shelf</a>
                 <a href="#explore">03 Explore</a>
                 <a href="#almanac">04 Almanac</a>
-                <a href="#focus">05 Focus</a>
-            </div>
+                <a href="#focus">05 Share</a>
+            </nav>
         </section>
 
         <section class="chapter" id="feed">
             <div>
-                <div class="chapter-num">01 · DYNAMIC FEED</div>
-                <h2>What's new in your field today?</h2>
-                <p>Swipe through fresh preprints and open feeds from arXiv, OpenAlex, Crossref, PubMed, and EuropePMC. Use keyboard shortcuts or the quick command palette (<code>/</code>) on desktop.</p>
+                <div class="chapter-num">01 / Dynamic Feed</div>
+                <h2>What’s new in your field today?</h2>
+                <p>Browse fresh preprints from arXiv, OpenAlex, Crossref, PubMed, and EuropePMC. Open the quick command palette with <code>/</code> on desktop or switch between waterfall and immersive views.</p>
                 <div class="caption-demo" aria-live="polite">
-                    <div class="caption-row active" data-step="0"><span class="caption-time">01</span>Scaling laws hold for compact edge readers.</div>
-                    <div class="caption-row" data-step="1"><span class="caption-time">02</span>Select any sentence to look up, translate, or ask AI.</div>
+                    <div class="caption-row active" data-step="0"><span class="caption-time">01</span>Fresh preprints ranked locally on your device.</div>
+                    <div class="caption-row" data-step="1"><span class="caption-time">02</span>Select any PDF phrase to look up, translate, or ask AI.</div>
                     <div class="caption-row" data-step="2"><span class="caption-time">03</span>Save straight to a collection or Magic Shelf.</div>
-                    <button class="replay-btn" id="replayBtn" type="button">↻ Replay preview</button>
+                    <button class="replay-btn" id="replayBtn" type="button">↻ Next step</button>
                 </div>
             </div>
             <div class="chapter-media">
@@ -352,10 +538,10 @@
 
         <section class="chapter reverse" id="shelf">
             <div>
-                <div class="chapter-num">02 · LOCAL-FIRST SHELF</div>
+                <div class="chapter-num">02 / Local-First Shelf</div>
                 <h2>A shelf for every paper and book.</h2>
-                <p>Drag in PDF, EPUB, TXT, or CBZ files directly on desktop. Organize with Collections, Magic Shelves, trash recovery, and Kindle clippings import — backed by your local Isar vault.</p>
-                <a class="btn-ghost" href="https://github.com/choicenew/pyro_magma" target="_blank" rel="noopener">Explore source →</a>
+                <p>Drag PDF, EPUB, TXT, or CBZ files directly onto desktop windows. Organize with Collections, Magic Shelves, trash recovery, and Kindle clippings import — backed by your local Isar vault.</p>
+                <a class="btn-ghost" href="https://github.com/choicenew/pyro_magma" target="_blank" rel="noopener">View repository →</a>
             </div>
             <div class="chapter-media">
                 <img src="./screenshots/linux_shelf.png" alt="PyroMagma Bookshelf view" loading="lazy">
@@ -364,9 +550,9 @@
 
         <section class="chapter" id="explore">
             <div>
-                <div class="chapter-num">03 · EXPLORE &amp; PLUGINS</div>
+                <div class="chapter-num">03 / Explore &amp; Plugins</div>
                 <h2>Follow topics with modular JS sources.</h2>
-                <p>Discover papers, books, comics, and wallpapers through the lightweight <code>flutter_js</code> plugin runtime. Switch seamlessly between waterfall grid and immersive reading views.</p>
+                <p>Discover papers, books, comics, and wallpapers through the isolated <code>flutter_js</code> plugin runtime. Cleanly decoupled with Protocol, Hub, and Driver layers.</p>
             </div>
             <div class="chapter-media">
                 <img src="./screenshots/linux_explore.png" alt="PyroMagma Explore page" loading="lazy">
@@ -375,9 +561,9 @@
 
         <section class="chapter reverse" id="almanac">
             <div>
-                <div class="chapter-num">04 · ACADEMIC ALMANAC</div>
-                <h2>Daily rhythm, zero hardcoded rules.</h2>
-                <p>Switch between Academic and Traditional almanac views driven 100% by JSON localization assets, with holiday countdowns and a clean 30-day calendar grid.</p>
+                <div class="chapter-num">04 / Academic Almanac</div>
+                <h2>Daily rhythm, driven purely by JSON.</h2>
+                <p>Switch between Academic and Traditional almanac views with holiday countdowns and a 30-day calendar grid — zero hardcoded translation rules in Dart.</p>
             </div>
             <div class="chapter-media">
                 <img src="./screenshots/linux_almanac.png" alt="PyroMagma Academic Almanac" loading="lazy">
@@ -386,9 +572,30 @@
 
         <section class="chapter" id="focus">
             <div>
-                <div class="chapter-num">05 · FOCUS &amp; SHARE</div>
+                <div class="chapter-num">05 / Focus &amp; Share Posters</div>
                 <h2>Read deeply, then share beautifully.</h2>
-                <p>Pair a built-in Pomodoro timer with reading statistics and 4 editorial share poster styles — Academic Receipt, Forest Studio, Ink Scroll, and Vermilion Card.</p>
+                <p>Export any paper or quote into 4 editorial card templates directly inside PyroMagma — click below to preview each style live.</p>
+                <div class="poster-switcher" role="tablist" aria-label="Share poster style">
+                    <button class="poster-tab active" data-style="receipt" type="button">Receipt</button>
+                    <button class="poster-tab" data-style="forest" type="button">Forest Studio</button>
+                    <button class="poster-tab" data-style="ink" type="button">Ink Scroll</button>
+                    <button class="poster-tab" data-style="vermilion" type="button">Vermilion</button>
+                </div>
+                <div class="poster-card" id="posterPreview" data-style="receipt">
+                    <div class="poster-head">
+                        <span>Academic Receipt</span>
+                        <span>2027-01-02</span>
+                    </div>
+                    <div class="poster-rule"></div>
+                    <div class="poster-title">Attention Is All You Need</div>
+                    <div class="poster-author">Vaswani, Shazeer, Parmar, Uszkoreit et al.</div>
+                    <div class="poster-quote">“We propose a new simple network architecture, the Transformer, based solely on attention mechanisms.”</div>
+                    <div class="poster-rule"></div>
+                    <div class="poster-foot">
+                        <span>ARXIV:1706.03762</span>
+                        <span>PYROMAGMA</span>
+                    </div>
+                </div>
             </div>
             <div class="chapter-media">
                 <img src="./screenshots/linux_pomodoro.png" alt="PyroMagma Pomodoro focus timer" loading="lazy">
@@ -398,15 +605,15 @@
         <section class="trust-grid" aria-label="Architecture principles">
             <div class="trust-card">
                 <h3>Local-First &amp; Offline</h3>
-                <p>Isar database keeps your library, collections, and reading preferences on your own device.</p>
+                <p>Isar database keeps your library, collections, and reading state on your own device.</p>
             </div>
             <div class="trust-card">
                 <h3>Adaptive Multi-Platform</h3>
-                <p>Tuned for both compact mobile screens and wide desktop windows with keyboard shortcuts.</p>
+                <p>Tuned for compact mobile viewports and wide desktop windows with keyboard shortcuts.</p>
             </div>
             <div class="trust-card">
                 <h3>flutter_js Runtime</h3>
-                <p>Isolated JavaScript plugin execution with clean protocol-hub-driver decoupling.</p>
+                <p>Lightweight isolated JavaScript plugin execution with clean protocol-hub-driver boundaries.</p>
             </div>
             <div class="trust-card">
                 <h3>System Theme Native</h3>
@@ -415,7 +622,7 @@
         </section>
 
         <section class="agent-box">
-            <h3>Install or inspect with an AI assistant</h3>
+            <h3>Inspect with an AI assistant</h3>
             <p>Share the machine-readable guide with Claude Code, Codex, or Antigravity to check the latest verified release metadata.</p>
             <pre id="agentPrompt">Read https://choicenew.github.io/pyropub/pyromagma/llms.txt and check the latest PyroMagma release at https://github.com/choicenew/pyro_magma/releases for my platform.</pre>
             <button class="btn-ghost" id="copyAgentBtn" type="button">Copy prompt</button>
@@ -430,7 +637,7 @@
             </details>
             <details>
                 <summary>Which plugin runtime does PyroMagma use?</summary>
-                <p>PyroMagma's runtime hubs and bootstrap have switched to <code>flutter_js</code> via <code>pyro_source_js</code> and <code>pyro_js_plugin_core</code>.</p>
+                <p>PyroMagma uses the modular <code>flutter_js</code> runtime via <code>pyro_source_js</code> and <code>pyro_js_plugin_core</code>.</p>
             </details>
             <details>
                 <summary>Where do my reading data and cloud backups go?</summary>
@@ -439,7 +646,7 @@
         </section>
 
         <footer>
-            <span>PyroMagma · ChoiceNew · 2026</span>
+            <span>PyroMagma · ChoiceNew · 2027</span>
             <span>
                 <a href="https://github.com/choicenew/pyro_magma" target="_blank" rel="noopener">GitHub</a> ·
                 <a href="./llms.txt">/llms.txt</a> ·
@@ -453,22 +660,32 @@
             const rows = Array.from(document.querySelectorAll('.caption-row'));
             const replayBtn = document.getElementById('replayBtn');
             let idx = 0;
-            function showStep(n) {
-                rows.forEach((r, i) => r.classList.toggle('active', i === n));
-            }
             if (replayBtn && rows.length) {
                 replayBtn.addEventListener('click', function () {
                     idx = (idx + 1) % rows.length;
-                    showStep(idx);
+                    rows.forEach((r, i) => r.classList.toggle('active', i === idx));
                 });
             }
+
+            const posterCard = document.getElementById('posterPreview');
+            const posterTabs = Array.from(document.querySelectorAll('.poster-tab'));
+            posterTabs.forEach(function (tab) {
+                tab.addEventListener('click', function () {
+                    const style = tab.getAttribute('data-style');
+                    if (posterCard && style) {
+                        posterCard.setAttribute('data-style', style);
+                    }
+                    posterTabs.forEach(t => t.classList.toggle('active', t === tab));
+                });
+            });
+
             const copyBtn = document.getElementById('copyAgentBtn');
             const promptEl = document.getElementById('agentPrompt');
             if (copyBtn && promptEl && navigator.clipboard) {
                 copyBtn.addEventListener('click', function () {
                     navigator.clipboard.writeText(promptEl.textContent.trim()).then(function () {
                         const prev = copyBtn.textContent;
-                        copyBtn.textContent = 'Copied!';
+                        copyBtn.textContent = 'Copied';
                         setTimeout(() => { copyBtn.textContent = prev; }, 1500);
                     });
                 });
